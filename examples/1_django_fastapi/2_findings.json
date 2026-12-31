@@ -1,0 +1,157 @@
+[
+{
+  "task": {
+    "title": "Core capabilities and ecosystem",
+    "search_query": "Django vs FastAPI enterprise capabilities ecosystem ORM admin authentication security integrations documentation",
+    "information_needed": [
+      "Built-in features such as ORM, admin interface, authentication, authorization, and security protections",
+      "Maturity and breadth of third-party packages and integrations",
+      "How each framework handles validation, API documentation, and common enterprise application needs"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "Django includes a model-based ORM: Python model classes map to database tables, and Django provides an automatically generated database-access API. Its model metadata also underpins features such as forms and the admin.",
+      "source_url": "https://docs.djangoproject.com/en/6.0/topics/db/models/",
+      "source_id": 5
+    },
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "Django’s admin is an automatically generated, customizable, model-centric interface intended primarily as an internal management tool for trusted users—not as a substitute for an application’s public-facing interface.",
+      "source_url": "https://docs.djangoproject.com/en/dev/ref/contrib/admin/",
+      "source_id": 6
+    },
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "Django’s built-in authentication system covers user accounts, groups, permissions, and cookie-based sessions; its documentation distinguishes authentication from authorization while describing both as part of the system.",
+      "source_url": "https://docs.djangoproject.com/en/dev/topics/auth/",
+      "source_id": 7
+    },
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "Django documents built-in protections including parameterized ORM queries against SQL injection and clickjacking middleware; its Django 6.0 security documentation also describes Content Security Policy support as new in that release.",
+      "source_url": "https://docs.djangoproject.com/en/6.0/topics/security/",
+      "source_id": 8
+    },
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "Django’s official community ecosystem page lists packages for needs such as APIs, social authentication, object-level permissions, forms, and task queues. This demonstrates a range of documented integrations, but does not by itself establish a quantitative comparison of ecosystem size or package maintenance.",
+      "source_url": "https://www.djangoproject.com/community/ecosystem/",
+      "source_id": 9
+    },
+    {
+      "task_title": "Core capabilities and ecosystem",
+      "claim": "FastAPI does not require a particular database or ORM: its documentation demonstrates SQLModel, built on SQLAlchemy and Pydantic, while noting that other SQL or NoSQL libraries can be used. FastAPI uses Pydantic models for request validation and includes their JSON Schema in generated OpenAPI documentation; dependencies can also support authentication and authorization, including documented OAuth2 scopes.",
+      "source_url": "https://fastapi.tiangolo.com/tutorial/sql-databases/",
+      "source_id": 10
+    }
+  ],
+  "not_found": [
+    "A directly comparable, authoritative measure of the current size, maturity, or maintenance quality of Django’s and FastAPI’s third-party package ecosystems."
+  ],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Performance and concurrency",
+    "search_query": "Django vs FastAPI benchmark performance async concurrency enterprise workloads official documentation",
+    "information_needed": [
+      "Published, comparable performance findings and their workload or benchmark limitations",
+      "Support for synchronous and asynchronous request handling and concurrency",
+      "Tradeoffs for I/O-bound and CPU-bound workloads"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Performance and concurrency",
+      "claim": "A 2025 comparative Web API study reported FastAPI had about 3× Django’s throughput on average in its throughput-oriented tests, and was faster in most measured CRUD scenarios. The test used Django 5.2.1/DRF, FastAPI 0.115.12, SQLite, Docker, Gunicorn with two workers and two threads; Django used gthread while FastAPI used UvicornWorker. The authors said this shared configuration was not necessarily optimal for either framework, so the result is evidence for that setup—not a universal enterprise-workload ranking.",
+      "source_url": "https://pdfs.semanticscholar.org/037e/44617b0a4bcac0602a0e7634f38bae6fc2bc.pdf#page=1",
+      "source_id": 1
+    },
+    {
+      "task_title": "Performance and concurrency",
+      "claim": "The same study shows why benchmark details matter: for retrieving all records, FastAPI with SQLModel averaged 168.8 ms, versus 75.0 ms for Django and 67.4 ms for FastAPI using direct SQLite access. On single-record retrieval, FastAPI with direct SQLite averaged 2.5 ms and Django 13.4 ms. These figures compare different data-access stacks and a SQLite test workload, not equivalent production database configurations.",
+      "source_url": "https://pdfs.semanticscholar.org/037e/44617b0a4bcac0602a0e7634f38bae6fc2bc.pdf#page=5",
+      "source_id": 1
+    },
+    {
+      "task_title": "Performance and concurrency",
+      "claim": "Django supports both synchronous and asynchronous views. Its fully asynchronous request stack requires ASGI and async-compatible middleware; under WSGI, async views run with a one-off event loop and do not provide the benefits of an async stack. Synchronous middleware or synchronous-only code can require thread/context switching, which Django says matters especially for high in-process concurrency and long-lived or non-ORM I/O requests.",
+      "source_url": "https://docs.djangoproject.com/en/dev/topics/async/",
+      "source_id": 2
+    },
+    {
+      "task_title": "Performance and concurrency",
+      "claim": "FastAPI supports both `async def` and regular `def` path operations: regular `def` handlers and dependencies run in an external threadpool, while `async def` handlers can yield during awaited operations. This is useful when requests spend time waiting on asynchronous I/O; CPU-heavy work does not become faster merely by using async, and FastAPI’s documentation points to multiprocessing for CPU-bound parallelism.",
+      "source_url": "https://fastapi.tiangolo.com/async/",
+      "source_id": 3
+    },
+    {
+      "task_title": "Performance and concurrency",
+      "claim": "FastAPI’s benchmark guidance cautions that framework rankings can compare unlike layers: Uvicorn is a server, Starlette a microframework, and FastAPI adds API features such as validation and serialization; many benchmarks do not exercise those additional features. The TechEmpower benchmark project was also announced as sunset on March 24, 2026, so its remaining results should be treated as a historical snapshot rather than an actively maintained current ranking.",
+      "source_url": "https://github.com/fastapi/fastapi/blob/master/docs/en/docs/benchmarks.md",
+      "source_id": 4
+    }
+  ],
+  "not_found": [],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Enterprise operations and adoption",
+    "search_query": "Django FastAPI enterprise production deployment scalability testing maintenance hiring case studies",
+    "information_needed": [
+      "Production deployment and scaling considerations for each framework",
+      "Testing, observability, stability, and long-term maintenance considerations",
+      "Evidence of enterprise adoption, available developer skills, and factors that affect framework choice"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "Django has a formal production-readiness checklist: its documentation recommends reviewing security, performance, environment-specific settings, and error reporting, and running `manage.py check --deploy` against production settings.",
+      "source_url": "https://docs.djangoproject.com/en/3.2/howto/deployment/checklist/",
+      "source_id": 11
+    },
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "A Photoroom engineering account reports using Django REST Framework for a backend serving more than 10 million monthly active users and about 500 queries per second; it describes reverse-proxy deployment and APM monitoring, and notes the infrastructure later moved to Kubernetes. This is a concrete scaling example, not a general performance guarantee.",
+      "source_url": "https://eliot.blog/p/scaling-django-to-10-million-active-users",
+      "source_id": 12
+    },
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "FastAPI’s deployment guidance distinguishes concurrent request handling in one process from scaling across multiple worker processes; it warns that each process has its own memory footprint, and describes using containers or an orchestrator to manage replication.",
+      "source_url": "https://fastapi.tiangolo.com/deployment/concepts/",
+      "source_id": 13
+    },
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "Django includes a test client and database-aware test cases; its testing documentation also recommends running tests with Python warnings enabled, which can reveal deprecated features relevant to ongoing maintenance.",
+      "source_url": "https://docs.djangoproject.com/en/6.0/topics/testing/overview/",
+      "source_id": 14
+    },
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "FastAPI documents testing with `TestClient` and pytest, including requests to the app and assertions on responses; it points to separate guidance for tests that need to call asynchronous functions directly.",
+      "source_url": "https://fastapi.tiangolo.com/tutorial/testing/",
+      "source_id": 15
+    },
+    {
+      "task_title": "Enterprise operations and adoption",
+      "claim": "For developer adoption and framework choice, JetBrains’ 2025 Python ecosystem survey describes FastAPI as gaining ground, particularly in AI, ML, and data-science contexts, while noting its plugin ecosystem is smaller than Django’s. This is a developer-use signal, not direct evidence of hiring demand.",
+      "source_url": "https://blog.jetbrains.com/pycharm/2025/09/the-most-popular-python-frameworks-and-libraries-in-2025-2/",
+      "source_id": 16
+    }
+  ],
+  "not_found": [
+    "A reliable, directly comparable count of job openings or available developers skilled in Django versus FastAPI.",
+    "A named, independently verifiable FastAPI enterprise case study with enough detail to compare directly against the Photoroom Django scaling account."
+  ],
+  "error": ""
+}
+]

@@ -1,0 +1,598 @@
+{
+  "run_id": "20261231-025900-8c9018",
+  "trace_id": "trace_2bde3efad87d4358be5c30b313358bcf",
+  "session_id": "terminal",
+  "kind": "research",
+  "question": "كيف تغير وكلاء الذكاء الاصطناعي تطوير البرمجيات؟",
+  "model": "gpt-6-luna",
+  "status": "success",
+  "error": "",
+  "started_at": "2026-12-31T02:59:00.550591Z",
+  "ended_at": "2026-12-31T02:59:40.383048Z",
+  "duration_seconds": 39.83,
+  "tokens": {
+    "requests": 8,
+    "input": 119238,
+    "output": 9225,
+    "total": 128463
+  },
+  "steps": [
+    {
+      "number": 1,
+      "agent": "Research Planner Agent",
+      "task": "Create the research plan",
+      "input": "كيف تغير وكلاء الذكاء الاصطناعي تطوير البرمجيات؟",
+      "output": "{\n  \"can_research\": true,\n  \"refusal_reason\": \"\",\n  \"objective\": \"معرفة كيف يغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات، من سير العمل والإنتاجية إلى جودة الشيفرة وأدوار فرق التطوير.\",\n  \"tasks\": [\n    {\n      \"title\": \"تغيّر سير العمل\",\n      \"search_query\": \"أحدث الدراسات 2025 2026 وكلاء الذكاء الاصطناعي تطوير البرمجيات كتابة الشيفرة اختبار تصحيح أخطاء مراجعة pull requests\",\n      \"information_needed\": [\n        \"المهام التي ينفذها الوكلاء فعليًا عبر دورة تطوير البرمجيات\",\n        \"كيف يغيّرون سير العمل والتعاون بين المطورين\",\n        \"أمثلة موثقة على استخدامهم في مشروعات واقعية\"\n      ]\n    },\n    {\n      \"title\": \"الإنتاجية وجودة الشيفرة\",\n      \"search_query\": \"AI coding agents software developer productivity code quality controlled studies 2025 2026\",\n      \"information_needed\": [\n        \"نتائج الدراسات الحديثة عن أثر الوكلاء على سرعة الإنجاز والإنتاجية\",\n        \"أثرهم على جودة الشيفرة والاختبارات ومعدل الأخطاء\",\n        \"العوامل التي تؤثر في النتائج، مثل نوع المهمة وخبرة المطور وتعقيد المشروع\"\n      ]\n    },\n    {\n      \"title\": \"المخاطر والضوابط\",\n      \"search_query\": \"AI coding agents software engineering security reliability risks human review governance 2025 2026\",\n      \"information_needed\": [\n        \"مخاطر الشيفرة غير الصحيحة أو غير الآمنة التي قد ينتجها الوكلاء\",\n        \"المخاطر المرتبطة بمنح الوكلاء صلاحية الوصول إلى المستودعات والأدوات والبيانات\",\n        \"الضوابط المناسبة للمراجعة والاختبار والأمن والحوكمة\"\n      ]\n    },\n    {\n      \"title\": \"الأدوار والمهارات\",\n      \"search_query\": \"AI agents impact software developer roles skills teams 2025 2026 research\",\n      \"information_needed\": [\n        \"كيف تتغير مسؤوليات المطورين والمهارات المطلوبة مع انتشار الوكلاء\",\n        \"أثر الوكلاء على تنظيم فرق البرمجيات والتوظيف والتدريب\",\n        \"ما تدعمه الأدلة الحالية بشأن الأثر طويل الأجل على المهن\"\n      ]\n    }\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:00.554591Z",
+      "ended_at": "2026-12-31T02:59:04.390133Z",
+      "duration_seconds": 3.84,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 1977,
+        "output": 484,
+        "total": 2461
+      },
+      "error": ""
+    },
+    {
+      "number": 2,
+      "agent": "Web Research Agent",
+      "task": "تغيّر سير العمل",
+      "input": "Task: تغيّر سير العمل\nSearch query: أحدث الدراسات 2025 2026 وكلاء الذكاء الاصطناعي تطوير البرمجيات كتابة الشيفرة اختبار تصحيح أخطاء مراجعة pull requests\nCollect: المهام التي ينفذها الوكلاء فعليًا عبر دورة تطوير البرمجيات; كيف يغيّرون سير العمل والتعاون بين المطورين; أمثلة موثقة على استخدامهم في مشروعات واقعية",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"في دراسة منشورة عام 2025 حلّل الباحثون 567 طلب دمج أنشأها Claude Code في 157 مشروعًا مفتوح المصدر؛ استُخدم الوكلاء خصوصًا لإعادة الهيكلة والتوثيق والاختبارات. دُمج 83.8% من الطلبات، لكن 45.1% من الطلبات المدمجة احتاجت تعديلات بشرية، لا سيما لإصلاح الأخطاء والتوافق مع معايير المشروع.\",\n      \"source_url\": \"https://arxiv.org/abs/2509.14745\",\n      \"source_title\": \"On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub\"\n    },\n    {\n      \"claim\": \"دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطورًا في 103 مستودعات، ووجدت بعد تبنّي الوكلاء زيادة في طول وصف طلبات الدمج بنسبة 76.8% وتحسنًا أصغر لكنه متسق في مقاييس الاختبار، مع بقاء جهد البرمجة مستقرًا. لم تجد الدراسة أن تغيّر سلوك المراجعة سببه الوكلاء؛ إذ ظهرت اتجاهات مشابهة في مجموعات المقارنة، ما يشير إلى أن التعاون يتجه إلى توثيق أوضح واختبار أكثر، لا إلى اختفاء دور المطور.\",\n      \"source_url\": \"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\",\n      \"source_title\": \"Does Working with AI Agents Change How Developers Code, Test, and Review?\"\n    },\n    {\n      \"claim\": \"في تقييم إنتاجي امتد عامًا ونُشر عام 2026، شغّلت Atlassian وكيل مراجعة الشيفرة Rovo Dev في أكثر من 1,900 مستودع، وولّد أكثر من 54,000 تعليق. ارتبط استخدامه بتقليص وسيط دورة طلب الدمج 30.8% وخفض التعليقات المكتوبة بشريًا 35.6%؛ كما أدت 38.7% من تعليقاته إلى تغيير لاحق في الشيفرة، مع استمرار دور الحكم البشري.\",\n      \"source_url\": \"https://arxiv.org/abs/2601.01129\",\n      \"source_title\": \"RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian\"\n    },\n    {\n      \"claim\": \"في مثال موثق من فريق GitHub، بحث البشر أولًا عن معلومات واجهات التحقق من أنواع الرموز السرية، ثم حوّلوا النتائج إلى تذكرة مفصلة؛ نفّذ Copilot التغييرات وفتح طلبات دمج، وخضعت الشيفرة للاختبارات الآلية والمراجعة البشرية قبل النشر. مكّن هذا سير العمل الفريق من إضافة نحو 90 نوعًا جديدًا خلال أسابيع، بعد أن استغرق الوصول إلى 32 نوعًا عدة أشهر؛ كما وزّع العمل القابل للتكرار على عدة وكلاء بالتوازي.\",\n      \"source_url\": \"https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/\",\n      \"source_title\": \"How we accelerated Secret Protection engineering with Copilot\"\n    },\n    {\n      \"claim\": \"في حالة استخدام منشورة عن Wiz، حوّل Claude Code مكتبة PDF من Python تضم نحو 50 ألف سطر إلى مكتبة Go في قرابة 20 ساعة، شملت 10 ساعات تطوير و10 ساعات اختبار؛ ثم ساعد الفريق في تصحيح 20–30 مشكلة عبر مخرجات تشخيصية منقّحة لا تكشف بيانات العملاء. ظلّ التحقق البشري مهمًا: بعد النشر التجريبي تطابقت 99% من النتائج، فيما تطلبت النسبة المتبقية تصحيحًا باستخدام بيانات إنتاجية محمية.\",\n      \"source_url\": \"https://claude.com/customers/wiz\",\n      \"source_title\": \"Wiz Claude Code case study\"\n    }\n  ],\n  \"not_found\": []\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:04.391639Z",
+      "ended_at": "2026-12-31T02:59:19.516141Z",
+      "duration_seconds": 15.12,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"2025 study AI coding agents software development workflow pull request review debugging real world deployment\",\n  \"2026 AI software engineering agents study coding testing debugging pull requests developers workflow\",\n  \"2025 official AI coding agent real world case study software development code review testing GitHub Copilot agent\",\n  \"2025 research autonomous coding agents pull requests real repositories benchmark SWE task workflow\"\n]",
+          "result": "status: completed, 28 source URLs\nhttps://aristeksystems.com/blog/coding-is-now-all-prompting-an-honest-experiment-with-building-a-working-app-from-scratch-using-ai/\nhttps://arxiv.org/abs/2509.14745\nhttps://arxiv.org/abs/2601.03556\nhttps://arxiv.org/abs/2601.21194\nhttps://arxiv.org/abs/2610.35297\nhttps://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/\nhttps://blog.jetbrains.com/teamcity/2025/06/how-junie-uses-teamcity/\nhttps://borowiecki.dev/pdf/2610.35297#page=2\nhttps://claude.com/customers/wiz?fcdaa149_sort_date=desc&tblci=GiAfd5rVyHWWN0CUnTywsbUeEJ_gYStEgJOetn6Jbm_tayDJ91Uo6azzoJv09Ocp\nhttps://devblogs.microsoft.com/frontier-engineering/accelerating-ai-development-with-github-copilot-real-world-use-cases/\nhttps://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\nhttps://feitou1.com/__proxy/opensource.microsoft.com/blog/2026/04/09/how-drasi-used-github-copilot-to-find-documentation-bugs/\nhttps://jonan.nl/agentlogs.pdf#page=1\nhttps://lachlanrussell.com/api/p/www.microsoft.com/en-us/investor/events/fy-2026/2025-annual-shareholder-meeting?sid=session_1792659483498029356_tT2B2Upm9bY%3D\nhttps://link.springer.com/article/10.1007/s41019-026-00371-9\nhttps://people.cs.gmu.edu/~winglam/publications/2026/DipongkorETAL26.pdf#page=1\nhttps://spectrum.ieee.org/files/80868/06_Spectrum_25.pdf#page=30\nhttps://techcommunity.microsoft.com/blog/appsonazureblog/an-ai-led-sdlc-building-an-end-to-end-agentic-software-development-lifecycle-wit/4491896\nhttps://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/\nhttps://www.techradar.com/ai-platforms-assistants/the-5-best-ai-features-of-2026-forget-the-hype-these-are-the-ai-tools-that-actually-make-your-life-easier\nhttps://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development\nhttps://www.techradar.com/pro/security/we-cannot-confirm-precisely-what-data-was-present-mistral-reveals-security-incident-hit-ai-vibe-sandboxes\nhttps://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=openai\nhttps://www.tomsguide.com/tech/25-best-and-worst-tech-moments-of-2026-from-iphone-duo-and-gta-6-to-nvidias-jensen-huang-scandal-and-pervert-glasses\nhttps://www.youtube.com/watch?v=T4El6dQBnks\nhttps://www.youtube.com/watch?v=gFUdB5Mln98\nhttps://www.zenml.io/llmops-database/swarm-coding-with-multiple-background-agents-for-large-scale-code-maintenance\nhttps://xplorestaging.ieee.org/document/11534612"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"2025 2026 AI agent code review pull request study real world comments fixes RovoDev 38.7\",\n  \"site:stripe.com/blog minions coding agents pull requests engineering 2025\",\n  \"2025 coding agent workflow developers collaboration study pull requests review software engineering empirical research\",\n  \"2026 coding agents developer collaboration workflow study software engineering developers documentation testing repositories\"\n]",
+          "result": "status: completed, 28 source URLs\nhttps://arxiv.org/abs/2601.01129\nhttps://arxiv.org/abs/2601.20106\nhttps://arxiv.org/abs/2602.19441\nhttps://arxiv.org/abs/2607.21997\nhttps://blog.github.com/ai-and-ml/github-copilot/60-million-copilot-code-reviews-and-counting/\nhttps://borowiecki.dev/pdf/2610.34933#page=1\nhttps://ctreude.ca/pdf/an-exploratory-study-of-agent-2026.pdf#page=8\nhttps://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\nhttps://joykrishan.github.io/assets/pdf/Are%20we%20all%20using%20agents.pdf#page=1\nhttps://leo-lihao.github.io/files/P9.pdf#page=17\nhttps://link.springer.com/article/10.1007/s10664-025-10706-1\nhttps://link.springer.com/article/10.1007/s41019-026-00371-9\nhttps://liu.diva-portal.org/smash/get/diva2%3A2006759/FULLTEXT01.pdf#page=1\nhttps://openreview.net/pdf?id=ArurxAmCtR#page=2\nhttps://stripe.com/blog/stripe-projects-adds-new-agents-providers-developer-controls\nhttps://www.arxivisual.org/abs/2607.06065\nhttps://www.atlassian.com/blog/artificial-intelligence/developer-productivity-improved-with-rovo-dev\nhttps://www.emergentmind.com/papers/2604.04059\nhttps://www.reddit.com/r/codex/comments/1xic8ut/dont_review_agent_code_interrogate_it/\nhttps://www.reddit.com/r/devops/comments/1x1olt9/ai_generated_code_review/\nhttps://www.reddit.com/r/github/comments/1lfa5bm\nhttps://www.reddit.com/r/webdev/comments/1qgxl43\nhttps://www.researchgate.net/publication/400179075_Are_We_All_Using_Agents_the_Same_Way_An_Empirical_Study_of_Core_and_Peripheral_Developers_Use_of_Coding_Agents\nhttps://www.robinwieruch.de/agentic-code-review-loop/\nhttps://www.sciencedirect.com/science/article/abs/pii/S0950584926003228\nhttps://www.youtube.com/watch?v=-GpxKKgoWWg\nhttps://www.youtube.com/watch?v=T4El6dQBnks\nhttps://xplorestaging.ieee.org/document/11534612"
+        },
+        {
+          "name": "web_search (open_page)",
+          "arguments": "https://arxiv.org/abs/2509.14745",
+          "result": "status: completed, 1 source URLs\nhttps://arxiv.org/abs/2509.14745"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 29734,
+        "output": 1496,
+        "total": 31230
+      },
+      "error": ""
+    },
+    {
+      "number": 3,
+      "agent": "Web Research Agent",
+      "task": "الإنتاجية وجودة الشيفرة",
+      "input": "Task: الإنتاجية وجودة الشيفرة\nSearch query: AI coding agents software developer productivity code quality controlled studies 2025 2026\nCollect: نتائج الدراسات الحديثة عن أثر الوكلاء على سرعة الإنجاز والإنتاجية; أثرهم على جودة الشيفرة والاختبارات ومعدل الأخطاء; العوامل التي تؤثر في النتائج، مثل نوع المهمة وخبرة المطور وتعقيد المشروع",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"في ورقة عمل NBER المنقحة في سبتمبر 2026، أظهر تحليل تتبعي لأكثر من 500 ألف مطوّر أن تبنّي الوكلاء التفاعليين والمستقلين ارتبط بزيادة تراكمية في commits، لكن الأثر تضاءل في المراحل اللاحقة: للوكلاء المستقلين ارتفعت المشاريع 80% والإصدارات المنشورة 30%، مقابل 240% في commits. هذه دراسة رصدية بتصميم مطابقة، وليست تجربة عشوائية.\",\n      \"source_url\": \"https://doi.org/10.3386/w35275\",\n      \"source_title\": \"Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools\"\n    },\n    {\n      \"claim\": \"في تجربة عشوائية مضبوطة نُشرت عام 2025، أنجز 16 مطوّراً متمرّساً 246 مهمة في مستودعات مفتوحة المصدر مألوفة لهم؛ زاد وقت الإنجاز 19% عند إتاحة أدوات الذكاء الاصطناعي، رغم أن المشاركين توقعوا تسريعاً. وأشار تحليل الباحثين إلى أن كِبر المستودعات وتعقيدها وضعف موثوقية بعض المخرجات والمراجعة والتنظيف اللاحق عوامل محتملة؛ لذا لا تعمم النتيجة تلقائياً على مهام أخرى أو أدوات أحدث.\",\n      \"source_url\": \"https://arxiv.org/abs/2507.09089\",\n      \"source_title\": \"Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity\"\n    },\n    {\n      \"claim\": \"في دراسة مضبوطة نُشرت عام 2025 قارنت وكيلاً برمجياً بمساعد Copilot، استطاع الوكيل مساعدة المشاركين على إتمام مهام قالوا إن أدواتهم السابقة لم تكن تمكّنهم منها، وخفّض الجهد المطلوب في بعض المهام. لكن الدراسة شملت 20 مشاركاً، معظمهم ذوو خبرة برمجية متوسطة إلى متقدمة، ولم يكن لديهم خبرة سابقة بالوكلاء؛ لذلك لا تثبت مكسباً عاماً في سرعة الإنجاز عبر فرق الإنتاج.\",\n      \"source_url\": \"https://arxiv.org/abs/2507.08149\",\n      \"source_title\": \"Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows\"\n    },\n    {\n      \"claim\": \"تحليل فروق الفروق لمشروعات GitHub التي تبنّت Cursor، المنشور في نوفمبر 2025، وجد ارتفاعاً كبيراً لكنه مؤقت في سرعة التطوير على مستوى المشروع، بالتزامن مع زيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة. هذه مؤشرات جودة بنيوية وليست قياساً مباشراً لمعدل الأخطاء الفعلية أو العيوب التي تصل للمستخدمين.\",\n      \"source_url\": \"https://arxiv.org/abs/2511.04427\",\n      \"source_title\": \"Speed at the Cost of Quality? The Impact of LLM Agent Assistance on Software Development\"\n    },\n    {\n      \"claim\": \"دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطوّراً في 103 مستودعات، وقارنت التغيرات بمجموعة ضابطة من 228 مطوّراً؛ ارتبط تبنّي الوكلاء بزيادة أصغر في مقاييس الانضباط في الاختبار الثلاثة، وبقاء جهد البرمجة مستقراً. لم تجد الدراسة أن تراجع تفصيل المراجعات أو تساهلها يُعزى للوكلاء بعد المقارنة بالمجموعة الضابطة؛ ولا تعني زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\",\n      \"source_url\": \"https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\",\n      \"source_title\": \"Does Working with AI Agents Change How Developers Code, Test, and Review?\"\n    }\n  ],\n  \"not_found\": []\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:04.392645Z",
+      "ended_at": "2026-12-31T02:59:18.173342Z",
+      "duration_seconds": 13.78,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"2025 controlled study AI coding agents developer productivity code quality software engineering study\",\n  \"2025 randomized controlled trial AI coding assistant productivity developer study code quality\",\n  \"2026 AI coding agents productivity controlled study software developers code quality\",\n  \"METR study AI coding tools experienced developers 2025 productivity randomized controlled\"\n]",
+          "result": "status: completed, 28 source URLs\nhttps://aaltodoc.aalto.fi/bitstreams/dfab4e9d-292f-4c78-a9de-44d101b98482/download#page=60\nhttps://arxiv.org/abs/2507.00788\nhttps://arxiv.org/abs/2507.08149\nhttps://arxiv.org/abs/2507.09089\nhttps://arxiv.org/abs/2511.04427\nhttps://blueprintcdn.com/wp-content/uploads/2026/12/Gen-AI-Salz.pdf#page=1\nhttps://courtney-e-miller.github.io/papers/SpeedAtTheCostofQuality_TheImpactofLLMAgentAssistantonSoftwareDevelopment.pdf#page=1\nhttps://doi.org/10.3386/w35275?trk=article-ssr-frontend-pulse_little-text-block#page=2\nhttps://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\nhttps://ieeexplore.ieee.org/document/11121676/\nhttps://kblincoe.github.io/publications/2026_TOSEM_ai_longitudinal.pdf#page=1\nhttps://link.springer.com/article/10.1007/s10664-026-10889-1\nhttps://link.springer.com/article/10.1007/s41019-026-00371-9\nhttps://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf#page=2\nhttps://papers.ssrn.com/sol3/Delivery.cfm/Delivery.cfm?abstractid=6843118&mirid=1&type=2\nhttps://time.com/article/2026/12/30/ai-predictions-2027/\nhttps://www.alphaxiv.org/am/abs/2511.04427\nhttps://www.emergentmind.com/papers/2512.14012\nhttps://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/\nhttps://www.managementsolutions.com/en/publications-and-events/events/industry/vibe-coding-and-ai-assisted-software-development\nhttps://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/?trk=article-ssr-frontend-pulse_little-text-block\nhttps://www.sciencedirect.com/science/article/pii/S1572308926000458\nhttps://www.techradar.com/pro/security/this-new-ai-risk-solidifies-the-need-to-move-to-pqc-more-quickly-microsoft-says-stronger-cryptography-could-be-the-key-to-staying-safe-from-ai-boosted-cyberattacks\nhttps://www.theatlantic.com/ideas/2026/12/ai-regulation-shoppers-consumer-protections/689935/?utm_source=openai\nhttps://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=openai\nhttps://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries\nhttps://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas\nhttps://www.youtube.com/watch?v=mpn57YuYYLA"
+        },
+        {
+          "name": "web_search (open_page)",
+          "arguments": "https://arxiv.org/abs/2507.09089",
+          "result": "status: completed, 1 source URLs\nhttps://arxiv.org/abs/2507.09089"
+        },
+        {
+          "name": "web_search (find_in_page)",
+          "arguments": "https://arxiv.org/abs/2507.08149",
+          "result": "status: completed, 1 source URLs\nhttps://arxiv.org/abs/2507.08149"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 27753,
+        "output": 1480,
+        "total": 29233
+      },
+      "error": ""
+    },
+    {
+      "number": 4,
+      "agent": "Web Research Agent",
+      "task": "المخاطر والضوابط",
+      "input": "Task: المخاطر والضوابط\nSearch query: AI coding agents software engineering security reliability risks human review governance 2025 2026\nCollect: مخاطر الشيفرة غير الصحيحة أو غير الآمنة التي قد ينتجها الوكلاء; المخاطر المرتبطة بمنح الوكلاء صلاحية الوصول إلى المستودعات والأدوات والبيانات; الضوابط المناسبة للمراجعة والاختبار والأمن والحوكمة",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"في دراسة منشورة عام 2025 حلّلت أكثر من 12,000 إجراء لوكلاء برمجة على 93 مهمة إعداد برمجية، احتوت 21% من مسارات الوكلاء على الأقل على إجراء غير آمن؛ وكان كشف المعلومات (CWE-200) أكثر فئات الثغرات شيوعًا في الدراسة.\",\n      \"source_url\": \"https://arxiv.org/abs/2507.09329\",\n      \"source_title\": \"When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents\"\n    },\n    {\n      \"claim\": \"أظهر معيار SecureAgentBench المنشور عام 2025 أن أفضل نتيجة بين الوكلاء المختبرين كانت 15.2% فقط لحلول صحيحة وظيفيًا وآمنة معًا؛ كما وُجدت حالات كان فيها الكود يعمل لكنه أدخل ثغرات جديدة.\",\n      \"source_url\": \"https://arxiv.org/abs/2509.22097\",\n      \"source_title\": \"SecureAgentBench: Benchmarking Secure Code Generation under Realistic Vulnerability Scenarios\"\n    },\n    {\n      \"claim\": \"دراسة أمنية منشورة عام 2025 فحصت ثمانية وكلاء برمجة وحددت 15 مشكلة أمنية؛ واستُخدمت هذه المشكلات لإثبات تنفيذ أوامر اعتباطية في خمسة وكلاء واستخراج بيانات على نطاق واسع من أربعة، من دون تفاعل أو موافقة المستخدم في التجارب.\",\n      \"source_url\": \"https://arxiv.org/abs/2509.24240\",\n      \"source_title\": \"Takedown: How It’s Done in Modern Coding Agent Exploits\"\n    },\n    {\n      \"claim\": \"يوصي OWASP بتقليل أدوات الوكيل ووظائفها وصلاحياتها إلى الحد اللازم، وتجنب الأدوات المفتوحة واسعة الأثر مثل تشغيل أوامر shell متى أمكن، وفرض تحقق وصلاحيات في الأنظمة اللاحقة؛ كما يوصي بموافقة بشرية للإجراءات عالية الأثر وبالتسجيل والمراقبة.\",\n      \"source_url\": \"https://genai.owasp.org/llmrisk/llm062025-excessive-agency/\",\n      \"source_title\": \"LLM06:2025 Excessive Agency\"\n    },\n    {\n      \"claim\": \"توصي وثائق GitHub بمراجعة واختبار مخرجات وكيل البرمجة قبل الدمج، لأن الكود قد يكون صحيح الصياغة لكنه غير آمن؛ وتشمل الضوابط مراجعة الأوامر قبل تنفيذها، وتحديد الأدوات والصلاحيات لكل جلسة، واختبار الوكلاء والأدوات والخطافات، وتدقيق اتصالات MCP.\",\n      \"source_url\": \"https://docs.github.com/en/copilot/responsible-use/agents\",\n      \"source_title\": \"Application card: GitHub Copilot Agents\"\n    }\n  ],\n  \"not_found\": []\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:04.394644Z",
+      "ended_at": "2026-12-31T02:59:14.799981Z",
+      "duration_seconds": 10.41,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"2025 AI coding agents security risks human review software engineering official research\",\n  \"2025 agentic AI coding security repository permissions tool access official guidance\",\n  \"OWASP Agentic AI threats 2025 coding agents least privilege human approval\",\n  \"2026 AI coding agents software engineering reliability security governance\"\n]",
+          "result": "status: completed, 28 source URLs\nhttps://arxiv.org/abs/2507.09329\nhttps://arxiv.org/abs/2509.22097\nhttps://arxiv.org/abs/2509.24240\nhttps://arxiv.org/abs/2608.13867\nhttps://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html\nhttps://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text\nhttps://cheatsheetseries.owasp.org/cheatsheets/Secure_Coding_with_AI_Cheat_Sheet.html?trk=public_post_comment-text\nhttps://docs.github.com/en/copilot/responsible-use/agents?ref=hackernoon.com\nhttps://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/\nhttps://genai.owasp.org/download/45674/?tmstv=1739819891#page=14\nhttps://genai.owasp.org/download/49059/?tmstv=1753666640#page=65\nhttps://genai.owasp.org/llmrisk/llm062025-excessive-agency/\nhttps://github.github.com/gh-aw/introduction/ai-transparency/\nhttps://link.springer.com/article/10.1007/s41019-026-00371-9\nhttps://moneyweek.com/investments/tech-stocks/humanoid-robots-and-elon-musk\nhttps://openreview.net/pdf/f839b478273f2f4915eacf25a9a217e36cc1b9de.pdf#page=1\nhttps://time.com/article/2026/12/30/ai-predictions-2027/\nhttps://www.bairesdev.com/files/Dev_Barometer_Q4_2026_White_Paper.pdf#page=9\nhttps://www.jetbrains.com/pages/ai-agents/security/security-best-practices/\nhttps://www.mckinsey.com.br/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/the%20top%20trends%20in%20tech%202026/mckinsey%20technology%20trends%20outlook%202026.pdf#page=19\nhttps://www.sciencedirect.com/science/article/abs/pii/S0950584926003228\nhttps://www.softwareimprovementgroup.com/publications/state-of-software-2026/\nhttps://www.techradar.com/pro/deepseeks-latest-open-weight-ai-tops-hacking-benchmark-with-a-23-cent-break-in-but-13-frontier-models-refused-to-attack\nhttps://www.techradar.com/pro/quote-of-the-day-by-cisco-president-jeetendra-patel-70-percent-of-our-portfolio-will-be-100-percent-written-with-ai-projecting-the-decline-of-manual-software-development\nhttps://www.techtarget.com/news/autonomous-ai-coding-agents-demand-a-new-security-strategy/876252/\nhttps://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=openai\nhttps://www.tomsguide.com/ai/google-warns-gemini-may-start-refusing-some-prompts-as-new-encryption-guardrails-roll-out\nhttps://www.youtube.com/watch?v=_u-5XEu8fiU"
+        },
+        {
+          "name": "web_search (open_page)",
+          "arguments": "https://arxiv.org/abs/2507.09329",
+          "result": "status: completed, 1 source URLs\nhttps://arxiv.org/abs/2507.09329"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 21560,
+        "output": 1108,
+        "total": 22668
+      },
+      "error": ""
+    },
+    {
+      "number": 5,
+      "agent": "Web Research Agent",
+      "task": "الأدوار والمهارات",
+      "input": "Task: الأدوار والمهارات\nSearch query: AI agents impact software developer roles skills teams 2025 2026 research\nCollect: كيف تتغير مسؤوليات المطورين والمهارات المطلوبة مع انتشار الوكلاء; أثر الوكلاء على تنظيم فرق البرمجيات والتوظيف والتدريب; ما تدعمه الأدلة الحالية بشأن الأثر طويل الأجل على المهن",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"وجدت دراسة عمل مؤرخة 6 نوفمبر 2026، تستخدم بيانات 5,414 شركة متعددة الجنسيات، أن اعتماد GitHub Copilot ارتبط بعد عام بانخفاض التوظيف التقني الفصلي 29% لدى الشركات التي تبنت الأداة بسبب مواعيد مراجعة العقود؛ وكان التراجع متركزًا في الوظائف المبتدئة كثيفة البرمجة، من دون أثر ملحوظ على التسريح أو إجمالي عدد العاملين التقنيين. وهذا دليل مبكر على تغير التوظيف، لا حكم نهائي على المهن على المدى الطويل.\",\n      \"source_url\": \"https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf\",\n      \"source_title\": \"AI-Assisted Programming and Labor Demand\"\n    },\n    {\n      \"claim\": \"تُظهر الدراسة نفسها أن توظيف المهندسين ذوي الخبرة ظل مستقرًا إجمالًا، لكن متطلبات بعض الوظائف ارتفعت: زادت الخبرة المحتملة للموظفين الجدد ذوي الخبرة بنحو 1.3 سنة، وارتفعت حصة حاملي الماجستير أو الدكتوراه 4.7 نقاط مئوية. وتشير إلى انتقال جزء من العمل نحو هندسة الأنظمة والحكم على المجال ومراجعة الشيفرة المولدة ودمجها.\",\n      \"source_url\": \"https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf\",\n      \"source_title\": \"AI-Assisted Programming and Labor Demand\"\n    },\n    {\n      \"claim\": \"دراسة منشورة عام 2026 عن اعتماد Copilot لدى الشركات وجدت ارتباطًا بزيادة احتمال توظيف مهندسي البرمجيات شهريًا بنحو 3–5%، مدفوعًا بالتعيينات المبتدئة؛ كما امتلك الموظفون الجدد مهارات غير برمجية أكثر بنحو 5% من دون انخفاض في مهارات البرمجة. تختلف هذه النتيجة عن الدراسة الأوسع لعام 2026، ما يؤكد أن نتائج التوظيف تعتمد على العينة والمنهج والسياق.\",\n      \"source_url\": \"https://onlinelibrary.wiley.com/doi/10.1111/coep.70035\",\n      \"source_title\": \"Firms' GitHub Copilot adoption and labor market outcomes for software engineers\"\n    },\n    {\n      \"claim\": \"في دراسة نوعية لاستخدام وكلاء البرمجة شملت ملاحظات ميدانية لـ13 مطورًا واستبيانات لـ99، أفاد المطورون ذوو الخبرة بأنهم يستفيدون من الوكلاء لكنهم يحتفظون بالتحكم في التصميم والتنفيذ، مستندين إلى خبرتهم لضبط سلوك الوكيل وحماية جودة البرمجيات. وهذا يدعم أهمية مهارات صياغة المتطلبات والمراجعة والحكم الهندسي، لا مجرد إنتاج الشيفرة.\",\n      \"source_url\": \"https://arxiv.org/abs/2512.14012\",\n      \"source_title\": \"Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025\"\n    },\n    {\n      \"claim\": \"يشير تحليل McKinsey المنشور في 2026 إلى نموذج محتمل لإعادة تنظيم الفرق: شركة تقنية أعادت تشكيل فرق المنتجات من مجموعات من 8–10 أشخاص إلى فرق من 4–6، مع تولي مديري المنتجات تحديد المطلوب والمطورين البناء، وإسناد مهام بينية للوكلاء. ويذكر التحليل أن إدخال الأدوات وحده لم يكن كافيًا؛ فتغيير الأدوار وأساليب العمل جزء من التحول، لكن المثال لا يثبت أن هذا الحجم أو التنظيم مناسب لكل الفرق.\",\n      \"source_url\": \"https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle\",\n      \"source_title\": \"Rethinking agentic product development\"\n    }\n  ],\n  \"not_found\": [\n    \"لا تقدم الأدلة التي عُثر عليها نتيجة حاسمة عن الأثر طويل الأجل لوكلاء الذكاء الاصطناعي على إجمالي وظائف المطورين أو المسارات المهنية؛ فالدراسات المتاحة حديثة، وتقيس غالبًا أدوات مساعدة محددة أو فترات متابعة قصيرة.\"\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:04.394644Z",
+      "ended_at": "2026-12-31T02:59:18.789145Z",
+      "duration_seconds": 14.39,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"AI agents impact software developer roles skills teams 2025 2026 research\",\n  \"2025 research generative AI software developers roles skills teams agentic AI workforce\",\n  \"2025 software engineering AI agents developer productivity hiring training research study\"\n]",
+          "result": "status: completed, 29 source URLs\nhttps://apnews.com/article/a51f30e04f8287febea1b03cefcbf938\nhttps://arxiv.org/abs/2507.03156\nhttps://arxiv.org/abs/2507.08149\nhttps://arxiv.org/abs/2512.14012\nhttps://arxiv.org/abs/2605.23135\nhttps://ieeexplore.ieee.org/document/11121676/\nhttps://link.springer.com/article/10.1007/s10664-026-10917-0\nhttps://link.springer.com/article/10.1007/s12599-026-00998-y\nhttps://link.springer.com/article/10.1007/s41019-026-00371-9\nhttps://people.cs.uchicago.edu/~brianhempel/Professional%20Software%20Developers%20Don%E2%80%99t%20Vibe%2C%20They%20Control-%20AI%20Agent%20Use%20for%20Coding%20in%202025%20%28preprint%20arxiv%20v1%29.pdf#page=1\nhttps://pure.tue.nl/ws/portalfiles/portal/383969054/3715111.pdf#page=15\nhttps://time.com/article/2026/12/28/grading-2026-ai-predictions/\nhttps://time.com/article/2026/12/30/ai-predictions-2027/\nhttps://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats\nhttps://www.capgemini.com/wp-content/uploads/2025/07/Final-Web-Version-Report-AI-Agents.pdf?trk=public_post_comment-text#page=76\nhttps://www.gamesradar.com/games/this-is-f-king-insane-what-does-generative-ai-mean-for-video-game-development/\nhttps://www.itpro.com/it-leadership/technology-planning/what-were-the-biggest-lessons-from-2026\nhttps://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf#page=1\nhttps://www.mckinsey.com/featured-insights/mckinsey-explainers/ai-powered-software-development-how-technology-is-rewriting-the-rules\nhttps://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle?trk=public_post_comment-text\nhttps://www.mckinsey.com/~/media/mckinsey/business%20functions/mckinsey%20digital/our%20insights/the%20top%20trends%20in%20tech%202025/mckinsey-technology-trends-outlook-2025.pdf#page=16\nhttps://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/agents%20robots%20and%20us%20skill%20partnerships%20in%20the%20age%20of%20ai/agents-robots-and-us-skill-partnerships-in-the-age-of-ai-vf-final1.pdf#page=51\nhttps://www.microsoft.com/en-us/research/publication/the-effects-of-generative-ai-on-high-skilled-work-evidence-from-three-field-experiments-with-software-developers/?trk=article-ssr-frontend-pulse_little-text-block\nhttps://www.microsoft.com/en-us/research/publication/the-space-of-ai-real-world-lessons-on-ais-impact-on-developers/\nhttps://www.onlinelibrary.wiley.com/doi/10.1111/coep.70035\nhttps://www.sciencedirect.com/science/article/pii/S0164121226004279\nhttps://www.techradar.com/pro/why-redeployment-should-come-before-ai-driven-job-cuts\nhttps://www.theatlantic.com/family/2026/12/ai-cooking-robots/689817/?utm_source=openai\nhttps://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/?utm_source=openai"
+        },
+        {
+          "name": "web_search (open_page)",
+          "arguments": "https://www.onlinelibrary.wiley.com/doi/10.1111/coep.70035",
+          "result": "status: completed, 1 source URLs\nhttps://www.onlinelibrary.wiley.com/doi/10.1111/coep.70035"
+        },
+        {
+          "name": "web_search (find_in_page)",
+          "arguments": "https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf#page=1",
+          "result": "status: completed, 1 source URLs\nhttps://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf#page=1"
+        },
+        {
+          "name": "web_search (open_page)",
+          "arguments": "",
+          "result": "status: searching, 0 source URLs\n"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 27723,
+        "output": 1197,
+        "total": 28920
+      },
+      "error": ""
+    },
+    {
+      "number": 6,
+      "agent": "Research Analyst Agent",
+      "task": "Analyse the findings",
+      "input": "Research question: كيف تغير وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\n\nFindings (source number in brackets):\n\nTask: تغيّر سير العمل - success\n- [14] في دراسة منشورة عام 2025 حلّل الباحثون 567 طلب دمج أنشأها Claude Code في 157 مشروعًا مفتوح المصدر؛ استُخدم الوكلاء خصوصًا لإعادة الهيكلة والتوثيق والاختبارات. دُمج 83.8% من الطلبات، لكن 45.1% من الطلبات المدمجة احتاجت تعديلات بشرية، لا سيما لإصلاح الأخطاء والتوافق مع معايير المشروع.\n- [9] دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطورًا في 103 مستودعات، ووجدت بعد تبنّي الوكلاء زيادة في طول وصف طلبات الدمج بنسبة 76.8% وتحسنًا أصغر لكنه متسق في مقاييس الاختبار، مع بقاء جهد البرمجة مستقرًا. لم تجد الدراسة أن تغيّر سلوك المراجعة سببه الوكلاء؛ إذ ظهرت اتجاهات مشابهة في مجموعات المقارنة، ما يشير إلى أن التعاون يتجه إلى توثيق أوضح واختبار أكثر، لا إلى اختفاء دور المطور.\n- [15] في تقييم إنتاجي امتد عامًا ونُشر عام 2026، شغّلت Atlassian وكيل مراجعة الشيفرة Rovo Dev في أكثر من 1,900 مستودع، وولّد أكثر من 54,000 تعليق. ارتبط استخدامه بتقليص وسيط دورة طلب الدمج 30.8% وخفض التعليقات المكتوبة بشريًا 35.6%؛ كما أدت 38.7% من تعليقاته إلى تغيير لاحق في الشيفرة، مع استمرار دور الحكم البشري.\n- [16] في مثال موثق من فريق GitHub، بحث البشر أولًا عن معلومات واجهات التحقق من أنواع الرموز السرية، ثم حوّلوا النتائج إلى تذكرة مفصلة؛ نفّذ Copilot التغييرات وفتح طلبات دمج، وخضعت الشيفرة للاختبارات الآلية والمراجعة البشرية قبل النشر. مكّن هذا سير العمل الفريق من إضافة نحو 90 نوعًا جديدًا خلال أسابيع، بعد أن استغرق الوصول إلى 32 نوعًا عدة أشهر؛ كما وزّع العمل القابل للتكرار على عدة وكلاء بالتوازي.\n\nTask: الإنتاجية وجودة الشيفرة - success\n- [5] في ورقة عمل NBER المنقحة في سبتمبر 2026، أظهر تحليل تتبعي لأكثر من 500 ألف مطوّر أن تبنّي الوكلاء التفاعليين والمستقلين ارتبط بزيادة تراكمية في commits، لكن الأثر تضاءل في المراحل اللاحقة: للوكلاء المستقلين ارتفعت المشاريع 80% والإصدارات المنشورة 30%، مقابل 240% في commits. هذه دراسة رصدية بتصميم مطابقة، وليست تجربة عشوائية.\n- [6] في تجربة عشوائية مضبوطة نُشرت عام 2025، أنجز 16 مطوّراً متمرّساً 246 مهمة في مستودعات مفتوحة المصدر مألوفة لهم؛ زاد وقت الإنجاز 19% عند إتاحة أدوات الذكاء الاصطناعي، رغم أن المشاركين توقعوا تسريعاً. وأشار تحليل الباحثين إلى أن كِبر المستودعات وتعقيدها وضعف موثوقية بعض المخرجات والمراجعة والتنظيف اللاحق عوامل محتملة؛ لذا لا تعمم النتيجة تلقائياً على مهام أخرى أو أدوات أحدث.\n- [7] في دراسة مضبوطة نُشرت عام 2025 قارنت وكيلاً برمجياً بمساعد Copilot، استطاع الوكيل مساعدة المشاركين على إتمام مهام قالوا إن أدواتهم السابقة لم تكن تمكّنهم منها، وخفّض الجهد المطلوب في بعض المهام. لكن الدراسة شملت 20 مشاركاً، معظمهم ذوو خبرة برمجية متوسطة إلى متقدمة، ولم يكن لديهم خبرة سابقة بالوكلاء؛ لذلك لا تثبت مكسباً عاماً في سرعة الإنجاز عبر فرق الإنتاج.\n- [8] تحليل فروق الفروق لمشروعات GitHub التي تبنّت Cursor، المنشور في نوفمبر 2025، وجد ارتفاعاً كبيراً لكنه مؤقت في سرعة التطوير على مستوى المشروع، بالتزامن مع زيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة. هذه مؤشرات جودة بنيوية وليست قياساً مباشراً لمعدل الأخطاء الفعلية أو العيوب التي تصل للمستخدمين.\n- [9] دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطوّراً في 103 مستودعات، وقارنت التغيرات بمجموعة ضابطة من 228 مطوّراً؛ ارتبط تبنّي الوكلاء بزيادة أصغر في مقاييس الانضباط في الاختبار الثلاثة، وبقاء جهد البرمجة مستقراً. لم تجد الدراسة أن تراجع تفصيل المراجعات أو تساهلها يُعزى للوكلاء بعد المقارنة بالمجموعة الضابطة؛ ولا تعني زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\n\nTask: المخاطر والضوابط - success\n- [1] في دراسة منشورة عام 2025 حلّلت أكثر من 12,000 إجراء لوكلاء برمجة على 93 مهمة إعداد برمجية، احتوت 21% من مسارات الوكلاء على الأقل على إجراء غير آمن؛ وكان كشف المعلومات (CWE-200) أكثر فئات الثغرات شيوعًا في الدراسة.\n- [2] أظهر معيار SecureAgentBench المنشور عام 2025 أن أفضل نتيجة بين الوكلاء المختبرين كانت 15.2% فقط لحلول صحيحة وظيفيًا وآمنة معًا؛ كما وُجدت حالات كان فيها الكود يعمل لكنه أدخل ثغرات جديدة.\n- [3] دراسة أمنية منشورة عام 2025 فحصت ثمانية وكلاء برمجة وحددت 15 مشكلة أمنية؛ واستُخدمت هذه المشكلات لإثبات تنفيذ أوامر اعتباطية في خمسة وكلاء واستخراج بيانات على نطاق واسع من أربعة، من دون تفاعل أو موافقة المستخدم في التجارب.\n- [4] يوصي OWASP بتقليل أدوات الوكيل ووظائفها وصلاحياتها إلى الحد اللازم، وتجنب الأدوات المفتوحة واسعة الأثر مثل تشغيل أوامر shell متى أمكن، وفرض تحقق وصلاحيات في الأنظمة اللاحقة؛ كما يوصي بموافقة بشرية للإجراءات عالية الأثر وبالتسجيل والمراقبة.\n\nTask: الأدوار والمهارات - success\n- [10] وجدت دراسة عمل مؤرخة 6 نوفمبر 2026، تستخدم بيانات 5,414 شركة متعددة الجنسيات، أن اعتماد GitHub Copilot ارتبط بعد عام بانخفاض التوظيف التقني الفصلي 29% لدى الشركات التي تبنت الأداة بسبب مواعيد مراجعة العقود؛ وكان التراجع متركزًا في الوظائف المبتدئة كثيفة البرمجة، من دون أثر ملحوظ على التسريح أو إجمالي عدد العاملين التقنيين. وهذا دليل مبكر على تغير التوظيف، لا حكم نهائي على المهن على المدى الطويل.\n- [10] تُظهر الدراسة نفسها أن توظيف المهندسين ذوي الخبرة ظل مستقرًا إجمالًا، لكن متطلبات بعض الوظائف ارتفعت: زادت الخبرة المحتملة للموظفين الجدد ذوي الخبرة بنحو 1.3 سنة، وارتفعت حصة حاملي الماجستير أو الدكتوراه 4.7 نقاط مئوية. وتشير إلى انتقال جزء من العمل نحو هندسة الأنظمة والحكم على المجال ومراجعة الشيفرة المولدة ودمجها.\n- [11] دراسة منشورة عام 2026 عن اعتماد Copilot لدى الشركات وجدت ارتباطًا بزيادة احتمال توظيف مهندسي البرمجيات شهريًا بنحو 3–5%، مدفوعًا بالتعيينات المبتدئة؛ كما امتلك الموظفون الجدد مهارات غير برمجية أكثر بنحو 5% من دون انخفاض في مهارات البرمجة. تختلف هذه النتيجة عن الدراسة الأوسع لعام 2026، ما يؤكد أن نتائج التوظيف تعتمد على العينة والمنهج والسياق.\n- [12] في دراسة نوعية لاستخدام وكلاء البرمجة شملت ملاحظات ميدانية لـ13 مطورًا واستبيانات لـ99، أفاد المطورون ذوو الخبرة بأنهم يستفيدون من الوكلاء لكنهم يحتفظون بالتحكم في التصميم والتنفيذ، مستندين إلى خبرتهم لضبط سلوك الوكيل وحماية جودة البرمجيات. وهذا يدعم أهمية مهارات صياغة المتطلبات والمراجعة والحكم الهندسي، لا مجرد إنتاج الشيفرة.\n- [13] يشير تحليل McKinsey المنشور في 2026 إلى نموذج محتمل لإعادة تنظيم الفرق: شركة تقنية أعادت تشكيل فرق المنتجات من مجموعات من 8–10 أشخاص إلى فرق من 4–6، مع تولي مديري المنتجات تحديد المطلوب والمطورين البناء، وإسناد مهام بينية للوكلاء. ويذكر التحليل أن إدخال الأدوات وحده لم يكن كافيًا؛ فتغيير الأدوار وأساليب العمل جزء من التحول، لكن المثال لا يثبت أن هذا الحجم أو التنظيم مناسب لكل الفرق.\n- NOT FOUND: لا تقدم الأدلة التي عُثر عليها نتيجة حاسمة عن الأثر طويل الأجل لوكلاء الذكاء الاصطناعي على إجمالي وظائف المطورين أو المسارات المهنية؛ فالدراسات المتاحة حديثة، وتقيس غالبًا أدوات مساعدة محددة أو فترات متابعة قصيرة.\n\nSources:\n[1] When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents - https://arxiv.org/abs/2507.09329\n[2] SecureAgentBench: Benchmarking Secure Code Generation under Realistic Vulnerability Scenarios - https://arxiv.org/abs/2509.22097\n[3] Takedown: How It’s Done in Modern Coding Agent Exploits - https://arxiv.org/abs/2509.24240\n[4] LLM06:2025 Excessive Agency - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/\n[5] Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools - https://doi.org/10.3386/w35275\n[6] Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - https://arxiv.org/abs/2507.09089\n[7] Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows - https://arxiv.org/abs/2507.08149\n[8] Speed at the Cost of Quality? The Impact of LLM Agent Assistance on Software Development - https://arxiv.org/abs/2511.04427\n[9] Does Working with AI Agents Change How Developers Code, Test, and Review? - https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\n[10] AI-Assisted Programming and Labor Demand - https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf\n[11] Firms' GitHub Copilot adoption and labor market outcomes for software engineers - https://onlinelibrary.wiley.com/doi/10.1111/coep.70035\n[12] Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025 - https://arxiv.org/abs/2512.14012\n[13] Rethinking agentic product development - https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle\n[14] On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub - https://arxiv.org/abs/2509.14745\n[15] RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian - https://arxiv.org/abs/2601.01129\n[16] How we accelerated Secret Protection engineering with Copilot - https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/",
+      "output": "{\n  \"key_points\": [\n    {\n      \"text\": \"تُستخدم وكلاء البرمجة في مهام مثل إعادة الهيكلة والتوثيق والاختبار ومراجعة الشيفرة، كما يمكن توزيع المهام القابلة للتكرار على عدة وكلاء بالتوازي.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"يمكن للوكلاء تسريع بعض مراحل التطوير وتوسيع ما يستطيع المطورون إنجازه، لكن مكاسب السرعة ليست عامة أو مضمونة؛ فقد ارتفع وقت الإنجاز في تجربة لمطورين متمرسين، بينما ظهرت مكاسب في سياقات ومقاييس أخرى.\",\n      \"source_ids\": [\n        5,\n        6,\n        7,\n        8,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"لا تعني زيادة الإنتاجية بالضرورة تحسن جودة الشيفرة؛ فقد ارتبط استخدام Cursor بزيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة، كما أظهرت اختبارات الأمان أن صحة عمل الكود لا تضمن خلوه من الثغرات.\",\n      \"source_ids\": [\n        2,\n        8\n      ]\n    },\n    {\n      \"text\": \"تظل المراجعة والحكم البشري جزءًا من سير العمل؛ فكثير من طلبات الدمج المولّدة احتاجت تعديلات بشرية، واستمرت مراجعة الشيفرة قبل النشر في المثال الموثق.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"تثير الوكلاء مخاطر أمنية تشمل إجراءات غير آمنة، وإدخال ثغرات، وإمكان تنفيذ أوامر أو استخراج بيانات في تجارب استغلال؛ وتوصي الإرشادات بتقييد الصلاحيات والأدوات، والموافقة البشرية على الإجراءات عالية الأثر، والتسجيل والمراقبة.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"يتحول جزء من عمل المطورين نحو تحديد المتطلبات، وضبط الوكيل، ومراجعة الشيفرة المولّدة ودمجها، مع بقاء الخبرة والحكم الهندسي مهمين.\",\n      \"source_ids\": [\n        10,\n        12,\n        13\n      ]\n    }\n  ],\n  \"similarities\": [\n    {\n      \"text\": \"تُظهر نتائج سير العمل أن أتمتة الوكلاء لا تلغي دور البشر: فالتغييرات المولّدة قد تحتاج إلى إصلاح أو مواءمة مع معايير المشروع، وتظل المراجعة البشرية حاضرة قبل اعتمادها.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"تؤكد نتائج الاستخدام المهني وإعادة تنظيم الفرق أهمية تحديد العمل المطلوب ومراقبة مخرجات الوكيل، بدل الاكتفاء بتوليد الشيفرة.\",\n      \"source_ids\": [\n        12,\n        13\n      ]\n    },\n    {\n      \"text\": \"تتفق نتائج الجودة والأمان على أن نجاح الشيفرة وظيفيًا أو زيادة نشاط الاختبار لا يكفي وحده لإثبات خلوها من العيوب أو الثغرات.\",\n      \"source_ids\": [\n        2,\n        8,\n        9\n      ]\n    }\n  ],\n  \"differences\": [\n    {\n      \"text\": \"تختلف آثار الوكلاء على الإنتاجية بحسب السياق والمقياس: ارتبط التبني بزيادة تراكمية في commits وفي بعض الحالات بتسارع مؤقت، لكن تجربة مضبوطة على مطورين متمرسين وجدت زيادة في وقت الإنجاز.\",\n      \"source_ids\": [\n        5,\n        6,\n        8\n      ]\n    },\n    {\n      \"text\": \"تختلف نتائج سوق العمل: ارتبطت إحدى الدراسات بانخفاض التوظيف التقني الفصلي، ولا سيما في الوظائف المبتدئة كثيفة البرمجة، بينما وجدت دراسة أخرى زيادة في احتمال توظيف مهندسي البرمجيات مدفوعة بالتعيينات المبتدئة.\",\n      \"source_ids\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"text\": \"تختلف قوة الاستدلال بين نتائج الإنتاجية: بعضها رصدي أو قائم على مطابقة ومقارنة مشروعات، بينما تقدم دراسة أخرى تجربة عشوائية مضبوطة، ولذلك لا تقيس النتائج الشيء نفسه ولا تتيح التعميم بالطريقة ذاتها.\",\n      \"source_ids\": [\n        5,\n        6,\n        8,\n        9\n      ]\n    }\n  ],\n  \"trends\": [\n    {\n      \"text\": \"يتجه سير العمل إلى طلبات دمج أوضح وإلى نشاط اختبار أكبر بدرجة محدودة، مع بقاء جهد البرمجة مستقرًا وعدم ثبوت أن تغير سلوك المراجعة سببه الوكلاء.\",\n      \"source_ids\": [\n        9\n      ]\n    },\n    {\n      \"text\": \"تبدو مكاسب الإنتاجية متفاوتة، وقد تكون مؤقتة أو أكبر في إنتاج الشيفرة من تحويلها إلى مشاريع وإصدارات منشورة.\",\n      \"source_ids\": [\n        5,\n        8\n      ]\n    },\n    {\n      \"text\": \"يرتبط إدخال الوكلاء بتحول محتمل من كتابة الشيفرة وحدها إلى تنسيق المهام وتحديد المتطلبات والمراجعة والدمج، لكن إعادة تنظيم الفرق ليست نتيجة ثابتة أو قابلة للتعميم من الأمثلة المتاحة.\",\n      \"source_ids\": [\n        10,\n        12,\n        13\n      ]\n    }\n  ],\n  \"conflicting_information\": [\n    \"تختلف الدراسات بشأن اتجاه التوظيف بعد اعتماد أدوات الذكاء الاصطناعي: إحداها ترصد انخفاضًا في التوظيف التقني، وأخرى ترصد زيادة في احتمال توظيف مهندسي البرمجيات، مع اختلاف العينات والمنهج والسياق.\"\n  ],\n  \"missing_information\": [\n    \"لا تحسم الأدلة المتاحة الأثر طويل الأجل للوكلاء على إجمالي وظائف المطورين أو المسارات المهنية.\",\n    \"لا تقيس مؤشرات الجودة البنيوية المذكورة مباشرةً معدل العيوب الفعلية أو الأخطاء التي تصل إلى المستخدمين.\",\n    \"لا تثبت زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\",\n    \"لا تسمح نتائج بعض الدراسات، بسبب صغر العينات أو اختلاف المهام والأدوات أو اعتماد التصاميم الرصدية، بتعميم مكاسب السرعة على فرق الإنتاج عمومًا.\"\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:19.520143Z",
+      "ended_at": "2026-12-31T02:59:28.653204Z",
+      "duration_seconds": 9.13,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 3072,
+        "output": 1641,
+        "total": 4713
+      },
+      "error": ""
+    },
+    {
+      "number": 7,
+      "agent": "Report Writer Agent",
+      "task": "Write the report",
+      "input": "Write in: Arabic\n\nResearch question: كيف تغير وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\n\nFindings (source number in brackets):\n\nTask: تغيّر سير العمل - success\n- [14] في دراسة منشورة عام 2025 حلّل الباحثون 567 طلب دمج أنشأها Claude Code في 157 مشروعًا مفتوح المصدر؛ استُخدم الوكلاء خصوصًا لإعادة الهيكلة والتوثيق والاختبارات. دُمج 83.8% من الطلبات، لكن 45.1% من الطلبات المدمجة احتاجت تعديلات بشرية، لا سيما لإصلاح الأخطاء والتوافق مع معايير المشروع.\n- [9] دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطورًا في 103 مستودعات، ووجدت بعد تبنّي الوكلاء زيادة في طول وصف طلبات الدمج بنسبة 76.8% وتحسنًا أصغر لكنه متسق في مقاييس الاختبار، مع بقاء جهد البرمجة مستقرًا. لم تجد الدراسة أن تغيّر سلوك المراجعة سببه الوكلاء؛ إذ ظهرت اتجاهات مشابهة في مجموعات المقارنة، ما يشير إلى أن التعاون يتجه إلى توثيق أوضح واختبار أكثر، لا إلى اختفاء دور المطور.\n- [15] في تقييم إنتاجي امتد عامًا ونُشر عام 2026، شغّلت Atlassian وكيل مراجعة الشيفرة Rovo Dev في أكثر من 1,900 مستودع، وولّد أكثر من 54,000 تعليق. ارتبط استخدامه بتقليص وسيط دورة طلب الدمج 30.8% وخفض التعليقات المكتوبة بشريًا 35.6%؛ كما أدت 38.7% من تعليقاته إلى تغيير لاحق في الشيفرة، مع استمرار دور الحكم البشري.\n- [16] في مثال موثق من فريق GitHub، بحث البشر أولًا عن معلومات واجهات التحقق من أنواع الرموز السرية، ثم حوّلوا النتائج إلى تذكرة مفصلة؛ نفّذ Copilot التغييرات وفتح طلبات دمج، وخضعت الشيفرة للاختبارات الآلية والمراجعة البشرية قبل النشر. مكّن هذا سير العمل الفريق من إضافة نحو 90 نوعًا جديدًا خلال أسابيع، بعد أن استغرق الوصول إلى 32 نوعًا عدة أشهر؛ كما وزّع العمل القابل للتكرار على عدة وكلاء بالتوازي.\n\nTask: الإنتاجية وجودة الشيفرة - success\n- [5] في ورقة عمل NBER المنقحة في سبتمبر 2026، أظهر تحليل تتبعي لأكثر من 500 ألف مطوّر أن تبنّي الوكلاء التفاعليين والمستقلين ارتبط بزيادة تراكمية في commits، لكن الأثر تضاءل في المراحل اللاحقة: للوكلاء المستقلين ارتفعت المشاريع 80% والإصدارات المنشورة 30%، مقابل 240% في commits. هذه دراسة رصدية بتصميم مطابقة، وليست تجربة عشوائية.\n- [6] في تجربة عشوائية مضبوطة نُشرت عام 2025، أنجز 16 مطوّراً متمرّساً 246 مهمة في مستودعات مفتوحة المصدر مألوفة لهم؛ زاد وقت الإنجاز 19% عند إتاحة أدوات الذكاء الاصطناعي، رغم أن المشاركين توقعوا تسريعاً. وأشار تحليل الباحثين إلى أن كِبر المستودعات وتعقيدها وضعف موثوقية بعض المخرجات والمراجعة والتنظيف اللاحق عوامل محتملة؛ لذا لا تعمم النتيجة تلقائياً على مهام أخرى أو أدوات أحدث.\n- [7] في دراسة مضبوطة نُشرت عام 2025 قارنت وكيلاً برمجياً بمساعد Copilot، استطاع الوكيل مساعدة المشاركين على إتمام مهام قالوا إن أدواتهم السابقة لم تكن تمكّنهم منها، وخفّض الجهد المطلوب في بعض المهام. لكن الدراسة شملت 20 مشاركاً، معظمهم ذوو خبرة برمجية متوسطة إلى متقدمة، ولم يكن لديهم خبرة سابقة بالوكلاء؛ لذلك لا تثبت مكسباً عاماً في سرعة الإنجاز عبر فرق الإنتاج.\n- [8] تحليل فروق الفروق لمشروعات GitHub التي تبنّت Cursor، المنشور في نوفمبر 2025، وجد ارتفاعاً كبيراً لكنه مؤقت في سرعة التطوير على مستوى المشروع، بالتزامن مع زيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة. هذه مؤشرات جودة بنيوية وليست قياساً مباشراً لمعدل الأخطاء الفعلية أو العيوب التي تصل للمستخدمين.\n- [9] دراسة طولية منشورة ضمن ESEM 2026 تابعت 669 مطوّراً في 103 مستودعات، وقارنت التغيرات بمجموعة ضابطة من 228 مطوّراً؛ ارتبط تبنّي الوكلاء بزيادة أصغر في مقاييس الانضباط في الاختبار الثلاثة، وبقاء جهد البرمجة مستقراً. لم تجد الدراسة أن تراجع تفصيل المراجعات أو تساهلها يُعزى للوكلاء بعد المقارنة بالمجموعة الضابطة؛ ولا تعني زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\n\nTask: المخاطر والضوابط - success\n- [1] في دراسة منشورة عام 2025 حلّلت أكثر من 12,000 إجراء لوكلاء برمجة على 93 مهمة إعداد برمجية، احتوت 21% من مسارات الوكلاء على الأقل على إجراء غير آمن؛ وكان كشف المعلومات (CWE-200) أكثر فئات الثغرات شيوعًا في الدراسة.\n- [2] أظهر معيار SecureAgentBench المنشور عام 2025 أن أفضل نتيجة بين الوكلاء المختبرين كانت 15.2% فقط لحلول صحيحة وظيفيًا وآمنة معًا؛ كما وُجدت حالات كان فيها الكود يعمل لكنه أدخل ثغرات جديدة.\n- [3] دراسة أمنية منشورة عام 2025 فحصت ثمانية وكلاء برمجة وحددت 15 مشكلة أمنية؛ واستُخدمت هذه المشكلات لإثبات تنفيذ أوامر اعتباطية في خمسة وكلاء واستخراج بيانات على نطاق واسع من أربعة، من دون تفاعل أو موافقة المستخدم في التجارب.\n- [4] يوصي OWASP بتقليل أدوات الوكيل ووظائفها وصلاحياتها إلى الحد اللازم، وتجنب الأدوات المفتوحة واسعة الأثر مثل تشغيل أوامر shell متى أمكن، وفرض تحقق وصلاحيات في الأنظمة اللاحقة؛ كما يوصي بموافقة بشرية للإجراءات عالية الأثر وبالتسجيل والمراقبة.\n\nTask: الأدوار والمهارات - success\n- [10] وجدت دراسة عمل مؤرخة 6 نوفمبر 2026، تستخدم بيانات 5,414 شركة متعددة الجنسيات، أن اعتماد GitHub Copilot ارتبط بعد عام بانخفاض التوظيف التقني الفصلي 29% لدى الشركات التي تبنت الأداة بسبب مواعيد مراجعة العقود؛ وكان التراجع متركزًا في الوظائف المبتدئة كثيفة البرمجة، من دون أثر ملحوظ على التسريح أو إجمالي عدد العاملين التقنيين. وهذا دليل مبكر على تغير التوظيف، لا حكم نهائي على المهن على المدى الطويل.\n- [10] تُظهر الدراسة نفسها أن توظيف المهندسين ذوي الخبرة ظل مستقرًا إجمالًا، لكن متطلبات بعض الوظائف ارتفعت: زادت الخبرة المحتملة للموظفين الجدد ذوي الخبرة بنحو 1.3 سنة، وارتفعت حصة حاملي الماجستير أو الدكتوراه 4.7 نقاط مئوية. وتشير إلى انتقال جزء من العمل نحو هندسة الأنظمة والحكم على المجال ومراجعة الشيفرة المولدة ودمجها.\n- [11] دراسة منشورة عام 2026 عن اعتماد Copilot لدى الشركات وجدت ارتباطًا بزيادة احتمال توظيف مهندسي البرمجيات شهريًا بنحو 3–5%، مدفوعًا بالتعيينات المبتدئة؛ كما امتلك الموظفون الجدد مهارات غير برمجية أكثر بنحو 5% من دون انخفاض في مهارات البرمجة. تختلف هذه النتيجة عن الدراسة الأوسع لعام 2026، ما يؤكد أن نتائج التوظيف تعتمد على العينة والمنهج والسياق.\n- [12] في دراسة نوعية لاستخدام وكلاء البرمجة شملت ملاحظات ميدانية لـ13 مطورًا واستبيانات لـ99، أفاد المطورون ذوو الخبرة بأنهم يستفيدون من الوكلاء لكنهم يحتفظون بالتحكم في التصميم والتنفيذ، مستندين إلى خبرتهم لضبط سلوك الوكيل وحماية جودة البرمجيات. وهذا يدعم أهمية مهارات صياغة المتطلبات والمراجعة والحكم الهندسي، لا مجرد إنتاج الشيفرة.\n- [13] يشير تحليل McKinsey المنشور في 2026 إلى نموذج محتمل لإعادة تنظيم الفرق: شركة تقنية أعادت تشكيل فرق المنتجات من مجموعات من 8–10 أشخاص إلى فرق من 4–6، مع تولي مديري المنتجات تحديد المطلوب والمطورين البناء، وإسناد مهام بينية للوكلاء. ويذكر التحليل أن إدخال الأدوات وحده لم يكن كافيًا؛ فتغيير الأدوار وأساليب العمل جزء من التحول، لكن المثال لا يثبت أن هذا الحجم أو التنظيم مناسب لكل الفرق.\n- NOT FOUND: لا تقدم الأدلة التي عُثر عليها نتيجة حاسمة عن الأثر طويل الأجل لوكلاء الذكاء الاصطناعي على إجمالي وظائف المطورين أو المسارات المهنية؛ فالدراسات المتاحة حديثة، وتقيس غالبًا أدوات مساعدة محددة أو فترات متابعة قصيرة.\n\nSources:\n[1] When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents - https://arxiv.org/abs/2507.09329\n[2] SecureAgentBench: Benchmarking Secure Code Generation under Realistic Vulnerability Scenarios - https://arxiv.org/abs/2509.22097\n[3] Takedown: How It’s Done in Modern Coding Agent Exploits - https://arxiv.org/abs/2509.24240\n[4] LLM06:2025 Excessive Agency - https://genai.owasp.org/llmrisk/llm062025-excessive-agency/\n[5] Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools - https://doi.org/10.3386/w35275\n[6] Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity - https://arxiv.org/abs/2507.09089\n[7] Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows - https://arxiv.org/abs/2507.08149\n[8] Speed at the Cost of Quality? The Impact of LLM Agent Assistance on Software Development - https://arxiv.org/abs/2511.04427\n[9] Does Working with AI Agents Change How Developers Code, Test, and Review? - https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67\n[10] AI-Assisted Programming and Labor Demand - https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf\n[11] Firms' GitHub Copilot adoption and labor market outcomes for software engineers - https://onlinelibrary.wiley.com/doi/10.1111/coep.70035\n[12] Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025 - https://arxiv.org/abs/2512.14012\n[13] Rethinking agentic product development - https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle\n[14] On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub - https://arxiv.org/abs/2509.14745\n[15] RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian - https://arxiv.org/abs/2601.01129\n[16] How we accelerated Secret Protection engineering with Copilot - https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/\n\nAnalysis:\n{\n  \"key_points\": [\n    {\n      \"text\": \"تُستخدم وكلاء البرمجة في مهام مثل إعادة الهيكلة والتوثيق والاختبار ومراجعة الشيفرة، كما يمكن توزيع المهام القابلة للتكرار على عدة وكلاء بالتوازي.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"يمكن للوكلاء تسريع بعض مراحل التطوير وتوسيع ما يستطيع المطورون إنجازه، لكن مكاسب السرعة ليست عامة أو مضمونة؛ فقد ارتفع وقت الإنجاز في تجربة لمطورين متمرسين، بينما ظهرت مكاسب في سياقات ومقاييس أخرى.\",\n      \"source_ids\": [\n        5,\n        6,\n        7,\n        8,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"لا تعني زيادة الإنتاجية بالضرورة تحسن جودة الشيفرة؛ فقد ارتبط استخدام Cursor بزيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة، كما أظهرت اختبارات الأمان أن صحة عمل الكود لا تضمن خلوه من الثغرات.\",\n      \"source_ids\": [\n        2,\n        8\n      ]\n    },\n    {\n      \"text\": \"تظل المراجعة والحكم البشري جزءًا من سير العمل؛ فكثير من طلبات الدمج المولّدة احتاجت تعديلات بشرية، واستمرت مراجعة الشيفرة قبل النشر في المثال الموثق.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"تثير الوكلاء مخاطر أمنية تشمل إجراءات غير آمنة، وإدخال ثغرات، وإمكان تنفيذ أوامر أو استخراج بيانات في تجارب استغلال؛ وتوصي الإرشادات بتقييد الصلاحيات والأدوات، والموافقة البشرية على الإجراءات عالية الأثر، والتسجيل والمراقبة.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"يتحول جزء من عمل المطورين نحو تحديد المتطلبات، وضبط الوكيل، ومراجعة الشيفرة المولّدة ودمجها، مع بقاء الخبرة والحكم الهندسي مهمين.\",\n      \"source_ids\": [\n        10,\n        12,\n        13\n      ]\n    }\n  ],\n  \"similarities\": [\n    {\n      \"text\": \"تُظهر نتائج سير العمل أن أتمتة الوكلاء لا تلغي دور البشر: فالتغييرات المولّدة قد تحتاج إلى إصلاح أو مواءمة مع معايير المشروع، وتظل المراجعة البشرية حاضرة قبل اعتمادها.\",\n      \"source_ids\": [\n        14,\n        15,\n        16\n      ]\n    },\n    {\n      \"text\": \"تؤكد نتائج الاستخدام المهني وإعادة تنظيم الفرق أهمية تحديد العمل المطلوب ومراقبة مخرجات الوكيل، بدل الاكتفاء بتوليد الشيفرة.\",\n      \"source_ids\": [\n        12,\n        13\n      ]\n    },\n    {\n      \"text\": \"تتفق نتائج الجودة والأمان على أن نجاح الشيفرة وظيفيًا أو زيادة نشاط الاختبار لا يكفي وحده لإثبات خلوها من العيوب أو الثغرات.\",\n      \"source_ids\": [\n        2,\n        8,\n        9\n      ]\n    }\n  ],\n  \"differences\": [\n    {\n      \"text\": \"تختلف آثار الوكلاء على الإنتاجية بحسب السياق والمقياس: ارتبط التبني بزيادة تراكمية في commits وفي بعض الحالات بتسارع مؤقت، لكن تجربة مضبوطة على مطورين متمرسين وجدت زيادة في وقت الإنجاز.\",\n      \"source_ids\": [\n        5,\n        6,\n        8\n      ]\n    },\n    {\n      \"text\": \"تختلف نتائج سوق العمل: ارتبطت إحدى الدراسات بانخفاض التوظيف التقني الفصلي، ولا سيما في الوظائف المبتدئة كثيفة البرمجة، بينما وجدت دراسة أخرى زيادة في احتمال توظيف مهندسي البرمجيات مدفوعة بالتعيينات المبتدئة.\",\n      \"source_ids\": [\n        10,\n        11\n      ]\n    },\n    {\n      \"text\": \"تختلف قوة الاستدلال بين نتائج الإنتاجية: بعضها رصدي أو قائم على مطابقة ومقارنة مشروعات، بينما تقدم دراسة أخرى تجربة عشوائية مضبوطة، ولذلك لا تقيس النتائج الشيء نفسه ولا تتيح التعميم بالطريقة ذاتها.\",\n      \"source_ids\": [\n        5,\n        6,\n        8,\n        9\n      ]\n    }\n  ],\n  \"trends\": [\n    {\n      \"text\": \"يتجه سير العمل إلى طلبات دمج أوضح وإلى نشاط اختبار أكبر بدرجة محدودة، مع بقاء جهد البرمجة مستقرًا وعدم ثبوت أن تغير سلوك المراجعة سببه الوكلاء.\",\n      \"source_ids\": [\n        9\n      ]\n    },\n    {\n      \"text\": \"تبدو مكاسب الإنتاجية متفاوتة، وقد تكون مؤقتة أو أكبر في إنتاج الشيفرة من تحويلها إلى مشاريع وإصدارات منشورة.\",\n      \"source_ids\": [\n        5,\n        8\n      ]\n    },\n    {\n      \"text\": \"يرتبط إدخال الوكلاء بتحول محتمل من كتابة الشيفرة وحدها إلى تنسيق المهام وتحديد المتطلبات والمراجعة والدمج، لكن إعادة تنظيم الفرق ليست نتيجة ثابتة أو قابلة للتعميم من الأمثلة المتاحة.\",\n      \"source_ids\": [\n        10,\n        12,\n        13\n      ]\n    }\n  ],\n  \"conflicting_information\": [\n    \"تختلف الدراسات بشأن اتجاه التوظيف بعد اعتماد أدوات الذكاء الاصطناعي: إحداها ترصد انخفاضًا في التوظيف التقني، وأخرى ترصد زيادة في احتمال توظيف مهندسي البرمجيات، مع اختلاف العينات والمنهج والسياق.\"\n  ],\n  \"missing_information\": [\n    \"لا تحسم الأدلة المتاحة الأثر طويل الأجل للوكلاء على إجمالي وظائف المطورين أو المسارات المهنية.\",\n    \"لا تقيس مؤشرات الجودة البنيوية المذكورة مباشرةً معدل العيوب الفعلية أو الأخطاء التي تصل إلى المستخدمين.\",\n    \"لا تثبت زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\",\n    \"لا تسمح نتائج بعض الدراسات، بسبب صغر العينات أو اختلاف المهام والأدوات أو اعتماد التصاميم الرصدية، بتعميم مكاسب السرعة على فرق الإنتاج عمومًا.\"\n  ]\n}",
+      "output": "{\n  \"title\": \"كيف تغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\",\n  \"summary\": \"ينقل وكلاء الذكاء الاصطناعي بعض أعمال البرمجة والاختبار والمراجعة إلى سير عمل أكثر اعتمادًا على الأتمتة والتنسيق، لكن المراجعة والحكم البشريين يظلان أساسيين. تختلف مكاسب الإنتاجية والجودة باختلاف المهمة والسياق، فيما تبرز مخاطر أمنية وتظهر نتائج متباينة بشأن التوظيف.\",\n  \"introduction\": \"يسأل التقرير كيف يغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات. ويعرض أثرهم في سير العمل والإنتاجية وجودة الشيفرة والأمن، ثم يتناول تغير أدوار المطورين والنتائج المتباينة بشأن التوظيف.\",\n  \"main_findings\": [\n    {\n      \"heading\": \"تغيّر سير العمل ودور المراجعة البشرية\",\n      \"claims\": [\n        {\n          \"text\": \"يُستخدم الوكلاء في مهام مثل إعادة الهيكلة والتوثيق والاختبار ومراجعة الشيفرة، ويمكن توزيع بعض الأعمال القابلة للتكرار على عدة وكلاء بالتوازي.\",\n          \"source_ids\": [\n            14,\n            15,\n            16\n          ]\n        },\n        {\n          \"text\": \"لا تلغي أتمتة هذه المهام دور البشر؛ فكثير من طلبات الدمج المولّدة احتاجت تعديلات بشرية، وظلت المراجعة البشرية حاضرة قبل اعتماد الشيفرة.\",\n          \"source_ids\": [\n            14,\n            16\n          ]\n        },\n        {\n          \"text\": \"في دراسة طولية، ارتبط تبنّي الوكلاء بزيادة طول أوصاف طلبات الدمج وتحسن أصغر في مقاييس الاختبار، مع بقاء جهد البرمجة مستقرًا؛ ولم تثبت الدراسة أن تغيّر سلوك المراجعة سببه الوكلاء.\",\n          \"source_ids\": [\n            9\n          ]\n        },\n        {\n          \"text\": \"في تقييم إنتاجي لدى Atlassian، ارتبط استخدام وكيل مراجعة الشيفرة بتقليص وسيط دورة طلب الدمج وخفض التعليقات المكتوبة بشريًا، مع استمرار دور الحكم البشري.\",\n          \"source_ids\": [\n            15\n          ]\n        }\n      ]\n    },\n    {\n      \"heading\": \"إنتاجية متفاوتة وجودة تحتاج إلى تحقق\",\n      \"claims\": [\n        {\n          \"text\": \"قد يرفع الوكلاء حجم الإنتاج أو يسرّعوا بعض مراحل التطوير، لكن المكاسب تختلف بحسب السياق والمقياس؛ فقد ارتبط التبنّي بزيادة تراكمية في commits، بينما وجدت تجربة مضبوطة على مطورين متمرسين زيادة في وقت الإنجاز.\",\n          \"source_ids\": [\n            5,\n            6,\n            8\n          ]\n        },\n        {\n          \"text\": \"في بعض المهام، ساعد الوكيل المشاركين على إنجاز أعمال لم تكن أدواتهم السابقة تمكّنهم منها وخفّض الجهد المطلوب، لكن ذلك لا يثبت مكسبًا عامًا في سرعة فرق الإنتاج.\",\n          \"source_ids\": [\n            7\n          ]\n        },\n        {\n          \"text\": \"لا تضمن زيادة الإنتاجية تحسن جودة الشيفرة؛ فقد ارتبط استخدام Cursor بزيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة.\",\n          \"source_ids\": [\n            8\n          ]\n        },\n        {\n          \"text\": \"تُظهر نتائج الأمان أن عمل الشيفرة وظيفيًا لا يكفي لإثبات خلوها من الثغرات، كما أن زيادة نشاط الاختبار لا تثبت وحدها أن الاختبارات اكتشفت أخطاء أكثر.\",\n          \"source_ids\": [\n            2,\n            9\n          ]\n        }\n      ]\n    },\n    {\n      \"heading\": \"المخاطر الأمنية والضوابط\",\n      \"claims\": [\n        {\n          \"text\": \"رصدت الدراسات إجراءات غير آمنة في مسارات عمل وكلاء البرمجة، كما أظهرت حالات أدخل فيها الكود ثغرات رغم عمله وظيفيًا.\",\n          \"source_ids\": [\n            1,\n            2\n          ]\n        },\n        {\n          \"text\": \"في تجارب استغلال أمنية، استُخدمت مشكلات في وكلاء برمجة لإثبات تنفيذ أوامر اعتباطية واستخراج بيانات على نطاق واسع من دون تفاعل أو موافقة المستخدم.\",\n          \"source_ids\": [\n            3\n          ]\n        },\n        {\n          \"text\": \"توصي إرشادات OWASP بحصر أدوات الوكيل وصلاحياته في الحد اللازم، وفرض تحقق وصلاحيات في الأنظمة اللاحقة، وطلب موافقة بشرية للإجراءات عالية الأثر، مع التسجيل والمراقبة.\",\n          \"source_ids\": [\n            4\n          ]\n        }\n      ]\n    },\n    {\n      \"heading\": \"تحول الأدوار ونتائج التوظيف\",\n      \"claims\": [\n        {\n          \"text\": \"يتحول جزء من عمل المطورين نحو تحديد المطلوب وضبط الوكيل ومراجعة الشيفرة المولّدة ودمجها، ما يبقي الخبرة والحكم الهندسي مهمين.\",\n          \"source_ids\": [\n            10,\n            12\n          ]\n        },\n        {\n          \"text\": \"يعرض تحليل McKinsey مثالًا على إعادة تنظيم فرق المنتجات وإسناد مهام بينية إلى الوكلاء، مع تأكيد أن إدخال الأدوات وحده لم يكن كافيًا وأن تغيير الأدوار وأساليب العمل جزء من التحول.\",\n          \"source_ids\": [\n            13\n          ]\n        },\n        {\n          \"text\": \"تختلف نتائج الدراسات بشأن التوظيف: ارتبط اعتماد Copilot في إحدى الدراسات بانخفاض التوظيف التقني الفصلي، ولا سيما في الوظائف المبتدئة كثيفة البرمجة، بينما ارتبط في دراسة أخرى بزيادة احتمال توظيف مهندسي البرمجيات مدفوعة بالتعيينات المبتدئة.\",\n          \"source_ids\": [\n            10,\n            11\n          ]\n        },\n        {\n          \"text\": \"تُظهر دراسة انخفاض التوظيف استقرارًا إجمالًا في توظيف المهندسين ذوي الخبرة، مع ارتفاع متطلبات الخبرة وبعض المؤهلات لبعض الوظائف.\",\n          \"source_ids\": [\n            10\n          ]\n        }\n      ]\n    }\n  ],\n  \"conclusion\": [\n    {\n      \"text\": \"تغيّر الوكلاء تطوير البرمجيات بأتمتة أجزاء من العمل وتسريع بعض المهام، وبزيادة الحاجة إلى تحديد المتطلبات وتنسيق العمل ومراجعة المخرجات؛ لكن الإنتاجية لا ترتفع في كل سياق، وتظل جودة الشيفرة وأمنها بحاجة إلى تحقق وضوابط بشرية.\",\n      \"source_ids\": [\n        5,\n        6,\n        8,\n        9,\n        12,\n        14,\n        16\n      ]\n    },\n    {\n      \"text\": \"لا تتفق الأدلة على اتجاه أثر اعتماد الأدوات في التوظيف: رصدت دراسة انخفاضًا في بعض فئات التوظيف التقني، بينما رصدت أخرى زيادة في احتمال توظيف مهندسي البرمجيات.\",\n      \"source_ids\": [\n        10,\n        11\n      ]\n    }\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:28.654202Z",
+      "ended_at": "2026-12-31T02:59:38.408763Z",
+      "duration_seconds": 9.75,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 4594,
+        "output": 1635,
+        "total": 6229
+      },
+      "error": ""
+    },
+    {
+      "number": 8,
+      "agent": "Email Agent",
+      "task": "Prepare the email",
+      "input": "# كيف تغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\n\n**الملخص:** ينقل وكلاء الذكاء الاصطناعي بعض أعمال البرمجة والاختبار والمراجعة إلى سير عمل أكثر اعتمادًا على الأتمتة والتنسيق، لكن المراجعة والحكم البشريين يظلان أساسيين. تختلف مكاسب الإنتاجية والجودة باختلاف المهمة والسياق، فيما تبرز مخاطر أمنية وتظهر نتائج متباينة بشأن التوظيف.\n\n## المقدمة\n\nيسأل التقرير كيف يغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات. ويعرض أثرهم في سير العمل والإنتاجية وجودة الشيفرة والأمن، ثم يتناول تغير أدوار المطورين والنتائج المتباينة بشأن التوظيف.\n\n## النتائج الرئيسية\n\n### تغيّر سير العمل ودور المراجعة البشرية\n\n- يُستخدم الوكلاء في مهام مثل إعادة الهيكلة والتوثيق والاختبار ومراجعة الشيفرة، ويمكن توزيع بعض الأعمال القابلة للتكرار على عدة وكلاء بالتوازي. [[14]](https://arxiv.org/abs/2509.14745) [[15]](https://arxiv.org/abs/2601.01129) [[16]](https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/)\n- لا تلغي أتمتة هذه المهام دور البشر؛ فكثير من طلبات الدمج المولّدة احتاجت تعديلات بشرية، وظلت المراجعة البشرية حاضرة قبل اعتماد الشيفرة. [[14]](https://arxiv.org/abs/2509.14745) [[16]](https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/)\n- في دراسة طولية، ارتبط تبنّي الوكلاء بزيادة طول أوصاف طلبات الدمج وتحسن أصغر في مقاييس الاختبار، مع بقاء جهد البرمجة مستقرًا؛ ولم تثبت الدراسة أن تغيّر سلوك المراجعة سببه الوكلاء. [[9]](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67)\n- في تقييم إنتاجي لدى Atlassian، ارتبط استخدام وكيل مراجعة الشيفرة بتقليص وسيط دورة طلب الدمج وخفض التعليقات المكتوبة بشريًا، مع استمرار دور الحكم البشري. [[15]](https://arxiv.org/abs/2601.01129)\n\n### إنتاجية متفاوتة وجودة تحتاج إلى تحقق\n\n- قد يرفع الوكلاء حجم الإنتاج أو يسرّعوا بعض مراحل التطوير، لكن المكاسب تختلف بحسب السياق والمقياس؛ فقد ارتبط التبنّي بزيادة تراكمية في commits، بينما وجدت تجربة مضبوطة على مطورين متمرسين زيادة في وقت الإنجاز. [[5]](https://doi.org/10.3386/w35275) [[6]](https://arxiv.org/abs/2507.09089) [[8]](https://arxiv.org/abs/2511.04427)\n- في بعض المهام، ساعد الوكيل المشاركين على إنجاز أعمال لم تكن أدواتهم السابقة تمكّنهم منها وخفّض الجهد المطلوب، لكن ذلك لا يثبت مكسبًا عامًا في سرعة فرق الإنتاج. [[7]](https://arxiv.org/abs/2507.08149)\n- لا تضمن زيادة الإنتاجية تحسن جودة الشيفرة؛ فقد ارتبط استخدام Cursor بزيادة مستمرة في تحذيرات التحليل الساكن وتعقيد الشيفرة. [[8]](https://arxiv.org/abs/2511.04427)\n- تُظهر نتائج الأمان أن عمل الشيفرة وظيفيًا لا يكفي لإثبات خلوها من الثغرات، كما أن زيادة نشاط الاختبار لا تثبت وحدها أن الاختبارات اكتشفت أخطاء أكثر. [[2]](https://arxiv.org/abs/2509.22097) [[9]](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67)\n\n### المخاطر الأمنية والضوابط\n\n- رصدت الدراسات إجراءات غير آمنة في مسارات عمل وكلاء البرمجة، كما أظهرت حالات أدخل فيها الكود ثغرات رغم عمله وظيفيًا. [[1]](https://arxiv.org/abs/2507.09329) [[2]](https://arxiv.org/abs/2509.22097)\n- في تجارب استغلال أمنية، استُخدمت مشكلات في وكلاء برمجة لإثبات تنفيذ أوامر اعتباطية واستخراج بيانات على نطاق واسع من دون تفاعل أو موافقة المستخدم. [[3]](https://arxiv.org/abs/2509.24240)\n- توصي إرشادات OWASP بحصر أدوات الوكيل وصلاحياته في الحد اللازم، وفرض تحقق وصلاحيات في الأنظمة اللاحقة، وطلب موافقة بشرية للإجراءات عالية الأثر، مع التسجيل والمراقبة. [[4]](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)\n\n### تحول الأدوار ونتائج التوظيف\n\n- يتحول جزء من عمل المطورين نحو تحديد المطلوب وضبط الوكيل ومراجعة الشيفرة المولّدة ودمجها، ما يبقي الخبرة والحكم الهندسي مهمين. [[10]](https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf) [[12]](https://arxiv.org/abs/2512.14012)\n- يعرض تحليل McKinsey مثالًا على إعادة تنظيم فرق المنتجات وإسناد مهام بينية إلى الوكلاء، مع تأكيد أن إدخال الأدوات وحده لم يكن كافيًا وأن تغيير الأدوار وأساليب العمل جزء من التحول. [[13]](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle)\n- تختلف نتائج الدراسات بشأن التوظيف: ارتبط اعتماد Copilot في إحدى الدراسات بانخفاض التوظيف التقني الفصلي، ولا سيما في الوظائف المبتدئة كثيفة البرمجة، بينما ارتبط في دراسة أخرى بزيادة احتمال توظيف مهندسي البرمجيات مدفوعة بالتعيينات المبتدئة. [[10]](https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf) [[11]](https://onlinelibrary.wiley.com/doi/10.1111/coep.70035)\n- تُظهر دراسة انخفاض التوظيف استقرارًا إجمالًا في توظيف المهندسين ذوي الخبرة، مع ارتفاع متطلبات الخبرة وبعض المؤهلات لبعض الوظائف. [[10]](https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf)\n\n## الخاتمة\n\n- تغيّر الوكلاء تطوير البرمجيات بأتمتة أجزاء من العمل وتسريع بعض المهام، وبزيادة الحاجة إلى تحديد المتطلبات وتنسيق العمل ومراجعة المخرجات؛ لكن الإنتاجية لا ترتفع في كل سياق، وتظل جودة الشيفرة وأمنها بحاجة إلى تحقق وضوابط بشرية. [[5]](https://doi.org/10.3386/w35275) [[6]](https://arxiv.org/abs/2507.09089) [[8]](https://arxiv.org/abs/2511.04427) [[9]](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67) [[12]](https://arxiv.org/abs/2512.14012) [[14]](https://arxiv.org/abs/2509.14745) [[16]](https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/)\n- لا تتفق الأدلة على اتجاه أثر اعتماد الأدوات في التوظيف: رصدت دراسة انخفاضًا في بعض فئات التوظيف التقني، بينما رصدت أخرى زيادة في احتمال توظيف مهندسي البرمجيات. [[10]](https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf) [[11]](https://onlinelibrary.wiley.com/doi/10.1111/coep.70035)\n\n## حدود هذا التقرير\n\n- تعارض بين المصادر: تختلف الدراسات بشأن اتجاه التوظيف بعد اعتماد أدوات الذكاء الاصطناعي: إحداها ترصد انخفاضًا في التوظيف التقني، وأخرى ترصد زيادة في احتمال توظيف مهندسي البرمجيات، مع اختلاف العينات والمنهج والسياق.\n- معلومات غير موجودة أو غير مكتملة: لا تحسم الأدلة المتاحة الأثر طويل الأجل للوكلاء على إجمالي وظائف المطورين أو المسارات المهنية.\n- معلومات غير موجودة أو غير مكتملة: لا تقيس مؤشرات الجودة البنيوية المذكورة مباشرةً معدل العيوب الفعلية أو الأخطاء التي تصل إلى المستخدمين.\n- معلومات غير موجودة أو غير مكتملة: لا تثبت زيادة نشاط الاختبار وحدها أن الاختبارات اكتشفت أخطاء أكثر.\n- معلومات غير موجودة أو غير مكتملة: لا تسمح نتائج بعض الدراسات، بسبب صغر العينات أو اختلاف المهام والأدوات أو اعتماد التصاميم الرصدية، بتعميم مكاسب السرعة على فرق الإنتاج عمومًا.\n\n## المراجع\n\n1. [When Developer Aid Becomes Security Debt: A Systematic Analysis of Insecure Behaviors in LLM Coding Agents](https://arxiv.org/abs/2507.09329)\n2. [SecureAgentBench: Benchmarking Secure Code Generation under Realistic Vulnerability Scenarios](https://arxiv.org/abs/2509.22097)\n3. [Takedown: How It’s Done in Modern Coding Agent Exploits](https://arxiv.org/abs/2509.24240)\n4. [LLM06:2025 Excessive Agency](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/)\n5. [Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools](https://doi.org/10.3386/w35275)\n6. [Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity](https://arxiv.org/abs/2507.09089)\n7. [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows](https://arxiv.org/abs/2507.08149)\n8. [Speed at the Cost of Quality? The Impact of LLM Agent Assistance on Software Development](https://arxiv.org/abs/2511.04427)\n9. [Does Working with AI Agents Change How Developers Code, Test, and Review?](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.67)\n10. [AI-Assisted Programming and Labor Demand](https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf)\n11. [Firms' GitHub Copilot adoption and labor market outcomes for software engineers](https://onlinelibrary.wiley.com/doi/10.1111/coep.70035)\n12. [Professional Software Developers Don't Vibe, They Control: AI Agent Use for Coding in 2025](https://arxiv.org/abs/2512.14012)\n13. [Rethinking agentic product development](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/beyond-the-copilot-scaling-the-agentic-product-development-life-cycle)\n14. [On the Use of Agentic Coding: An Empirical Study of Pull Requests on GitHub](https://arxiv.org/abs/2509.14745)\n15. [RovoDev Code Reviewer: A Large-Scale Online Evaluation of LLM-based Code Review Automation at Atlassian](https://arxiv.org/abs/2601.01129)\n16. [How we accelerated Secret Protection engineering with Copilot](https://blog.github.com/ai-and-ml/github-copilot/how-we-accelerated-secret-protection-engineering-with-copilot/)\n",
+      "output": "Preview only. No email account is configured, so nothing was sent.",
+      "status": "success",
+      "started_at": "2026-12-31T02:59:38.410763Z",
+      "ended_at": "2026-12-31T02:59:40.379048Z",
+      "duration_seconds": 1.97,
+      "tool_calls": [
+        {
+          "name": "preview_email",
+          "arguments": "{\"subject\":\"تقرير: كيف تغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\",\"summary\":\"يعرض التقرير كيف يؤتمت وكلاء الذكاء الاصطناعي بعض مهام البرمجة والاختبار والمراجعة، وكيف يدفعون المطورين إلى التركيز أكثر على تحديد المتطلبات وتنسيق العمل والتحقق من المخرجات. وتشير الأدلة إلى أن مكاسب الإنتاجية متفاوتة، وأن زيادة حجم العمل لا تضمن تحسن جودة الشيفرة أو أمنها. لذلك تظل المراجعة البشرية والضوابط الأمنية ضرورية، ولا سيما عند منح الوكلاء صلاحيات أو تنفيذ إجراءات عالية الأثر. كما تختلف الدراسات بشأن أثر اعتماد هذه الأدوات على التوظيف، ولا تحسم الأدلة المتاحة أثرها طويل الأجل.\"}",
+          "result": "Preview only. No email account is configured, so nothing was sent."
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 2825,
+        "output": 184,
+        "total": 3009
+      },
+      "error": ""
+    }
+  ],
+  "spans": [
+    {
+      "span_id": "span_e838f033045b422394cf62cd",
+      "parent_id": "span_2648d8f60d134d08ad142b00",
+      "type": "guardrail",
+      "name": "question_guardrail",
+      "started_at": "2026-12-31T02:59:00.564105+00:00",
+      "ended_at": "2026-12-31T02:59:00.564105+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_63ad18eefab140fbaa138d45",
+      "parent_id": "span_2648d8f60d134d08ad142b00",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:00.566617+00:00",
+      "ended_at": "2026-12-31T02:59:04.386779+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_2648d8f60d134d08ad142b00",
+      "parent_id": "span_c6d4e958b4fa4bd59fe56e65",
+      "type": "turn",
+      "name": "Research Planner Agent",
+      "started_at": "2026-12-31T02:59:00.564105+00:00",
+      "ended_at": "2026-12-31T02:59:04.387779+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_c6d4e958b4fa4bd59fe56e65",
+      "parent_id": "span_b5c2785cf7034650bf5804ec",
+      "type": "agent",
+      "name": "Research Planner Agent",
+      "started_at": "2026-12-31T02:59:00.564105+00:00",
+      "ended_at": "2026-12-31T02:59:04.390133+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_b5c2785cf7034650bf5804ec",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:00.559104+00:00",
+      "ended_at": "2026-12-31T02:59:04.390133+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_4ba56b8b64284b3483b224ed",
+      "parent_id": "span_1e496845e9bf40bdaac0fbe1",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:04.404153+00:00",
+      "ended_at": "2026-12-31T02:59:14.797981+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_1e496845e9bf40bdaac0fbe1",
+      "parent_id": "span_77d07b4fdc504a43b25e1550",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.394644+00:00",
+      "ended_at": "2026-12-31T02:59:14.799981+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_77d07b4fdc504a43b25e1550",
+      "parent_id": "span_394e36677818469c9940678e",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.394644+00:00",
+      "ended_at": "2026-12-31T02:59:14.799981+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_394e36677818469c9940678e",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:04.394644+00:00",
+      "ended_at": "2026-12-31T02:59:14.799981+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_b9be2adb45264f3e9634ef0a",
+      "parent_id": "span_9a509bcb68984bd797d9b530",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:04.403155+00:00",
+      "ended_at": "2026-12-31T02:59:18.172340+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9a509bcb68984bd797d9b530",
+      "parent_id": "span_837c16d615204b69a959f514",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.394644+00:00",
+      "ended_at": "2026-12-31T02:59:18.173342+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_837c16d615204b69a959f514",
+      "parent_id": "span_c1a3e45f41484d8f95ad2c32",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.394644+00:00",
+      "ended_at": "2026-12-31T02:59:18.173342+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_c1a3e45f41484d8f95ad2c32",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:04.393647+00:00",
+      "ended_at": "2026-12-31T02:59:18.173342+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9e0466e6cfe94b9a9f2f89ec",
+      "parent_id": "span_4ff5f466220d49119ab8a1ab",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:04.404153+00:00",
+      "ended_at": "2026-12-31T02:59:18.787637+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_4ff5f466220d49119ab8a1ab",
+      "parent_id": "span_62313e56b85d4a93b3640c2e",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.396148+00:00",
+      "ended_at": "2026-12-31T02:59:18.788639+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_62313e56b85d4a93b3640c2e",
+      "parent_id": "span_16d7bb8806ca47b49fbbb464",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.396148+00:00",
+      "ended_at": "2026-12-31T02:59:18.788639+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_16d7bb8806ca47b49fbbb464",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:04.396148+00:00",
+      "ended_at": "2026-12-31T02:59:18.788639+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_6dde9d2603bb43c3ae8ff0ac",
+      "parent_id": "span_29a8cc0033684479b0a68abf",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:04.400154+00:00",
+      "ended_at": "2026-12-31T02:59:19.515143+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_29a8cc0033684479b0a68abf",
+      "parent_id": "span_2e70333a76f944259a4a6af5",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.392645+00:00",
+      "ended_at": "2026-12-31T02:59:19.516141+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_2e70333a76f944259a4a6af5",
+      "parent_id": "span_7b1ffab7ea3143d9a92737f1",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T02:59:04.392645+00:00",
+      "ended_at": "2026-12-31T02:59:19.516141+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_7b1ffab7ea3143d9a92737f1",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:04.392645+00:00",
+      "ended_at": "2026-12-31T02:59:19.516141+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_65d6cafc57ad4bfa8dd071bc",
+      "parent_id": "span_28972a610be448c6837a4722",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:19.522143+00:00",
+      "ended_at": "2026-12-31T02:59:28.652202+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_28972a610be448c6837a4722",
+      "parent_id": "span_8dc8e1e478dc45cbbd6c75c4",
+      "type": "turn",
+      "name": "Research Analyst Agent",
+      "started_at": "2026-12-31T02:59:19.521141+00:00",
+      "ended_at": "2026-12-31T02:59:28.652202+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_8dc8e1e478dc45cbbd6c75c4",
+      "parent_id": "span_9d0470fe809f4834bcaf2acf",
+      "type": "agent",
+      "name": "Research Analyst Agent",
+      "started_at": "2026-12-31T02:59:19.521141+00:00",
+      "ended_at": "2026-12-31T02:59:28.652202+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9d0470fe809f4834bcaf2acf",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:19.521141+00:00",
+      "ended_at": "2026-12-31T02:59:28.653204+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_7fab6e246a554b4aa4e8c5ab",
+      "parent_id": "span_1471195d72fc448dad3c3e6c",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:28.656203+00:00",
+      "ended_at": "2026-12-31T02:59:38.407763+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_1471195d72fc448dad3c3e6c",
+      "parent_id": "span_92e9c7ea1ba34a1c808d26f4",
+      "type": "turn",
+      "name": "Report Writer Agent",
+      "started_at": "2026-12-31T02:59:28.655202+00:00",
+      "ended_at": "2026-12-31T02:59:38.407763+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_50c60873803245b980a21f3a",
+      "parent_id": "span_92e9c7ea1ba34a1c808d26f4",
+      "type": "guardrail",
+      "name": "report_sources_guardrail",
+      "started_at": "2026-12-31T02:59:38.408763+00:00",
+      "ended_at": "2026-12-31T02:59:38.408763+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_92e9c7ea1ba34a1c808d26f4",
+      "parent_id": "span_5837cea60e6e49319ff1ecfb",
+      "type": "agent",
+      "name": "Report Writer Agent",
+      "started_at": "2026-12-31T02:59:28.655202+00:00",
+      "ended_at": "2026-12-31T02:59:38.408763+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_5837cea60e6e49319ff1ecfb",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:28.654202+00:00",
+      "ended_at": "2026-12-31T02:59:38.408763+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_46a9b74167f24f97991f92ed",
+      "parent_id": "span_927ce76b932b4a9197297695",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T02:59:38.411765+00:00",
+      "ended_at": "2026-12-31T02:59:40.377047+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_d1efdfb9c73f4411ae7e6b7e",
+      "parent_id": "span_927ce76b932b4a9197297695",
+      "type": "function",
+      "name": "preview_email",
+      "started_at": "2026-12-31T02:59:40.378046+00:00",
+      "ended_at": "2026-12-31T02:59:40.379048+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_927ce76b932b4a9197297695",
+      "parent_id": "span_5497971a5fd24ff4abe12a75",
+      "type": "turn",
+      "name": "Email Agent",
+      "started_at": "2026-12-31T02:59:38.411765+00:00",
+      "ended_at": "2026-12-31T02:59:40.379048+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_5497971a5fd24ff4abe12a75",
+      "parent_id": "span_0efab5eb410942f5a77eb6f4",
+      "type": "agent",
+      "name": "Email Agent",
+      "started_at": "2026-12-31T02:59:38.410763+00:00",
+      "ended_at": "2026-12-31T02:59:40.379048+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_0efab5eb410942f5a77eb6f4",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T02:59:38.410763+00:00",
+      "ended_at": "2026-12-31T02:59:40.379048+00:00",
+      "error": ""
+    }
+  ],
+  "events": [
+    "2026-12-31T02:59:00.550+00:00 INFO [20261231-025900-8c9018] run started kind=research session=terminal trace=trace_2bde3efad87d4358be5c30b313358bcf",
+    "2026-12-31T02:59:00.554+00:00 INFO [20261231-025900-8c9018] agent started step=1 agent='Research Planner Agent' task='Create the research plan'",
+    "2026-12-31T02:59:04.390+00:00 INFO [20261231-025900-8c9018] agent finished step=1 agent='Research Planner Agent' status=success seconds=3.84 tokens=2461",
+    "2026-12-31T02:59:04.391+00:00 INFO [20261231-025900-8c9018] parallel research started tasks=4",
+    "2026-12-31T02:59:04.391+00:00 INFO [20261231-025900-8c9018] agent started step=2 agent='Web Research Agent' task='تغيّر سير العمل'",
+    "2026-12-31T02:59:04.393+00:00 INFO [20261231-025900-8c9018] agent started step=3 agent='Web Research Agent' task='الإنتاجية وجودة الشيفرة'",
+    "2026-12-31T02:59:04.394+00:00 INFO [20261231-025900-8c9018] agent started step=4 agent='Web Research Agent' task='المخاطر والضوابط'",
+    "2026-12-31T02:59:04.396+00:00 INFO [20261231-025900-8c9018] agent started step=5 agent='Web Research Agent' task='الأدوار والمهارات'",
+    "2026-12-31T02:59:14.799+00:00 INFO [20261231-025900-8c9018] tool called step=4 tool=web_search (search) arguments=[ \"2025 AI coding agents security risks human review software engineering official research\", \"2025 agentic AI coding security repository permissions tool access official guidance\", \"OWASP Agent",
+    "2026-12-31T02:59:14.801+00:00 INFO [20261231-025900-8c9018] tool called step=4 tool=web_search (open_page) arguments=https://arxiv.org/abs/2507.09329",
+    "2026-12-31T02:59:14.801+00:00 INFO [20261231-025900-8c9018] agent finished step=4 agent='Web Research Agent' status=success seconds=10.41 tokens=22668",
+    "2026-12-31T02:59:14.803+00:00 WARNING [20261231-025900-8c9018] findings without a confirmed source task='المخاطر والضوابط' count=1",
+    "2026-12-31T02:59:18.174+00:00 INFO [20261231-025900-8c9018] tool called step=3 tool=web_search (search) arguments=[ \"2025 controlled study AI coding agents developer productivity code quality software engineering study\", \"2025 randomized controlled trial AI coding assistant productivity developer study code q",
+    "2026-12-31T02:59:18.174+00:00 INFO [20261231-025900-8c9018] tool called step=3 tool=web_search (open_page) arguments=https://arxiv.org/abs/2507.09089",
+    "2026-12-31T02:59:18.174+00:00 INFO [20261231-025900-8c9018] tool called step=3 tool=web_search (find_in_page) arguments=https://arxiv.org/abs/2507.08149",
+    "2026-12-31T02:59:18.174+00:00 INFO [20261231-025900-8c9018] agent finished step=3 agent='Web Research Agent' status=success seconds=13.78 tokens=29233",
+    "2026-12-31T02:59:18.789+00:00 INFO [20261231-025900-8c9018] tool called step=5 tool=web_search (search) arguments=[ \"AI agents impact software developer roles skills teams 2025 2026 research\", \"2025 research generative AI software developers roles skills teams agentic AI workforce\", \"2025 software engineeri",
+    "2026-12-31T02:59:18.789+00:00 INFO [20261231-025900-8c9018] tool called step=5 tool=web_search (open_page) arguments=https://www.onlinelibrary.wiley.com/doi/10.1111/coep.70035",
+    "2026-12-31T02:59:18.790+00:00 INFO [20261231-025900-8c9018] tool called step=5 tool=web_search (find_in_page) arguments=https://www.lindseyrraymond.com/assets/LaborDemand_6Nov2026.pdf#page=1",
+    "2026-12-31T02:59:18.790+00:00 INFO [20261231-025900-8c9018] tool called step=5 tool=web_search (open_page) arguments=",
+    "2026-12-31T02:59:18.790+00:00 INFO [20261231-025900-8c9018] agent finished step=5 agent='Web Research Agent' status=success seconds=14.39 tokens=28920",
+    "2026-12-31T02:59:19.517+00:00 INFO [20261231-025900-8c9018] tool called step=2 tool=web_search (search) arguments=[ \"2025 study AI coding agents software development workflow pull request review debugging real world deployment\", \"2026 AI software engineering agents study coding testing debugging pull requests",
+    "2026-12-31T02:59:19.517+00:00 INFO [20261231-025900-8c9018] tool called step=2 tool=web_search (search) arguments=[ \"2025 2026 AI agent code review pull request study real world comments fixes RovoDev 38.7\", \"site:stripe.com/blog minions coding agents pull requests engineering 2025\", \"2025 coding agent work",
+    "2026-12-31T02:59:19.518+00:00 INFO [20261231-025900-8c9018] tool called step=2 tool=web_search (open_page) arguments=https://arxiv.org/abs/2509.14745",
+    "2026-12-31T02:59:19.518+00:00 INFO [20261231-025900-8c9018] agent finished step=2 agent='Web Research Agent' status=success seconds=15.12 tokens=31230",
+    "2026-12-31T02:59:19.519+00:00 WARNING [20261231-025900-8c9018] findings without a confirmed source task='تغيّر سير العمل' count=1",
+    "2026-12-31T02:59:19.520+00:00 INFO [20261231-025900-8c9018] parallel research finished failed=0 sources=16",
+    "2026-12-31T02:59:19.520+00:00 INFO [20261231-025900-8c9018] agent started step=6 agent='Research Analyst Agent' task='Analyse the findings'",
+    "2026-12-31T02:59:28.653+00:00 INFO [20261231-025900-8c9018] agent finished step=6 agent='Research Analyst Agent' status=success seconds=9.13 tokens=4713",
+    "2026-12-31T02:59:28.654+00:00 INFO [20261231-025900-8c9018] agent started step=7 agent='Report Writer Agent' task='Write the report'",
+    "2026-12-31T02:59:38.408+00:00 INFO [20261231-025900-8c9018] agent finished step=7 agent='Report Writer Agent' status=success seconds=9.75 tokens=6229",
+    "2026-12-31T02:59:38.410+00:00 INFO [20261231-025900-8c9018] agent started step=8 agent='Email Agent' task='Prepare the email'",
+    "2026-12-31T02:59:40.379+00:00 INFO [20261231-025900-8c9018] tool called step=8 tool=preview_email arguments={\"subject\":\"تقرير: كيف تغيّر وكلاء الذكاء الاصطناعي تطوير البرمجيات؟\",\"summary\":\"يعرض التقرير كيف يؤتمت وكلاء الذكاء الاصطناعي بعض مهام البرمجة والاختبار والمراجعة، وكيف يدفعون المطورين إلى التركيز أك",
+    "2026-12-31T02:59:40.380+00:00 INFO [20261231-025900-8c9018] agent finished step=8 agent='Email Agent' status=success seconds=1.97 tokens=3009",
+    "2026-12-31T02:59:40.380+00:00 INFO [20261231-025900-8c9018] email ready status=preview",
+    "2026-12-31T02:59:40.383+00:00 INFO [20261231-025900-8c9018] run finished status=success seconds=39.83 tokens=128463"
+  ]
+}

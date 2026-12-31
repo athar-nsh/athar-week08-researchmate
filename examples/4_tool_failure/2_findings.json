@@ -1,0 +1,129 @@
+[
+{
+  "task": {
+    "title": "Managed AI services and model options",
+    "search_query": "AWS Azure Google Cloud AI application deployment managed models foundation models inference services official documentation comparison",
+    "information_needed": [
+      "Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud",
+      "Model availability, customization or fine-tuning options, and deployment interfaces",
+      "Support for building applications with retrieval, agents, and common AI development tools"
+    ]
+  },
+  "status": "failed",
+  "findings": [],
+  "not_found": [
+    "Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud",
+    "Model availability, customization or fine-tuning options, and deployment interfaces",
+    "Support for building applications with retrieval, agents, and common AI development tools"
+  ],
+  "error": "ConnectionError: Simulated failure: the web search tool is unavailable"
+},
+{
+  "task": {
+    "title": "Application deployment and inference infrastructure",
+    "search_query": "AWS Azure Google Cloud deploy AI application containers serverless GPU inference managed endpoints autoscaling official docs",
+    "information_needed": [
+      "Ways to deploy AI APIs and applications, including containers, serverless options, and managed model endpoints",
+      "GPU and accelerator availability, scaling behavior, and inference performance features",
+      "Integration with data stores, networking, CI/CD, and application hosting"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Amazon SageMaker AI offers persistent, fully managed real-time REST endpoints with autoscaling, as well as serverless and asynchronous inference options. Serverless inference scales automatically but does not support GPUs and can have cold starts after idle periods.",
+      "source_url": "https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html",
+      "source_id": 1
+    },
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Azure Machine Learning managed online endpoints support real-time inference on CPU or GPU machines, with autoscaling configurable through Azure Monitor; endpoints can route traffic among deployments, including CPU- and GPU-based versions.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online",
+      "source_id": 2
+    },
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Cloud Run supports containerized inference services with NVIDIA L4 GPUs and RTX PRO 6000 Blackwell GPUs; GPU services can scale to zero when idle, and instances are documented to start in about five seconds. Cloud Run’s GPU scaling guidance says autoscaling uses CPU and request concurrency, not GPU utilization.",
+      "source_url": "https://docs.cloud.google.com/run/docs/configuring/services/gpu",
+      "source_id": 3
+    },
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Azure Container Apps offers serverless GPU workloads with NVIDIA A100 and T4 accelerators, automatic scaling, per-second billing, and scale-to-zero when not in use; GPU availability is limited to Consumption workload profiles and supported regions.",
+      "source_url": "https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview",
+      "source_id": 4
+    },
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Amazon ECS Express Mode deploys an application from a container image and provisions a Fargate service, HTTPS load balancer, networking and security groups, monitoring, and autoscaling; its services can be public or private.",
+      "source_url": "https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html",
+      "source_id": 5
+    },
+    {
+      "task_title": "Application deployment and inference infrastructure",
+      "claim": "Azure Functions hosted on Azure Container Apps can run alongside APIs, websites, and microservices, with event-driven scaling, VNet connectivity, and support for container-based deployment and continuous deployment workflows.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting",
+      "source_id": 6
+    }
+  ],
+  "not_found": [],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Enterprise security, governance, and cost",
+    "search_query": "AWS Azure Google Cloud AI enterprise security governance pricing monitoring official documentation AI workloads",
+    "information_needed": [
+      "Identity, network isolation, encryption, compliance, and AI-specific governance controls",
+      "Monitoring, evaluation, logging, and operational support for deployed AI applications",
+      "Pricing models and cost factors for model inference, compute, storage, and managed services"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "AWS recommends least-privilege IAM permissions for Amazon Bedrock model invocation and guardrail administration. Its guidance also covers recording invocation requests and responses for investigation and audit purposes.",
+      "source_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html",
+      "source_id": 7
+    },
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "Microsoft Foundry supports managed identities for accessing Azure resources, private endpoints or selected-network access, and customer-managed keys for at-rest encryption. The documented resource setup also allows customers to use their own Key Vault and Application Insights resources.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource",
+      "source_id": 8
+    },
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "Google’s Gemini machine-learning security documentation lists support for customer-managed encryption keys and VPC Service Controls; its data-residency table marks these controls as available for the Gemini platform. The page notes that some listed services have exceptions to at-rest commitments.",
+      "source_url": "https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls",
+      "source_id": 9
+    },
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "Amazon Bedrock invocation logging can send supported-call request data, response data, and metadata to CloudWatch Logs or S3 in the same account and Region. Logging is disabled by default, so it must be configured for the workloads that need this telemetry.",
+      "source_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html",
+      "source_id": 10
+    },
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "Microsoft Foundry monitoring documentation describes using Azure Monitor metrics and logs to track model deployment availability, performance, and usage. The page also says Azure Cost Management shows post-consumption model costs, including input/output token cost and consumption, with an approximately five-hour delay after the billing event.",
+      "source_url": "https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models",
+      "source_id": 11
+    },
+    {
+      "task_title": "Enterprise security, governance, and cost",
+      "claim": "Microsoft Foundry’s documented billing models include pay-as-you-go (typically token-metered for models), commitment tiers, hourly provisioned throughput billed on deployed units, and batch processing. Dependent resources—such as storage, Azure AI Search, and Application Insights—are billed separately on their own service meters.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts",
+      "source_id": 12
+    }
+  ],
+  "not_found": [
+    "Google Cloud/Vertex AI model inference pricing details were not established from the pages retrieved.",
+    "A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established; the retrieved Microsoft billing documentation confirms dependent-resource charges are separate but does not provide their rates.",
+    "Specific enterprise support-plan terms for deployed AI applications were not established from the pages retrieved."
+  ],
+  "error": ""
+}
+]

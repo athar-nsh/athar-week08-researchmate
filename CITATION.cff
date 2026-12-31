@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "ResearchMate: A Multi-Agent Research Assistant with Source Checking and Full Tracing"
+authors:
+  - family-names: "El-Shoafy"
+    given-names: "Noha Abd El-Kader"
+    affiliation: "Faculty of Computers and Artificial Intelligence, Matrouh University, Egypt"
+type: software
+version: "1.0"
+license: MIT

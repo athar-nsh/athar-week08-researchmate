@@ -1,0 +1,34 @@
+{
+  "can_research": true,
+  "refusal_reason": "",
+  "objective": "Compare Django and FastAPI for enterprise applications across capabilities, performance, and operational fit.",
+  "tasks": [
+    {
+      "title": "Core capabilities and ecosystem",
+      "search_query": "Django vs FastAPI enterprise capabilities ecosystem ORM admin authentication security integrations documentation",
+      "information_needed": [
+        "Built-in features such as ORM, admin interface, authentication, authorization, and security protections",
+        "Maturity and breadth of third-party packages and integrations",
+        "How each framework handles validation, API documentation, and common enterprise application needs"
+      ]
+    },
+    {
+      "title": "Performance and concurrency",
+      "search_query": "Django vs FastAPI benchmark performance async concurrency enterprise workloads official documentation",
+      "information_needed": [
+        "Published, comparable performance findings and their workload or benchmark limitations",
+        "Support for synchronous and asynchronous request handling and concurrency",
+        "Tradeoffs for I/O-bound and CPU-bound workloads"
+      ]
+    },
+    {
+      "title": "Enterprise operations and adoption",
+      "search_query": "Django FastAPI enterprise production deployment scalability testing maintenance hiring case studies",
+      "information_needed": [
+        "Production deployment and scaling considerations for each framework",
+        "Testing, observability, stability, and long-term maintenance considerations",
+        "Evidence of enterprise adoption, available developer skills, and factors that affect framework choice"
+      ]
+    }
+  ]
+}

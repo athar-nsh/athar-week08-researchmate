@@ -1,0 +1,133 @@
+{
+  "key_points": [
+    {
+      "text": "Django provides an integrated, model-centered set of capabilities, including an ORM, an internal admin interface, authentication and authorization features, and documented security protections.",
+      "source_ids": [
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "text": "FastAPI does not prescribe a database or ORM; it uses Pydantic for request validation and generated OpenAPI schemas, and its dependency system can support authentication and authorization.",
+      "source_ids": [
+        10
+      ]
+    },
+    {
+      "text": "In one 2025 benchmark setup, FastAPI achieved about three times Django’s average throughput in throughput-oriented tests and was faster in most measured CRUD scenarios, but the authors cautioned that the shared configuration was not necessarily optimal for either framework.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "Both frameworks support asynchronous request handling, but their documentation describes conditions and limitations that affect whether it benefits a workload.",
+      "source_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Django documents production-readiness and testing practices, while FastAPI documents deployment scaling concepts and testing with TestClient and pytest.",
+      "source_ids": [
+        11,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "text": "The findings include a detailed Django scaling account but no comparably detailed, independently verifiable FastAPI enterprise case study.",
+      "source_ids": [
+        12
+      ]
+    }
+  ],
+  "similarities": [
+    {
+      "text": "Both frameworks support synchronous and asynchronous handler patterns, although the conditions for gaining benefits from asynchronous handling differ.",
+      "source_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "Both frameworks document testing tools and practices for exercising applications and checking responses.",
+      "source_ids": [
+        14,
+        15
+      ]
+    },
+    {
+      "text": "Both frameworks have documented approaches relevant to enterprise operations: Django provides a production checklist, and FastAPI explains process scaling and deployment considerations.",
+      "source_ids": [
+        11,
+        13
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "text": "Django includes a model-based ORM and a model-centric admin interface, whereas FastAPI allows developers to choose their database and data-access libraries.",
+      "source_ids": [
+        5,
+        6,
+        10
+      ]
+    },
+    {
+      "text": "Django’s documented authentication system includes accounts, groups, permissions, and cookie-based sessions; FastAPI’s documented approach uses dependencies to support authentication and authorization, including OAuth2 scopes.",
+      "source_ids": [
+        7,
+        10
+      ]
+    },
+    {
+      "text": "Django’s asynchronous request stack requires ASGI and async-compatible middleware to provide its full benefits, while FastAPI runs regular def handlers and dependencies in an external threadpool and allows async handlers to yield during awaited operations.",
+      "source_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "text": "FastAPI’s measured performance advantage in the reported benchmark was not consistent across all scenarios: retrieving all records took longer with FastAPI and SQLModel than with Django or FastAPI using direct SQLite access.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The survey reports FastAPI gaining ground, particularly in AI, ML, and data-science contexts, while describing its plugin ecosystem as smaller than Django’s.",
+      "source_ids": [
+        16
+      ]
+    }
+  ],
+  "trends": [
+    {
+      "text": "FastAPI is reported to be gaining developer-use ground, especially in AI, ML, and data-science contexts.",
+      "source_ids": [
+        16
+      ]
+    },
+    {
+      "text": "FastAPI outperformed Django in most CRUD scenarios in the cited benchmark, but the results vary by operation and data-access stack and do not establish a universal enterprise-workload ranking.",
+      "source_ids": [
+        1
+      ]
+    },
+    {
+      "text": "The cited TechEmpower results are described as a historical snapshot because the benchmark project was announced as sunset.",
+      "source_ids": [
+        4
+      ]
+    }
+  ],
+  "conflicting_information": [],
+  "missing_information": [
+    "There is no directly comparable, authoritative measure of the current size, maturity, or maintenance quality of the Django and FastAPI third-party package ecosystems.",
+    "There is no reliable, directly comparable count of job openings or available developers skilled in Django versus FastAPI.",
+    "There is no named, independently verifiable FastAPI enterprise case study with enough detail to compare directly with the reported Django scaling account.",
+    "The benchmark findings do not provide a universal enterprise performance comparison: the reported setup used SQLite and different data-access stacks in some comparisons, and the configuration was not necessarily optimal for either framework."
+  ]
+}

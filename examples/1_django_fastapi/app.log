@@ -1,0 +1,31 @@
+2026-12-31T03:00:38.025+00:00 INFO [20261231-030038-fd66c3] run started kind=research session=df036cef6c12415db02eaf72f36e6771 trace=trace_903fba7622c74a4c95ca34ae42026d29
+2026-12-31T03:00:38.028+00:00 INFO [20261231-030038-fd66c3] agent started step=1 agent='Research Planner Agent' task='Create the research plan'
+2026-12-31T03:00:41.207+00:00 INFO [20261231-030038-fd66c3] agent finished step=1 agent='Research Planner Agent' status=success seconds=3.18 tokens=689
+2026-12-31T03:00:41.208+00:00 INFO [20261231-030038-fd66c3] parallel research started tasks=3
+2026-12-31T03:00:41.208+00:00 INFO [20261231-030038-fd66c3] agent started step=2 agent='Web Research Agent' task='Core capabilities and ecosystem'
+2026-12-31T03:00:41.210+00:00 INFO [20261231-030038-fd66c3] agent started step=3 agent='Web Research Agent' task='Performance and concurrency'
+2026-12-31T03:00:41.211+00:00 INFO [20261231-030038-fd66c3] agent started step=4 agent='Web Research Agent' task='Enterprise operations and adoption'
+2026-12-31T03:00:54.239+00:00 INFO [20261231-030038-fd66c3] tool called step=3 tool=web_search (search) arguments=[ "site:fastapi.tiangolo.com async concurrency CPU bound FastAPI documentation", "site:docs.djangoproject.com async support performance concurrency Django documentation", "Django FastAPI benchma
+2026-12-31T03:00:54.240+00:00 INFO [20261231-030038-fd66c3] tool called step=3 tool=web_search (open_page) arguments=https://github.com/fastapi/fastapi/blob/master/docs/en/docs/benchmarks.md
+2026-12-31T03:00:54.240+00:00 INFO [20261231-030038-fd66c3] tool called step=3 tool=web_search (open_page) arguments=https://pdfs.semanticscholar.org/037e/44617b0a4bcac0602a0e7634f38bae6fc2bc.pdf#page=1
+2026-12-31T03:00:54.241+00:00 INFO [20261231-030038-fd66c3] agent finished step=3 agent='Web Research Agent' status=success seconds=13.03 tokens=31370
+2026-12-31T03:00:56.932+00:00 INFO [20261231-030038-fd66c3] tool called step=2 tool=web_search (search) arguments=[ "site:docs.djangoproject.com/en/stable Django features ORM admin authentication security protection documentation", "site:fastapi.tiangolo.com FastAPI features validation OpenAPI security depend
+2026-12-31T03:00:56.932+00:00 INFO [20261231-030038-fd66c3] tool called step=2 tool=web_search (search) arguments=[ "site:docs.djangoproject.com/en/5.2/topics/security/ Django security protections XSS CSRF SQL injection clickjacking", "site:docs.djangoproject.com/en/5.2/topics/db/queries/ Django ORM documenta
+2026-12-31T03:00:56.933+00:00 INFO [20261231-030038-fd66c3] tool called step=2 tool=web_search (search) arguments=[ "site:docs.djangoproject.com/en/6.0/topics/security/ Django security XSS SQL injection HTTPS clickjacking", "site:docs.djangoproject.com/en/6.0/topics/db/ Django models ORM query database docume
+2026-12-31T03:00:56.933+00:00 INFO [20261231-030038-fd66c3] tool called step=2 tool=web_search (search) arguments=[ "site:docs.djangoproject.com/en/6.0/ref/contrib/admin/ admin site Django", "site:docs.djangoproject.com/en/6.0/topics/auth/ Django user authentication groups permissions sessions" ]
+2026-12-31T03:00:56.933+00:00 INFO [20261231-030038-fd66c3] agent finished step=2 agent='Web Research Agent' status=success seconds=15.72 tokens=29446
+2026-12-31T03:00:59.419+00:00 INFO [20261231-030038-fd66c3] tool called step=4 tool=web_search (search) arguments=[ "Django deployment checklist official documentation production deployment scalability testing testing deployment", "FastAPI deployment concepts official documentation workers containers testing"
+2026-12-31T03:00:59.419+00:00 INFO [20261231-030038-fd66c3] tool called step=4 tool=web_search (search) arguments=[ "site:fastapi.tiangolo.com/tutorial/testing FastAPI testing TestClient official", "site:docs.djangoproject.com/en/6.0/topics/testing Django testing tools official", "FastAPI case study product
+2026-12-31T03:00:59.420+00:00 INFO [20261231-030038-fd66c3] tool called step=4 tool=web_search (search) arguments=[ "FastAPI production case study company enterprise official FastAPI used in production company", "FastAPI at Netflix production use official engineering blog", "FastAPI company case study produ
+2026-12-31T03:00:59.420+00:00 INFO [20261231-030038-fd66c3] tool called step=4 tool=web_search (open_page) arguments=
+2026-12-31T03:00:59.420+00:00 INFO [20261231-030038-fd66c3] agent finished step=4 agent='Web Research Agent' status=success seconds=18.21 tokens=30000
+2026-12-31T03:00:59.422+00:00 INFO [20261231-030038-fd66c3] parallel research finished failed=0 sources=16
+2026-12-31T03:00:59.423+00:00 INFO [20261231-030038-fd66c3] agent started step=5 agent='Research Analyst Agent' task='Analyse the findings'
+2026-12-31T03:01:05.048+00:00 INFO [20261231-030038-fd66c3] agent finished step=5 agent='Research Analyst Agent' status=success seconds=5.62 tokens=3363
+2026-12-31T03:01:05.048+00:00 INFO [20261231-030038-fd66c3] agent started step=6 agent='Report Writer Agent' task='Write the report'
+2026-12-31T03:01:12.982+00:00 INFO [20261231-030038-fd66c3] agent finished step=6 agent='Report Writer Agent' status=success seconds=7.93 tokens=4524
+2026-12-31T03:01:12.984+00:00 INFO [20261231-030038-fd66c3] agent started step=7 agent='Email Agent' task='Prepare the email'
+2026-12-31T03:01:14.466+00:00 INFO [20261231-030038-fd66c3] tool called step=7 tool=preview_email arguments={"subject":"Research report: Django vs. FastAPI for enterprise applications","summary":"The report compares Django and FastAPI across core capabilities, performance and concurrency, and enterprise ope
+2026-12-31T03:01:14.466+00:00 INFO [20261231-030038-fd66c3] agent finished step=7 agent='Email Agent' status=success seconds=1.48 tokens=2137
+2026-12-31T03:01:14.467+00:00 INFO [20261231-030038-fd66c3] email ready status=preview
+2026-12-31T03:01:14.468+00:00 INFO [20261231-030038-fd66c3] run finished status=success seconds=36.44 tokens=101529

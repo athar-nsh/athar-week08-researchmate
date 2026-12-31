@@ -1,0 +1,498 @@
+{
+  "run_id": "20261231-030141-753384",
+  "trace_id": "trace_709816f153c54c2b8f5fa9649c7ad66c",
+  "session_id": "df036cef6c12415db02eaf72f36e6771",
+  "kind": "research",
+  "question": "Compare cloud platforms for deploying AI applications.",
+  "model": "gpt-6-luna",
+  "status": "success",
+  "error": "",
+  "started_at": "2026-12-31T03:01:41.788366Z",
+  "ended_at": "2026-12-31T03:02:19.983576Z",
+  "duration_seconds": 38.2,
+  "tokens": {
+    "requests": 6,
+    "input": 71774,
+    "output": 7596,
+    "total": 79370
+  },
+  "steps": [
+    {
+      "number": 1,
+      "agent": "Research Planner Agent",
+      "task": "Create the research plan",
+      "input": "Compare cloud platforms for deploying AI applications.",
+      "output": "{\n  \"can_research\": true,\n  \"refusal_reason\": \"\",\n  \"objective\": \"Compare major cloud platforms for deploying AI applications, including their AI services, deployment infrastructure, and enterprise tradeoffs.\",\n  \"tasks\": [\n    {\n      \"title\": \"Managed AI services and model options\",\n      \"search_query\": \"AWS Azure Google Cloud AI application deployment managed models foundation models inference services official documentation comparison\",\n      \"information_needed\": [\n        \"Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud\",\n        \"Model availability, customization or fine-tuning options, and deployment interfaces\",\n        \"Support for building applications with retrieval, agents, and common AI development tools\"\n      ]\n    },\n    {\n      \"title\": \"Application deployment and inference infrastructure\",\n      \"search_query\": \"AWS Azure Google Cloud deploy AI application containers serverless GPU inference managed endpoints autoscaling official docs\",\n      \"information_needed\": [\n        \"Ways to deploy AI APIs and applications, including containers, serverless options, and managed model endpoints\",\n        \"GPU and accelerator availability, scaling behavior, and inference performance features\",\n        \"Integration with data stores, networking, CI/CD, and application hosting\"\n      ]\n    },\n    {\n      \"title\": \"Enterprise security, governance, and cost\",\n      \"search_query\": \"AWS Azure Google Cloud AI enterprise security governance pricing monitoring official documentation AI workloads\",\n      \"information_needed\": [\n        \"Identity, network isolation, encryption, compliance, and AI-specific governance controls\",\n        \"Monitoring, evaluation, logging, and operational support for deployed AI applications\",\n        \"Pricing models and cost factors for model inference, compute, storage, and managed services\"\n      ]\n    }\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T03:01:41.791485Z",
+      "ended_at": "2026-12-31T03:01:44.698254Z",
+      "duration_seconds": 2.91,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 6134,
+        "output": 362,
+        "total": 6496
+      },
+      "error": ""
+    },
+    {
+      "number": 2,
+      "agent": "Web Research Agent",
+      "task": "Managed AI services and model options (attempt 1)",
+      "input": "Task: Managed AI services and model options\nSearch query: AWS Azure Google Cloud AI application deployment managed models foundation models inference services official documentation comparison\nCollect: Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud; Model availability, customization or fine-tuning options, and deployment interfaces; Support for building applications with retrieval, agents, and common AI development tools",
+      "output": "",
+      "status": "failed",
+      "started_at": "2026-12-31T03:01:44.699250Z",
+      "ended_at": "2026-12-31T03:01:44.699250Z",
+      "duration_seconds": 0.0,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 0,
+        "input": 0,
+        "output": 0,
+        "total": 0
+      },
+      "error": "Simulated failure: the web search tool is unavailable"
+    },
+    {
+      "number": 3,
+      "agent": "Web Research Agent",
+      "task": "Managed AI services and model options (attempt 2)",
+      "input": "Task: Managed AI services and model options\nSearch query: AWS Azure Google Cloud AI application deployment managed models foundation models inference services official documentation comparison\nCollect: Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud; Model availability, customization or fine-tuning options, and deployment interfaces; Support for building applications with retrieval, agents, and common AI development tools",
+      "output": "",
+      "status": "failed",
+      "started_at": "2026-12-31T03:01:44.700254Z",
+      "ended_at": "2026-12-31T03:01:44.700254Z",
+      "duration_seconds": 0.0,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 0,
+        "input": 0,
+        "output": 0,
+        "total": 0
+      },
+      "error": "Simulated failure: the web search tool is unavailable"
+    },
+    {
+      "number": 4,
+      "agent": "Web Research Agent",
+      "task": "Application deployment and inference infrastructure",
+      "input": "Task: Application deployment and inference infrastructure\nSearch query: AWS Azure Google Cloud deploy AI application containers serverless GPU inference managed endpoints autoscaling official docs\nCollect: Ways to deploy AI APIs and applications, including containers, serverless options, and managed model endpoints; GPU and accelerator availability, scaling behavior, and inference performance features; Integration with data stores, networking, CI/CD, and application hosting",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"Amazon SageMaker AI offers persistent, fully managed real-time REST endpoints with autoscaling, as well as serverless and asynchronous inference options. Serverless inference scales automatically but does not support GPUs and can have cold starts after idle periods.\",\n      \"source_url\": \"https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html\",\n      \"source_title\": \"Deploy models with Amazon SageMaker Serverless Inference\"\n    },\n    {\n      \"claim\": \"Azure Machine Learning managed online endpoints support real-time inference on CPU or GPU machines, with autoscaling configurable through Azure Monitor; endpoints can route traffic among deployments, including CPU- and GPU-based versions.\",\n      \"source_url\": \"https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\",\n      \"source_title\": \"Online endpoints for real-time inference\"\n    },\n    {\n      \"claim\": \"Cloud Run supports containerized inference services with NVIDIA L4 GPUs and RTX PRO 6000 Blackwell GPUs; GPU services can scale to zero when idle, and instances are documented to start in about five seconds. Cloud Run’s GPU scaling guidance says autoscaling uses CPU and request concurrency, not GPU utilization.\",\n      \"source_url\": \"https://docs.cloud.google.com/run/docs/configuring/services/gpu\",\n      \"source_title\": \"Configure GPU for Cloud Run services\"\n    },\n    {\n      \"claim\": \"Azure Container Apps offers serverless GPU workloads with NVIDIA A100 and T4 accelerators, automatic scaling, per-second billing, and scale-to-zero when not in use; GPU availability is limited to Consumption workload profiles and supported regions.\",\n      \"source_url\": \"https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview\",\n      \"source_title\": \"Using serverless GPUs in Azure Container Apps\"\n    },\n    {\n      \"claim\": \"Amazon ECS Express Mode deploys an application from a container image and provisions a Fargate service, HTTPS load balancer, networking and security groups, monitoring, and autoscaling; its services can be public or private.\",\n      \"source_url\": \"https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html\",\n      \"source_title\": \"Resources created by Amazon ECS Express Mode services\"\n    },\n    {\n      \"claim\": \"Azure Functions hosted on Azure Container Apps can run alongside APIs, websites, and microservices, with event-driven scaling, VNet connectivity, and support for container-based deployment and continuous deployment workflows.\",\n      \"source_url\": \"https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting\",\n      \"source_title\": \"Azure Container Apps hosting of Azure Functions\"\n    }\n  ],\n  \"not_found\": []\n}",
+      "status": "success",
+      "started_at": "2026-12-31T03:01:44.701252Z",
+      "ended_at": "2026-12-31T03:02:02.394174Z",
+      "duration_seconds": 17.69,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:docs.aws.amazon.com SageMaker real-time inference endpoints autoscaling GPU serverless inference documentation\",\n  \"site:learn.microsoft.com Azure Machine Learning managed online endpoints autoscale GPU deployment documentation\",\n  \"site:cloud.google.com/vertex-ai/docs prediction endpoints autoscaling GPU online inference documentation\",\n  \"site:docs.aws.amazon.com AWS App Runner containers serverless GPU ECS EKS inference AWS official docs\"\n]",
+          "result": "status: completed, 18 source URLs\nhttps://docs.aws.amazon.com/app2container/latest/UserGuide/a2c-integrations-apprunner.html\nhttps://docs.aws.amazon.com/apprunner/latest/dg/apprunner-availability-change.html\nhttps://docs.aws.amazon.com/apprunner/latest/dg/architecture.html\nhttps://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-compute-service.html?icmpid=docs_homepage_decision_guides\nhttps://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-container-service.html?trk=console\nhttps://docs.aws.amazon.com/decision-guides/latest/decision-guides/modern-apps-strategy-on-aws-how-to-choose.html?sc_channel=el&trk=ft_dynamodb\nhttps://docs.aws.amazon.com/eks/latest/userguide/ml-inference.html\nhttps://docs.aws.amazon.com/en_en/sagemaker/latest/dg/deploy-model.html\nhttps://docs.aws.amazon.com/pdfs/app2container/latest/UserGuide/a2c-ug.pdf#page=142\nhttps://docs.aws.amazon.com/pdfs/apprunner/latest/api/apprunner-api.pdf#page=40\nhttps://docs.aws.amazon.com/pdfs/apprunner/latest/dg/apprunner-guide.pdf#page=50\nhttps://docs.aws.amazon.com/pdfs/architecture-diagrams/latest/serverless-web-hosting-aws-app-runner/serverless-web-hosting-aws-app-runner.pdf#page=5\nhttps://docs.aws.amazon.com/pdfs/decision-guides/latest/modern-apps-strategy-on-aws-how-to-choose/modern-apps-strategy-on-aws-how-to-choose.pdf#page=10\nhttps://docs.aws.amazon.com/pdfs/whitepapers/latest/containers-on-aws/containers-on-aws.pdf#page=9\nhttps://docs.aws.amazon.com/sagemaker/latest/dg/deploy-model-options.html\nhttps://docs.aws.amazon.com/sagemaker/latest/dg/realtime-endpoints.html\nhttps://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html\nhttps://docs.aws.amazon.com/whitepapers/latest/overview-deployment-options/aws-apprunner.html"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:learn.microsoft.com/en-us/azure/machine-learning managed online endpoints autoscale GPU deployment Azure ML\",\n  \"site:learn.microsoft.com Azure Container Apps GPU serverless scale to zero GPU official\",\n  \"site:cloud.google.com/vertex-ai/docs/predictions deploy model endpoint autoscaling GPU accelerator online prediction\",\n  \"site:cloud.google.com/run/docs GPU Cloud Run autoscaling containers GPU official\"\n]",
+          "result": "status: completed, 12 source URLs\nhttps://cloud.google.com/run\nhttps://docs.cloud.google.com/docs/compute-area/choose-compute-options\nhttps://docs.cloud.google.com/run/docs/about-instance-autoscaling\nhttps://docs.cloud.google.com/run/docs/configuring\nhttps://docs.cloud.google.com/run/docs/configuring/services/gpu\nhttps://docs.cloud.google.com/run/docs/configuring/services/gpu-best-practices\nhttps://learn.microsoft.com/azure/container-apps/gpu-serverless-overview\nhttps://learn.microsoft.com/azure/machine-learning/concept-compute-target\nhttps://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\nhttps://learn.microsoft.com/en-us/azure/machine-learning/how-to-autoscale-endpoints?view=azureml-api-2\nhttps://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-inferencing-gpus\nhttps://learn.microsoft.com/en-us/azure/machine-learning/how-to-deploy-managed-online-endpoints"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:cloud.google.com/vertex-ai/docs/predictions custom container deploy endpoint autoscaling accelerator GPU Vertex AI prediction\",\n  \"site:cloud.google.com/vertex-ai/docs/predictions online prediction autoscaling GPUs Vertex AI endpoints\",\n  \"site:learn.microsoft.com Azure Container Apps integrations Azure Functions CI CD networking storage official docs\",\n  \"site:docs.aws.amazon.com ECS Express Mode CI CD networking load balancer autoscaling data stores official\"\n]",
+          "result": "status: completed, 18 source URLs\nhttps://cloud.google.com/blog/topics/developers-practitioners/pytorch-google-cloud-how-deploy-pytorch-models-vertex-ai?hl=en\nhttps://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-overview.html?trk=article-ssr-frontend-pulse_little-text-block\nhttps://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html\nhttps://docs.aws.amazon.com/pdfs/AmazonECS/latest/APIReference/ecs-api.pdf#page=90\nhttps://docs.aws.amazon.com/pdfs/AmazonECS/latest/developerguide/ecs-dg.pdf#page=31\nhttps://docs.aws.amazon.com/pdfs/apprunner/latest/dg/apprunner-guide.pdf#page=16\nhttps://docs.aws.amazon.com/pdfs/wellarchitected/latest/performance-efficiency-pillar/wellarchitected-performance-efficiency-pillar.pdf?did=wp_card#page=85\nhttps://docs.aws.amazon.com/pdfs/whitepapers/latest/containers-on-aws/containers-on-aws.pdf#page=9\nhttps://docs.aws.amazon.com/pdfs/whitepapers/latest/overview-deployment-options/overview-deployment-options.pdf#page=17\nhttps://docs.cloud.google.com/application-integration/docs/gcp-tasks/configure-vertex-ai-predict-task\nhttps://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/autoscaling\nhttps://docs.cloud.google.com/gemini-enterprise-agent-platform/machine-learning/predictions/custom-container-requirements?hl=en\nhttps://learn.microsoft.com/en-ca/azure/azure-functions/functions-continuous-deployment\nhttps://learn.microsoft.com/en-gb/azure/container-apps/overview\nhttps://learn.microsoft.com/en-us/Azure/container-apps/functions-overview\nhttps://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting\nhttps://learn.microsoft.com/en-us/azure/container-apps/functions-overview\nhttps://learn.microsoft.com/en-us/azure/well-architected/service-guides/azure-container-apps?WT.mc_id=AZ-MVP-5000671"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:cloud.google.com/vertex-ai/docs/predictions deploy model endpoint GPU autoscaling official Vertex AI docs\",\n  \"site:cloud.google.com/vertex-ai/docs/predictions accelerator type deployed model endpoint GPU official docs\",\n  \"site:cloud.google.com/vertex-ai/docs/predictions model monitoring logging endpoint Cloud Storage BigQuery integrations docs\"\n]",
+          "result": "status: searching, 0 source URLs\n"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 29558,
+        "output": 1845,
+        "total": 31403
+      },
+      "error": ""
+    },
+    {
+      "number": 5,
+      "agent": "Web Research Agent",
+      "task": "Enterprise security, governance, and cost",
+      "input": "Task: Enterprise security, governance, and cost\nSearch query: AWS Azure Google Cloud AI enterprise security governance pricing monitoring official documentation AI workloads\nCollect: Identity, network isolation, encryption, compliance, and AI-specific governance controls; Monitoring, evaluation, logging, and operational support for deployed AI applications; Pricing models and cost factors for model inference, compute, storage, and managed services",
+      "output": "{\n  \"findings\": [\n    {\n      \"claim\": \"AWS recommends least-privilege IAM permissions for Amazon Bedrock model invocation and guardrail administration. Its guidance also covers recording invocation requests and responses for investigation and audit purposes.\",\n      \"source_url\": \"https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html\",\n      \"source_title\": \"Model Inference - AWS Prescriptive Guidance\"\n    },\n    {\n      \"claim\": \"Microsoft Foundry supports managed identities for accessing Azure resources, private endpoints or selected-network access, and customer-managed keys for at-rest encryption. The documented resource setup also allows customers to use their own Key Vault and Application Insights resources.\",\n      \"source_url\": \"https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource\",\n      \"source_title\": \"Create a Foundry resource\"\n    },\n    {\n      \"claim\": \"Google’s Gemini machine-learning security documentation lists support for customer-managed encryption keys and VPC Service Controls; its data-residency table marks these controls as available for the Gemini platform. The page notes that some listed services have exceptions to at-rest commitments.\",\n      \"source_url\": \"https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls\",\n      \"source_title\": \"Security controls for machine learning services\"\n    },\n    {\n      \"claim\": \"Amazon Bedrock invocation logging can send supported-call request data, response data, and metadata to CloudWatch Logs or S3 in the same account and Region. Logging is disabled by default, so it must be configured for the workloads that need this telemetry.\",\n      \"source_url\": \"https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html\",\n      \"source_title\": \"Monitor model invocation using CloudWatch Logs and Amazon S3\"\n    },\n    {\n      \"claim\": \"Microsoft Foundry monitoring documentation describes using Azure Monitor metrics and logs to track model deployment availability, performance, and usage. The page also says Azure Cost Management shows post-consumption model costs, including input/output token cost and consumption, with an approximately five-hour delay after the billing event.\",\n      \"source_url\": \"https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models\",\n      \"source_title\": \"Monitor Model Deployments in Microsoft Foundry Models\"\n    },\n    {\n      \"claim\": \"Microsoft Foundry’s documented billing models include pay-as-you-go (typically token-metered for models), commitment tiers, hourly provisioned throughput billed on deployed units, and batch processing. Dependent resources—such as storage, Azure AI Search, and Application Insights—are billed separately on their own service meters.\",\n      \"source_url\": \"https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts\",\n      \"source_title\": \"Billing concepts for Microsoft Foundry\"\n    }\n  ],\n  \"not_found\": [\n    \"Google Cloud/Vertex AI model inference pricing details were not established from the pages retrieved.\",\n    \"A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established; the retrieved Microsoft billing documentation confirms dependent-resource charges are separate but does not provide their rates.\",\n    \"Specific enterprise support-plan terms for deployed AI applications were not established from the pages retrieved.\"\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T03:01:44.702251Z",
+      "ended_at": "2026-12-31T03:02:04.496313Z",
+      "duration_seconds": 19.79,
+      "tool_calls": [
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:docs.aws.amazon.com Bedrock security IAM VPC encryption guardrails model invocation logging pricing\",\n  \"site:learn.microsoft.com Azure AI Foundry security private endpoint managed identity encryption content safety monitoring pricing\",\n  \"site:cloud.google.com/vertex-ai/docs security VPC Service Controls IAM encryption model monitoring pricing\"\n]",
+          "result": "status: completed, 18 source URLs\nhttps://cloud.google.com/blog/products/identity-security/audit-smarter-introducing-our-recommended-ai-controls-framework?e=48754805\nhttps://cloud.google.com/security/vpc-service-controls?e=48754805&hl=en\nhttps://docs.aws.amazon.com/es_es/prescriptive-guidance/latest/gen-ai-inference-architecture-and-best-practices-on-aws/amazon-bedrock.html\nhttps://docs.aws.amazon.com/pdfs/bedrock/latest/userguide/bedrock-ug.pdf#page=62\nhttps://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/security-reference-architecture-generative-ai/security-reference-architecture-generative-ai.pdf#page=14\nhttps://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/strategy-enterprise-ready-gen-ai-platform/strategy-enterprise-ready-gen-ai-platform.pdf#page=20\nhttps://docs.aws.amazon.com/pdfs/solutions/latest/generative-ai-application-builder-on-aws/generative-ai-application-builder-on-aws.pdf#page=66\nhttps://docs.aws.amazon.com/pdfs/wellarchitected/latest/generative-ai-lens/generative-ai-lens.pdf?did=wp_card#page=141\nhttps://docs.aws.amazon.com/pdfs/wellarchitected/latest/generative-ai-lens/generative-ai-lens.pdf?did=wp_card#page=42\nhttps://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-serverless/security-and-governance.html\nhttps://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html\nhttps://docs.aws.amazon.com/us_en/bedrock/latest/userguide/encryption-agents-new.html\nhttps://docs.aws.amazon.com/us_en/bedrock/latest/userguide/guardrails-how.html\nhttps://docs.cloud.google.com/architecture/blueprints/genai-mlops-blueprint\nhttps://docs.cloud.google.com/gemini/platform/machine-learning/general/vpc-service-controls\nhttps://docs.cloud.google.com/gemini/platform/machine-learning/security-controls\nhttps://docs.cloud.google.com/vpc-service-controls/docs/overview\nhttps://learn.microsoft.com/en-za/azure/foundry/control-plane/overview"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:docs.aws.amazon.com/bedrock/latest/userguide monitor model invocation logging pricing on demand token pricing provisioned throughput\",\n  \"site:learn.microsoft.com/azure/ai-foundry monitor evaluations tracing Application Insights pricing models Azure AI Foundry cost\",\n  \"site:learn.microsoft.com Azure AI Foundry security private link managed identity customer managed keys compliance content safety\",\n  \"site:cloud.google.com/vertex-ai/generative-ai/docs pricing input output tokens provisioned throughput model monitoring evaluation logging\"\n]",
+          "result": "status: completed, 18 source URLs\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/cost-management.html?trk=article-ssr-frontend-pulse_little-text-block\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-faq.html\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/cost-mgmt-request-metadata.html?trk=article-ssr-frontend-pulse_little-text-block\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/monitoring-runtime-metrics.html?trk=article-ssr-frontend-pulse_little-text-block\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html?trk=article-ssr-frontend-pulse_little-text-block\nhttps://docs.aws.amazon.com/bedrock/latest/userguide/quotas-token-burndown.html\nhttps://docs.aws.amazon.com/pdfs/MAP/latest/transform-userguide/map-transform-ug.pdf#page=34\nhttps://docs.aws.amazon.com/pdfs/cost-management/latest/userguide/cost-management-guide.pdf#page=107\nhttps://docs.aws.amazon.com/pdfs/cur/latest/userguide/cur-user-guide.pdf#page=84\nhttps://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/agentic-ai-serverless/agentic-ai-serverless.pdf#page=82\nhttps://docs.aws.amazon.com/pdfs/prescriptive-guidance/latest/patterns/prescriptive-guidance.pdf#page=120\nhttps://docs.aws.amazon.com/pdfs/solutions/latest/generative-ai-application-builder-on-aws/generative-ai-application-builder-on-aws.pdf#page=56\nhttps://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models\nhttps://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/metrics\nhttps://learn.microsoft.com/en-us/azure/ai-foundry/concepts/observability\nhttps://learn.microsoft.com/en-us/azure/ai-foundry/foundry-models/how-to/manage-costs?trk=article-ssr-frontend-pulse_little-text-block\nhttps://learn.microsoft.com/en-us/azure/foundry/observability/how-to/monitor-project"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:learn.microsoft.com/en-us/azure/ai-foundry security network isolation private endpoint managed identity encryption Foundry\",\n  \"site:learn.microsoft.com/en-us/azure/ai-foundry pricing models pay as you go provisioned throughput compute storage Azure AI Foundry\",\n  \"site:cloud.google.com/vertex-ai/generative-ai/pricing input output tokens provisioned throughput pricing\",\n  \"site:cloud.google.com/vertex-ai/docs model monitoring evaluation logging generative AI application monitoring\"\n]",
+          "result": "status: completed, 13 source URLs\nhttps://docs.cloud.google.com/architecture/framework/perspectives/ai-ml/security\nhttps://learn.microsoft.com/en-gb/azure/foundry/concepts/billing-concepts\nhttps://learn.microsoft.com/en-us/azure/ai-foundry/how-to/configure-private-link?trk=article-ssr-frontend-pulse_little-text-block&view=foundry-classic\nhttps://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource\nhttps://learn.microsoft.com/en-us/azure/architecture/reference-architectures/ai/conversational-bot\nhttps://learn.microsoft.com/en-us/azure/foundry/concepts/administrator-guide?view=foundry-classic\nhttps://learn.microsoft.com/en-us/azure/foundry/concepts/architecture\nhttps://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts\nhttps://learn.microsoft.com/en-us/azure/foundry/concepts/deployments-overview?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text\nhttps://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/deployment-types\nhttps://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput-billing\nhttps://learn.microsoft.com/en-us/azure/machine-learning/prompt-flow/how-to-secure-prompt-flow\nhttps://learn.microsoft.com/en-us/microsoft-365/downloads/top-10-azure-security-best-practices.pdf#page=20"
+        },
+        {
+          "name": "web_search (search)",
+          "arguments": "[\n  \"site:cloud.google.com/vertex-ai/generative-ai/pricing \\\"input\\\" \\\"output\\\" tokens Vertex AI pricing\",\n  \"site:cloud.google.com/vertex-ai/generative-ai/docs/monitoring model monitoring evaluation logging generative AI official\",\n  \"site:cloud.google.com/vertex-ai/generative-ai/docs security IAM encryption CMEK VPC service controls official\",\n  \"site:docs.aws.amazon.com/bedrock/latest/userguide pricing input tokens output tokens storage knowledge base\"\n]",
+          "result": "status: searching, 0 source URLs\n"
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 29932,
+        "output": 2473,
+        "total": 32405
+      },
+      "error": ""
+    },
+    {
+      "number": 6,
+      "agent": "Research Analyst Agent",
+      "task": "Analyse the findings",
+      "input": "Research question: Compare cloud platforms for deploying AI applications.\n\nFindings (source number in brackets):\n\nTask: Managed AI services and model options - failed\n- NOT FOUND: Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud\n- NOT FOUND: Model availability, customization or fine-tuning options, and deployment interfaces\n- NOT FOUND: Support for building applications with retrieval, agents, and common AI development tools\n- FAILED: ConnectionError: Simulated failure: the web search tool is unavailable\n\nTask: Application deployment and inference infrastructure - success\n- [1] Amazon SageMaker AI offers persistent, fully managed real-time REST endpoints with autoscaling, as well as serverless and asynchronous inference options. Serverless inference scales automatically but does not support GPUs and can have cold starts after idle periods.\n- [2] Azure Machine Learning managed online endpoints support real-time inference on CPU or GPU machines, with autoscaling configurable through Azure Monitor; endpoints can route traffic among deployments, including CPU- and GPU-based versions.\n- [3] Cloud Run supports containerized inference services with NVIDIA L4 GPUs and RTX PRO 6000 Blackwell GPUs; GPU services can scale to zero when idle, and instances are documented to start in about five seconds. Cloud Run’s GPU scaling guidance says autoscaling uses CPU and request concurrency, not GPU utilization.\n- [4] Azure Container Apps offers serverless GPU workloads with NVIDIA A100 and T4 accelerators, automatic scaling, per-second billing, and scale-to-zero when not in use; GPU availability is limited to Consumption workload profiles and supported regions.\n- [5] Amazon ECS Express Mode deploys an application from a container image and provisions a Fargate service, HTTPS load balancer, networking and security groups, monitoring, and autoscaling; its services can be public or private.\n- [6] Azure Functions hosted on Azure Container Apps can run alongside APIs, websites, and microservices, with event-driven scaling, VNet connectivity, and support for container-based deployment and continuous deployment workflows.\n\nTask: Enterprise security, governance, and cost - success\n- [7] AWS recommends least-privilege IAM permissions for Amazon Bedrock model invocation and guardrail administration. Its guidance also covers recording invocation requests and responses for investigation and audit purposes.\n- [8] Microsoft Foundry supports managed identities for accessing Azure resources, private endpoints or selected-network access, and customer-managed keys for at-rest encryption. The documented resource setup also allows customers to use their own Key Vault and Application Insights resources.\n- [9] Google’s Gemini machine-learning security documentation lists support for customer-managed encryption keys and VPC Service Controls; its data-residency table marks these controls as available for the Gemini platform. The page notes that some listed services have exceptions to at-rest commitments.\n- [10] Amazon Bedrock invocation logging can send supported-call request data, response data, and metadata to CloudWatch Logs or S3 in the same account and Region. Logging is disabled by default, so it must be configured for the workloads that need this telemetry.\n- [11] Microsoft Foundry monitoring documentation describes using Azure Monitor metrics and logs to track model deployment availability, performance, and usage. The page also says Azure Cost Management shows post-consumption model costs, including input/output token cost and consumption, with an approximately five-hour delay after the billing event.\n- [12] Microsoft Foundry’s documented billing models include pay-as-you-go (typically token-metered for models), commitment tiers, hourly provisioned throughput billed on deployed units, and batch processing. Dependent resources—such as storage, Azure AI Search, and Application Insights—are billed separately on their own service meters.\n- NOT FOUND: Google Cloud/Vertex AI model inference pricing details were not established from the pages retrieved.\n- NOT FOUND: A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established; the retrieved Microsoft billing documentation confirms dependent-resource charges are separate but does not provide their rates.\n- NOT FOUND: Specific enterprise support-plan terms for deployed AI applications were not established from the pages retrieved.\n\nSources:\n[1] Deploy models with Amazon SageMaker Serverless Inference - https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html\n[2] Online endpoints for real-time inference - https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\n[3] Configure GPU for Cloud Run services - https://docs.cloud.google.com/run/docs/configuring/services/gpu\n[4] Using serverless GPUs in Azure Container Apps - https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview\n[5] Resources created by Amazon ECS Express Mode services - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html\n[6] Azure Container Apps hosting of Azure Functions - https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting\n[7] Model Inference - AWS Prescriptive Guidance - https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html\n[8] Create a Foundry resource - https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource\n[9] Security controls for machine learning services - https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls\n[10] Monitor model invocation using CloudWatch Logs and Amazon S3 - https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html\n[11] Monitor Model Deployments in Microsoft Foundry Models - https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models\n[12] Billing concepts for Microsoft Foundry - https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts",
+      "output": "{\n  \"key_points\": [\n    {\n      \"text\": \"The findings describe several deployment paths: managed model endpoints, serverless inference, and container-based application services.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"Amazon SageMaker AI offers real-time, serverless, and asynchronous inference; its serverless option scales automatically but does not support GPUs and may have cold starts.\",\n      \"source_ids\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"Azure Machine Learning managed online endpoints support CPU and GPU inference, configurable autoscaling, and traffic routing among deployments.\",\n      \"source_ids\": [\n        2\n      ]\n    },\n    {\n      \"text\": \"Cloud Run supports containerized inference with NVIDIA L4 and RTX PRO 6000 Blackwell GPUs, can scale GPU services to zero, and documents instance startup of about five seconds.\",\n      \"source_ids\": [\n        3\n      ]\n    },\n    {\n      \"text\": \"Azure Container Apps supports serverless GPU workloads using NVIDIA A100 and T4 accelerators, with automatic scaling and per-second billing, but GPU availability is limited to specified workload profiles and regions.\",\n      \"source_ids\": [\n        4\n      ]\n    },\n    {\n      \"text\": \"AWS ECS Express Mode provisions a Fargate service and related networking, load balancing, monitoring, and autoscaling, while Azure Container Apps can host event-driven Azure Functions alongside other application components.\",\n      \"source_ids\": [\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"The documented security controls include least-privilege access and invocation logging for AWS, managed identities, private networking options, and customer-managed keys for Microsoft Foundry, and customer-managed keys and VPC Service Controls for Google's Gemini platform.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    },\n    {\n      \"text\": \"Microsoft Foundry provides deployment monitoring through Azure Monitor and documents pay-as-you-go, commitment, provisioned-throughput, and batch billing models; dependent resources are billed separately.\",\n      \"source_ids\": [\n        11,\n        12\n      ]\n    }\n  ],\n  \"similarities\": [\n    {\n      \"text\": \"The documented inference and application deployment options across the platforms include autoscaling or other automatic scaling mechanisms.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"The findings identify enterprise security controls across AWS, Microsoft, and Google Cloud, although the specific controls documented differ.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    }\n  ],\n  \"differences\": [\n    {\n      \"text\": \"SageMaker serverless inference does not support GPUs, while Azure Machine Learning endpoints support CPU or GPU machines and the documented Cloud Run and Azure Container Apps options offer GPU workloads.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"Cloud Run GPU autoscaling is based on CPU and request concurrency rather than GPU utilization, while Azure Machine Learning endpoint autoscaling is configurable through Azure Monitor.\",\n      \"source_ids\": [\n        2,\n        3\n      ]\n    },\n    {\n      \"text\": \"Cloud Run GPU services can scale to zero and are documented to start in about five seconds; Azure Container Apps also supports scale-to-zero, while SageMaker serverless inference may incur cold starts after idle periods.\",\n      \"source_ids\": [\n        1,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"The findings document different security mechanisms: AWS guidance emphasizes IAM permissions and invocation audit logging, Microsoft Foundry documents managed identities and private access options, and Google's Gemini documentation lists customer-managed keys and VPC Service Controls.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    },\n    {\n      \"text\": \"Microsoft Foundry has documented billing models and dependent-resource charges, but comparable Google inference pricing and a complete cross-cloud rate breakdown were not established.\",\n      \"source_ids\": [\n        12\n      ]\n    }\n  ],\n  \"trends\": [\n    {\n      \"text\": \"The deployment findings show a range from managed inference endpoints to container-oriented services, with scaling features available across both styles.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"GPU support is available in several documented deployment options, but it is subject to differences in service type, scaling behavior, and availability constraints.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    }\n  ],\n  \"conflicting_information\": [],\n  \"missing_information\": [\n    \"The managed AI services and foundation-model options across AWS, Azure, and Google Cloud were not established because the research task failed when the web search tool was unavailable.\",\n    \"The findings do not establish cross-cloud model availability, customization or fine-tuning options, or deployment interfaces.\",\n    \"The findings do not establish support across the platforms for retrieval, agents, or common AI development tools.\",\n    \"Google Cloud or Vertex AI model inference pricing details were not established.\",\n    \"A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established.\",\n    \"Specific enterprise support-plan terms for deployed AI applications were not established.\"\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T03:02:04.499819Z",
+      "ended_at": "2026-12-31T03:02:10.697268Z",
+      "duration_seconds": 6.2,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 1544,
+        "output": 1385,
+        "total": 2929
+      },
+      "error": ""
+    },
+    {
+      "number": 7,
+      "agent": "Report Writer Agent",
+      "task": "Write the report",
+      "input": "Write in: English\n\nResearch question: Compare cloud platforms for deploying AI applications.\n\nFindings (source number in brackets):\n\nTask: Managed AI services and model options - failed\n- NOT FOUND: Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud\n- NOT FOUND: Model availability, customization or fine-tuning options, and deployment interfaces\n- NOT FOUND: Support for building applications with retrieval, agents, and common AI development tools\n- FAILED: ConnectionError: Simulated failure: the web search tool is unavailable\n\nTask: Application deployment and inference infrastructure - success\n- [1] Amazon SageMaker AI offers persistent, fully managed real-time REST endpoints with autoscaling, as well as serverless and asynchronous inference options. Serverless inference scales automatically but does not support GPUs and can have cold starts after idle periods.\n- [2] Azure Machine Learning managed online endpoints support real-time inference on CPU or GPU machines, with autoscaling configurable through Azure Monitor; endpoints can route traffic among deployments, including CPU- and GPU-based versions.\n- [3] Cloud Run supports containerized inference services with NVIDIA L4 GPUs and RTX PRO 6000 Blackwell GPUs; GPU services can scale to zero when idle, and instances are documented to start in about five seconds. Cloud Run’s GPU scaling guidance says autoscaling uses CPU and request concurrency, not GPU utilization.\n- [4] Azure Container Apps offers serverless GPU workloads with NVIDIA A100 and T4 accelerators, automatic scaling, per-second billing, and scale-to-zero when not in use; GPU availability is limited to Consumption workload profiles and supported regions.\n- [5] Amazon ECS Express Mode deploys an application from a container image and provisions a Fargate service, HTTPS load balancer, networking and security groups, monitoring, and autoscaling; its services can be public or private.\n- [6] Azure Functions hosted on Azure Container Apps can run alongside APIs, websites, and microservices, with event-driven scaling, VNet connectivity, and support for container-based deployment and continuous deployment workflows.\n\nTask: Enterprise security, governance, and cost - success\n- [7] AWS recommends least-privilege IAM permissions for Amazon Bedrock model invocation and guardrail administration. Its guidance also covers recording invocation requests and responses for investigation and audit purposes.\n- [8] Microsoft Foundry supports managed identities for accessing Azure resources, private endpoints or selected-network access, and customer-managed keys for at-rest encryption. The documented resource setup also allows customers to use their own Key Vault and Application Insights resources.\n- [9] Google’s Gemini machine-learning security documentation lists support for customer-managed encryption keys and VPC Service Controls; its data-residency table marks these controls as available for the Gemini platform. The page notes that some listed services have exceptions to at-rest commitments.\n- [10] Amazon Bedrock invocation logging can send supported-call request data, response data, and metadata to CloudWatch Logs or S3 in the same account and Region. Logging is disabled by default, so it must be configured for the workloads that need this telemetry.\n- [11] Microsoft Foundry monitoring documentation describes using Azure Monitor metrics and logs to track model deployment availability, performance, and usage. The page also says Azure Cost Management shows post-consumption model costs, including input/output token cost and consumption, with an approximately five-hour delay after the billing event.\n- [12] Microsoft Foundry’s documented billing models include pay-as-you-go (typically token-metered for models), commitment tiers, hourly provisioned throughput billed on deployed units, and batch processing. Dependent resources—such as storage, Azure AI Search, and Application Insights—are billed separately on their own service meters.\n- NOT FOUND: Google Cloud/Vertex AI model inference pricing details were not established from the pages retrieved.\n- NOT FOUND: A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established; the retrieved Microsoft billing documentation confirms dependent-resource charges are separate but does not provide their rates.\n- NOT FOUND: Specific enterprise support-plan terms for deployed AI applications were not established from the pages retrieved.\n\nSources:\n[1] Deploy models with Amazon SageMaker Serverless Inference - https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html\n[2] Online endpoints for real-time inference - https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online\n[3] Configure GPU for Cloud Run services - https://docs.cloud.google.com/run/docs/configuring/services/gpu\n[4] Using serverless GPUs in Azure Container Apps - https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview\n[5] Resources created by Amazon ECS Express Mode services - https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html\n[6] Azure Container Apps hosting of Azure Functions - https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting\n[7] Model Inference - AWS Prescriptive Guidance - https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html\n[8] Create a Foundry resource - https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource\n[9] Security controls for machine learning services - https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls\n[10] Monitor model invocation using CloudWatch Logs and Amazon S3 - https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html\n[11] Monitor Model Deployments in Microsoft Foundry Models - https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models\n[12] Billing concepts for Microsoft Foundry - https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts\n\nAnalysis:\n{\n  \"key_points\": [\n    {\n      \"text\": \"The findings describe several deployment paths: managed model endpoints, serverless inference, and container-based application services.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"Amazon SageMaker AI offers real-time, serverless, and asynchronous inference; its serverless option scales automatically but does not support GPUs and may have cold starts.\",\n      \"source_ids\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"Azure Machine Learning managed online endpoints support CPU and GPU inference, configurable autoscaling, and traffic routing among deployments.\",\n      \"source_ids\": [\n        2\n      ]\n    },\n    {\n      \"text\": \"Cloud Run supports containerized inference with NVIDIA L4 and RTX PRO 6000 Blackwell GPUs, can scale GPU services to zero, and documents instance startup of about five seconds.\",\n      \"source_ids\": [\n        3\n      ]\n    },\n    {\n      \"text\": \"Azure Container Apps supports serverless GPU workloads using NVIDIA A100 and T4 accelerators, with automatic scaling and per-second billing, but GPU availability is limited to specified workload profiles and regions.\",\n      \"source_ids\": [\n        4\n      ]\n    },\n    {\n      \"text\": \"AWS ECS Express Mode provisions a Fargate service and related networking, load balancing, monitoring, and autoscaling, while Azure Container Apps can host event-driven Azure Functions alongside other application components.\",\n      \"source_ids\": [\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"The documented security controls include least-privilege access and invocation logging for AWS, managed identities, private networking options, and customer-managed keys for Microsoft Foundry, and customer-managed keys and VPC Service Controls for Google's Gemini platform.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    },\n    {\n      \"text\": \"Microsoft Foundry provides deployment monitoring through Azure Monitor and documents pay-as-you-go, commitment, provisioned-throughput, and batch billing models; dependent resources are billed separately.\",\n      \"source_ids\": [\n        11,\n        12\n      ]\n    }\n  ],\n  \"similarities\": [\n    {\n      \"text\": \"The documented inference and application deployment options across the platforms include autoscaling or other automatic scaling mechanisms.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"The findings identify enterprise security controls across AWS, Microsoft, and Google Cloud, although the specific controls documented differ.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    }\n  ],\n  \"differences\": [\n    {\n      \"text\": \"SageMaker serverless inference does not support GPUs, while Azure Machine Learning endpoints support CPU or GPU machines and the documented Cloud Run and Azure Container Apps options offer GPU workloads.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"Cloud Run GPU autoscaling is based on CPU and request concurrency rather than GPU utilization, while Azure Machine Learning endpoint autoscaling is configurable through Azure Monitor.\",\n      \"source_ids\": [\n        2,\n        3\n      ]\n    },\n    {\n      \"text\": \"Cloud Run GPU services can scale to zero and are documented to start in about five seconds; Azure Container Apps also supports scale-to-zero, while SageMaker serverless inference may incur cold starts after idle periods.\",\n      \"source_ids\": [\n        1,\n        3,\n        4\n      ]\n    },\n    {\n      \"text\": \"The findings document different security mechanisms: AWS guidance emphasizes IAM permissions and invocation audit logging, Microsoft Foundry documents managed identities and private access options, and Google's Gemini documentation lists customer-managed keys and VPC Service Controls.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10\n      ]\n    },\n    {\n      \"text\": \"Microsoft Foundry has documented billing models and dependent-resource charges, but comparable Google inference pricing and a complete cross-cloud rate breakdown were not established.\",\n      \"source_ids\": [\n        12\n      ]\n    }\n  ],\n  \"trends\": [\n    {\n      \"text\": \"The deployment findings show a range from managed inference endpoints to container-oriented services, with scaling features available across both styles.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"GPU support is available in several documented deployment options, but it is subject to differences in service type, scaling behavior, and availability constraints.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4\n      ]\n    }\n  ],\n  \"conflicting_information\": [],\n  \"missing_information\": [\n    \"The managed AI services and foundation-model options across AWS, Azure, and Google Cloud were not established because the research task failed when the web search tool was unavailable.\",\n    \"The findings do not establish cross-cloud model availability, customization or fine-tuning options, or deployment interfaces.\",\n    \"The findings do not establish support across the platforms for retrieval, agents, or common AI development tools.\",\n    \"Google Cloud or Vertex AI model inference pricing details were not established.\",\n    \"A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established.\",\n    \"Specific enterprise support-plan terms for deployed AI applications were not established.\"\n  ]\n}",
+      "output": "{\n  \"title\": \"Comparing Cloud Platforms for Deploying AI Applications\",\n  \"summary\": \"The documented options range from managed inference endpoints to container-based services, with autoscaling available across the deployment paths described. GPU support, scaling behavior, security controls, and billing models differ by service.\",\n  \"introduction\": \"This report compares the documented application deployment and inference options, enterprise security controls, and cost and monitoring considerations for AWS, Microsoft Azure, and Google Cloud.\",\n  \"main_findings\": [\n    {\n      \"heading\": \"Application deployment and inference\",\n      \"claims\": [\n        {\n          \"text\": \"Amazon SageMaker AI offers managed real-time endpoints as well as serverless and asynchronous inference; its serverless option scales automatically but does not support GPUs and may have cold starts after idle periods.\",\n          \"source_ids\": [\n            1\n          ]\n        },\n        {\n          \"text\": \"Azure Machine Learning managed online endpoints support CPU or GPU inference, configurable autoscaling through Azure Monitor, and traffic routing among deployments.\",\n          \"source_ids\": [\n            2\n          ]\n        },\n        {\n          \"text\": \"Cloud Run supports containerized inference with NVIDIA L4 and RTX PRO 6000 Blackwell GPUs, can scale GPU services to zero, and documents instance startup of about five seconds; its GPU autoscaling uses CPU and request concurrency rather than GPU utilization.\",\n          \"source_ids\": [\n            3\n          ]\n        },\n        {\n          \"text\": \"Azure Container Apps supports serverless GPU workloads using NVIDIA A100 and T4 accelerators, with automatic scaling, per-second billing, and scale-to-zero; GPU availability is limited to specified workload profiles and regions.\",\n          \"source_ids\": [\n            4\n          ]\n        },\n        {\n          \"text\": \"AWS ECS Express Mode provisions a Fargate service with networking, load balancing, monitoring, and autoscaling, while Azure Container Apps can host event-driven Azure Functions alongside other application components.\",\n          \"source_ids\": [\n            5,\n            6\n          ]\n        }\n      ]\n    },\n    {\n      \"heading\": \"Enterprise security and governance\",\n      \"claims\": [\n        {\n          \"text\": \"AWS guidance recommends least-privilege permissions for model invocation and guardrail administration, and Bedrock invocation logging can record supported request and response data for investigation and audit when configured.\",\n          \"source_ids\": [\n            7,\n            10\n          ]\n        },\n        {\n          \"text\": \"Microsoft Foundry supports managed identities, private endpoints or selected-network access, and customer-managed keys for at-rest encryption.\",\n          \"source_ids\": [\n            8\n          ]\n        },\n        {\n          \"text\": \"Google's Gemini security documentation lists customer-managed encryption keys and VPC Service Controls among the controls available for the Gemini platform.\",\n          \"source_ids\": [\n            9\n          ]\n        }\n      ]\n    },\n    {\n      \"heading\": \"Cost and monitoring\",\n      \"claims\": [\n        {\n          \"text\": \"Microsoft Foundry documents pay-as-you-go, commitment-tier, provisioned-throughput, and batch billing models, with dependent resources such as storage, Azure AI Search, and Application Insights billed separately.\",\n          \"source_ids\": [\n            12\n          ]\n        },\n        {\n          \"text\": \"Microsoft Foundry monitoring uses Azure Monitor metrics and logs to track deployment availability, performance, and usage; Azure Cost Management reports post-consumption model costs, with an approximately five-hour delay after the billing event.\",\n          \"source_ids\": [\n            11\n          ]\n        }\n      ]\n    }\n  ],\n  \"conclusion\": [\n    {\n      \"text\": \"The documented choices include managed endpoints and container-based services, and their trade-offs include GPU availability, autoscaling behavior, and possible cold starts.\",\n      \"source_ids\": [\n        1,\n        2,\n        3,\n        4,\n        5,\n        6\n      ]\n    },\n    {\n      \"text\": \"AWS, Microsoft, and Google Cloud document distinct enterprise controls, while Microsoft Foundry's documented billing models and monitoring provide specific cost-management details.\",\n      \"source_ids\": [\n        7,\n        8,\n        9,\n        10,\n        11,\n        12\n      ]\n    }\n  ]\n}",
+      "status": "success",
+      "started_at": "2026-12-31T03:02:10.698268Z",
+      "ended_at": "2026-12-31T03:02:18.314042Z",
+      "duration_seconds": 7.62,
+      "tool_calls": [],
+      "tokens": {
+        "requests": 1,
+        "input": 2824,
+        "output": 1408,
+        "total": 4232
+      },
+      "error": ""
+    },
+    {
+      "number": 8,
+      "agent": "Email Agent",
+      "task": "Prepare the email",
+      "input": "# Comparing Cloud Platforms for Deploying AI Applications\n\n**Summary:** The documented options range from managed inference endpoints to container-based services, with autoscaling available across the deployment paths described. GPU support, scaling behavior, security controls, and billing models differ by service.\n\n## Introduction\n\nThis report compares the documented application deployment and inference options, enterprise security controls, and cost and monitoring considerations for AWS, Microsoft Azure, and Google Cloud.\n\n## Main findings\n\n### Application deployment and inference\n\n- Amazon SageMaker AI offers managed real-time endpoints as well as serverless and asynchronous inference; its serverless option scales automatically but does not support GPUs and may have cold starts after idle periods. [[1]](https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html)\n- Azure Machine Learning managed online endpoints support CPU or GPU inference, configurable autoscaling through Azure Monitor, and traffic routing among deployments. [[2]](https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online)\n- Cloud Run supports containerized inference with NVIDIA L4 and RTX PRO 6000 Blackwell GPUs, can scale GPU services to zero, and documents instance startup of about five seconds; its GPU autoscaling uses CPU and request concurrency rather than GPU utilization. [[3]](https://docs.cloud.google.com/run/docs/configuring/services/gpu)\n- Azure Container Apps supports serverless GPU workloads using NVIDIA A100 and T4 accelerators, with automatic scaling, per-second billing, and scale-to-zero; GPU availability is limited to specified workload profiles and regions. [[4]](https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview)\n- AWS ECS Express Mode provisions a Fargate service with networking, load balancing, monitoring, and autoscaling, while Azure Container Apps can host event-driven Azure Functions alongside other application components. [[5]](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html) [[6]](https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting)\n\n### Enterprise security and governance\n\n- AWS guidance recommends least-privilege permissions for model invocation and guardrail administration, and Bedrock invocation logging can record supported request and response data for investigation and audit when configured. [[7]](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html) [[10]](https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html)\n- Microsoft Foundry supports managed identities, private endpoints or selected-network access, and customer-managed keys for at-rest encryption. [[8]](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource)\n- Google's Gemini security documentation lists customer-managed encryption keys and VPC Service Controls among the controls available for the Gemini platform. [[9]](https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls)\n\n### Cost and monitoring\n\n- Microsoft Foundry documents pay-as-you-go, commitment-tier, provisioned-throughput, and batch billing models, with dependent resources such as storage, Azure AI Search, and Application Insights billed separately. [[12]](https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts)\n- Microsoft Foundry monitoring uses Azure Monitor metrics and logs to track deployment availability, performance, and usage; Azure Cost Management reports post-consumption model costs, with an approximately five-hour delay after the billing event. [[11]](https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models)\n\n## Conclusion\n\n- The documented choices include managed endpoints and container-based services, and their trade-offs include GPU availability, autoscaling behavior, and possible cold starts. [[1]](https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html) [[2]](https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online) [[3]](https://docs.cloud.google.com/run/docs/configuring/services/gpu) [[4]](https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview) [[5]](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html) [[6]](https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting)\n- AWS, Microsoft, and Google Cloud document distinct enterprise controls, while Microsoft Foundry's documented billing models and monitoring provide specific cost-management details. [[7]](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html) [[8]](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource) [[9]](https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls) [[10]](https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html) [[11]](https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models) [[12]](https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts)\n\n## Limits of this report\n\n- This topic could not be researched because the search failed: Managed AI services and model options\n- Not found or incomplete: The managed AI services and foundation-model options across AWS, Azure, and Google Cloud were not established because the research task failed when the web search tool was unavailable.\n- Not found or incomplete: The findings do not establish cross-cloud model availability, customization or fine-tuning options, or deployment interfaces.\n- Not found or incomplete: The findings do not establish support across the platforms for retrieval, agents, or common AI development tools.\n- Not found or incomplete: Google Cloud or Vertex AI model inference pricing details were not established.\n- Not found or incomplete: A complete cross-cloud breakdown of compute, storage, and managed-service rates was not established.\n- Not found or incomplete: Specific enterprise support-plan terms for deployed AI applications were not established.\n\n## References\n\n1. [Deploy models with Amazon SageMaker Serverless Inference](https://docs.aws.amazon.com/sagemaker/latest/dg/serverless-endpoints.html)\n2. [Online endpoints for real-time inference](https://learn.microsoft.com/en-us/azure/machine-learning/concept-endpoints-online)\n3. [Configure GPU for Cloud Run services](https://docs.cloud.google.com/run/docs/configuring/services/gpu)\n4. [Using serverless GPUs in Azure Container Apps](https://learn.microsoft.com/azure/container-apps/gpu-serverless-overview)\n5. [Resources created by Amazon ECS Express Mode services](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/express-service-work.html)\n6. [Azure Container Apps hosting of Azure Functions](https://learn.microsoft.com/en-us/azure/azure-functions/functions-container-apps-hosting)\n7. [Model Inference - AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/security-reference-architecture-generative-ai/model-inference.html)\n8. [Create a Foundry resource](https://learn.microsoft.com/en-us/azure/ai-services/multi-service-resource)\n9. [Security controls for machine learning services](https://docs.cloud.google.com/gemini/platform/machine-learning/security-controls)\n10. [Monitor model invocation using CloudWatch Logs and Amazon S3](https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html)\n11. [Monitor Model Deployments in Microsoft Foundry Models](https://learn.microsoft.com/en-us/AZURE/foundry/foundry-models/how-to/monitor-models)\n12. [Billing concepts for Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/concepts/billing-concepts)\n",
+      "output": "Preview only. No email account is configured, so nothing was sent.",
+      "status": "success",
+      "started_at": "2026-12-31T03:02:18.315054Z",
+      "ended_at": "2026-12-31T03:02:19.981571Z",
+      "duration_seconds": 1.67,
+      "tool_calls": [
+        {
+          "name": "preview_email",
+          "arguments": "{\"subject\":\"Comparing AWS, Azure, and Google Cloud for AI Deployment\",\"summary\":\"This report compares documented deployment and inference options, enterprise security controls, and cost and monitoring considerations across AWS, Microsoft Azure, and Google Cloud. It highlights differences in GPU availability, autoscaling, cold starts, and billing models across managed endpoints and container-based services. It also summarizes documented security controls and Microsoft Foundry’s billing and monitoring features. The report notes important research gaps, including managed AI and model options, cross-cloud pricing, and support-plan details.\"}",
+          "result": "Preview only. No email account is configured, so nothing was sent."
+        }
+      ],
+      "tokens": {
+        "requests": 1,
+        "input": 1782,
+        "output": 123,
+        "total": 1905
+      },
+      "error": ""
+    }
+  ],
+  "spans": [
+    {
+      "span_id": "span_cd15f78aa69c407a939738be",
+      "parent_id": "span_2ac50b9e2b0843b2b227ef8c",
+      "type": "guardrail",
+      "name": "question_guardrail",
+      "started_at": "2026-12-31T03:01:41.810591+00:00",
+      "ended_at": "2026-12-31T03:01:41.810591+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_6f7450505adc4e04bf511966",
+      "parent_id": "span_2ac50b9e2b0843b2b227ef8c",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:01:41.812589+00:00",
+      "ended_at": "2026-12-31T03:01:44.695212+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_2ac50b9e2b0843b2b227ef8c",
+      "parent_id": "span_63e74b54c39b4ceaadbeafe5",
+      "type": "turn",
+      "name": "Research Planner Agent",
+      "started_at": "2026-12-31T03:01:41.810591+00:00",
+      "ended_at": "2026-12-31T03:01:44.696247+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_63e74b54c39b4ceaadbeafe5",
+      "parent_id": "span_fcd140a6a9934f7c8b79f007",
+      "type": "agent",
+      "name": "Research Planner Agent",
+      "started_at": "2026-12-31T03:01:41.810591+00:00",
+      "ended_at": "2026-12-31T03:01:44.698254+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_fcd140a6a9934f7c8b79f007",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:01:41.804555+00:00",
+      "ended_at": "2026-12-31T03:01:44.698254+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_df87b93107b3415999a5009a",
+      "parent_id": "span_51c4c33b69e448caa24074df",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:01:44.704763+00:00",
+      "ended_at": "2026-12-31T03:02:02.392173+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_51c4c33b69e448caa24074df",
+      "parent_id": "span_67eb090880674c4580f18476",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T03:01:44.702251+00:00",
+      "ended_at": "2026-12-31T03:02:02.393174+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_67eb090880674c4580f18476",
+      "parent_id": "span_0af92a37113343f9a09ffff0",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T03:01:44.702251+00:00",
+      "ended_at": "2026-12-31T03:02:02.393174+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_0af92a37113343f9a09ffff0",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:01:44.701252+00:00",
+      "ended_at": "2026-12-31T03:02:02.393174+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9e721a5a81d44251b065c92a",
+      "parent_id": "span_2c3d5fcc8375410992c3b4ba",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:01:44.706882+00:00",
+      "ended_at": "2026-12-31T03:02:04.494140+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_2c3d5fcc8375410992c3b4ba",
+      "parent_id": "span_3aa2766e041e48ed90d1439b",
+      "type": "turn",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T03:01:44.703258+00:00",
+      "ended_at": "2026-12-31T03:02:04.495141+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_3aa2766e041e48ed90d1439b",
+      "parent_id": "span_a77a4f98997147e4990ed721",
+      "type": "agent",
+      "name": "Web Research Agent",
+      "started_at": "2026-12-31T03:01:44.703258+00:00",
+      "ended_at": "2026-12-31T03:02:04.496313+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_a77a4f98997147e4990ed721",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:01:44.703258+00:00",
+      "ended_at": "2026-12-31T03:02:04.496313+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_4e32b9e21b3d40afa7bbf5d1",
+      "parent_id": "span_11abdcec6c3e4901b772a9e8",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:02:04.502822+00:00",
+      "ended_at": "2026-12-31T03:02:10.696267+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_11abdcec6c3e4901b772a9e8",
+      "parent_id": "span_9156f3e608e9471892dc1c1f",
+      "type": "turn",
+      "name": "Research Analyst Agent",
+      "started_at": "2026-12-31T03:02:04.501819+00:00",
+      "ended_at": "2026-12-31T03:02:10.697268+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9156f3e608e9471892dc1c1f",
+      "parent_id": "span_14e39583a18a4c1d8ef85156",
+      "type": "agent",
+      "name": "Research Analyst Agent",
+      "started_at": "2026-12-31T03:02:04.501819+00:00",
+      "ended_at": "2026-12-31T03:02:10.697268+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_14e39583a18a4c1d8ef85156",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:02:04.500821+00:00",
+      "ended_at": "2026-12-31T03:02:10.697268+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_f58ac211a51c4b208c48c39d",
+      "parent_id": "span_8580cb7b1fbc45beabbc4dbc",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:02:10.702286+00:00",
+      "ended_at": "2026-12-31T03:02:18.312911+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_8580cb7b1fbc45beabbc4dbc",
+      "parent_id": "span_9d3082dcc6604afca9902b69",
+      "type": "turn",
+      "name": "Report Writer Agent",
+      "started_at": "2026-12-31T03:02:10.699771+00:00",
+      "ended_at": "2026-12-31T03:02:18.314042+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_79788bd9bf3941d897104988",
+      "parent_id": "span_9d3082dcc6604afca9902b69",
+      "type": "guardrail",
+      "name": "report_sources_guardrail",
+      "started_at": "2026-12-31T03:02:18.314042+00:00",
+      "ended_at": "2026-12-31T03:02:18.314042+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_9d3082dcc6604afca9902b69",
+      "parent_id": "span_a1e73b1201dc44318f867832",
+      "type": "agent",
+      "name": "Report Writer Agent",
+      "started_at": "2026-12-31T03:02:10.699771+00:00",
+      "ended_at": "2026-12-31T03:02:18.314042+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_a1e73b1201dc44318f867832",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:02:10.699771+00:00",
+      "ended_at": "2026-12-31T03:02:18.314042+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_3c11d3c633814e4f80967543",
+      "parent_id": "span_badf4f194e6f4350a4c012e5",
+      "type": "response",
+      "name": "response",
+      "started_at": "2026-12-31T03:02:18.317564+00:00",
+      "ended_at": "2026-12-31T03:02:19.979067+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_2611347b66a14306959cee4b",
+      "parent_id": "span_badf4f194e6f4350a4c012e5",
+      "type": "function",
+      "name": "preview_email",
+      "started_at": "2026-12-31T03:02:19.980068+00:00",
+      "ended_at": "2026-12-31T03:02:19.980068+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_badf4f194e6f4350a4c012e5",
+      "parent_id": "span_b6cd5731b61b494cabf04ca4",
+      "type": "turn",
+      "name": "Email Agent",
+      "started_at": "2026-12-31T03:02:18.316053+00:00",
+      "ended_at": "2026-12-31T03:02:19.980068+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_b6cd5731b61b494cabf04ca4",
+      "parent_id": "span_75db32ded2234769a51bca3d",
+      "type": "agent",
+      "name": "Email Agent",
+      "started_at": "2026-12-31T03:02:18.316053+00:00",
+      "ended_at": "2026-12-31T03:02:19.980068+00:00",
+      "error": ""
+    },
+    {
+      "span_id": "span_75db32ded2234769a51bca3d",
+      "parent_id": null,
+      "type": "task",
+      "name": "Agent workflow",
+      "started_at": "2026-12-31T03:02:18.316053+00:00",
+      "ended_at": "2026-12-31T03:02:19.980068+00:00",
+      "error": ""
+    }
+  ],
+  "events": [
+    "2026-12-31T03:01:41.788+00:00 INFO [20261231-030141-753384] run started kind=research session=df036cef6c12415db02eaf72f36e6771 trace=trace_709816f153c54c2b8f5fa9649c7ad66c",
+    "2026-12-31T03:01:41.791+00:00 INFO [20261231-030141-753384] agent started step=1 agent='Research Planner Agent' task='Create the research plan'",
+    "2026-12-31T03:01:44.698+00:00 INFO [20261231-030141-753384] agent finished step=1 agent='Research Planner Agent' status=success seconds=2.91 tokens=6496",
+    "2026-12-31T03:01:44.699+00:00 INFO [20261231-030141-753384] parallel research started tasks=3",
+    "2026-12-31T03:01:44.699+00:00 INFO [20261231-030141-753384] agent started step=2 agent='Web Research Agent' task='Managed AI services and model options (attempt 1)'",
+    "2026-12-31T03:01:44.700+00:00 ERROR [20261231-030141-753384] agent finished step=2 agent='Web Research Agent' status=failed seconds=0.0 tokens=0 error='Simulated failure: the web search tool is unavailable'",
+    "2026-12-31T03:01:44.700+00:00 INFO [20261231-030141-753384] agent started step=3 agent='Web Research Agent' task='Managed AI services and model options (attempt 2)'",
+    "2026-12-31T03:01:44.700+00:00 ERROR [20261231-030141-753384] agent finished step=3 agent='Web Research Agent' status=failed seconds=0.0 tokens=0 error='Simulated failure: the web search tool is unavailable'",
+    "2026-12-31T03:01:44.701+00:00 INFO [20261231-030141-753384] agent started step=4 agent='Web Research Agent' task='Application deployment and inference infrastructure'",
+    "2026-12-31T03:01:44.702+00:00 INFO [20261231-030141-753384] agent started step=5 agent='Web Research Agent' task='Enterprise security, governance, and cost'",
+    "2026-12-31T03:02:02.394+00:00 INFO [20261231-030141-753384] tool called step=4 tool=web_search (search) arguments=[ \"site:docs.aws.amazon.com SageMaker real-time inference endpoints autoscaling GPU serverless inference documentation\", \"site:learn.microsoft.com Azure Machine Learning managed online endpoints a",
+    "2026-12-31T03:02:02.395+00:00 INFO [20261231-030141-753384] tool called step=4 tool=web_search (search) arguments=[ \"site:learn.microsoft.com/en-us/azure/machine-learning managed online endpoints autoscale GPU deployment Azure ML\", \"site:learn.microsoft.com Azure Container Apps GPU serverless scale to zero GP",
+    "2026-12-31T03:02:02.395+00:00 INFO [20261231-030141-753384] tool called step=4 tool=web_search (search) arguments=[ \"site:cloud.google.com/vertex-ai/docs/predictions custom container deploy endpoint autoscaling accelerator GPU Vertex AI prediction\", \"site:cloud.google.com/vertex-ai/docs/predictions online pre",
+    "2026-12-31T03:02:02.395+00:00 INFO [20261231-030141-753384] tool called step=4 tool=web_search (search) arguments=[ \"site:cloud.google.com/vertex-ai/docs/predictions deploy model endpoint GPU autoscaling official Vertex AI docs\", \"site:cloud.google.com/vertex-ai/docs/predictions accelerator type deployed mode",
+    "2026-12-31T03:02:02.396+00:00 INFO [20261231-030141-753384] agent finished step=4 agent='Web Research Agent' status=success seconds=17.69 tokens=31403",
+    "2026-12-31T03:02:04.496+00:00 INFO [20261231-030141-753384] tool called step=5 tool=web_search (search) arguments=[ \"site:docs.aws.amazon.com Bedrock security IAM VPC encryption guardrails model invocation logging pricing\", \"site:learn.microsoft.com Azure AI Foundry security private endpoint managed identity",
+    "2026-12-31T03:02:04.497+00:00 INFO [20261231-030141-753384] tool called step=5 tool=web_search (search) arguments=[ \"site:docs.aws.amazon.com/bedrock/latest/userguide monitor model invocation logging pricing on demand token pricing provisioned throughput\", \"site:learn.microsoft.com/azure/ai-foundry monitor ev",
+    "2026-12-31T03:02:04.497+00:00 INFO [20261231-030141-753384] tool called step=5 tool=web_search (search) arguments=[ \"site:learn.microsoft.com/en-us/azure/ai-foundry security network isolation private endpoint managed identity encryption Foundry\", \"site:learn.microsoft.com/en-us/azure/ai-foundry pricing models",
+    "2026-12-31T03:02:04.497+00:00 INFO [20261231-030141-753384] tool called step=5 tool=web_search (search) arguments=[ \"site:cloud.google.com/vertex-ai/generative-ai/pricing \\\"input\\\" \\\"output\\\" tokens Vertex AI pricing\", \"site:cloud.google.com/vertex-ai/generative-ai/docs/monitoring model monitoring evaluation",
+    "2026-12-31T03:02:04.497+00:00 INFO [20261231-030141-753384] agent finished step=5 agent='Web Research Agent' status=success seconds=19.79 tokens=32405",
+    "2026-12-31T03:02:04.499+00:00 INFO [20261231-030141-753384] parallel research finished failed=1 sources=12",
+    "2026-12-31T03:02:04.499+00:00 INFO [20261231-030141-753384] agent started step=6 agent='Research Analyst Agent' task='Analyse the findings'",
+    "2026-12-31T03:02:10.698+00:00 INFO [20261231-030141-753384] agent finished step=6 agent='Research Analyst Agent' status=success seconds=6.2 tokens=2929",
+    "2026-12-31T03:02:10.698+00:00 INFO [20261231-030141-753384] agent started step=7 agent='Report Writer Agent' task='Write the report'",
+    "2026-12-31T03:02:18.314+00:00 INFO [20261231-030141-753384] agent finished step=7 agent='Report Writer Agent' status=success seconds=7.62 tokens=4232",
+    "2026-12-31T03:02:18.316+00:00 INFO [20261231-030141-753384] agent started step=8 agent='Email Agent' task='Prepare the email'",
+    "2026-12-31T03:02:19.981+00:00 INFO [20261231-030141-753384] tool called step=8 tool=preview_email arguments={\"subject\":\"Comparing AWS, Azure, and Google Cloud for AI Deployment\",\"summary\":\"This report compares documented deployment and inference options, enterprise security controls, and cost and monitoring",
+    "2026-12-31T03:02:19.981+00:00 INFO [20261231-030141-753384] agent finished step=8 agent='Email Agent' status=success seconds=1.67 tokens=1905",
+    "2026-12-31T03:02:19.982+00:00 INFO [20261231-030141-753384] email ready status=preview",
+    "2026-12-31T03:02:19.983+00:00 INFO [20261231-030141-753384] run finished status=success seconds=38.2 tokens=79370"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "can_research": true,
+  "refusal_reason": "",
+  "objective": "Identify the latest major trends in generative AI, including model capabilities, agentic applications, industry adoption, and governance.",
+  "tasks": [
+    {
+      "title": "Models and capabilities",
+      "search_query": "latest generative AI trends 2025 2026 reasoning multimodal models video audio open-weight foundation models",
+      "information_needed": [
+        "Recent advances in reasoning, multimodal generation, and model capabilities",
+        "Notable shifts in open-weight and proprietary model releases",
+        "Architectural or training approaches attracting significant research or industry interest"
+      ]
+    },
+    {
+      "title": "Agents and applications",
+      "search_query": "2025 2026 generative AI trends agents agentic workflows real world deployment software research enterprise",
+      "information_needed": [
+        "How AI agents and multi-step workflows are being used in practice",
+        "Application areas seeing substantial adoption, such as software development, research, and customer support",
+        "Evidence distinguishing deployed uses from pilots, demos, and product announcements"
+      ]
+    },
+    {
+      "title": "Adoption and infrastructure",
+      "search_query": "2025 2026 generative AI enterprise adoption inference efficiency small models on-device AI infrastructure trends",
+      "information_needed": [
+        "Recent patterns in organizational adoption and reported business outcomes",
+        "Developments in inference costs, efficient models, and on-device or edge deployment",
+        "Infrastructure trends in chips, data centers, and model serving"
+      ]
+    },
+    {
+      "title": "Governance and risks",
+      "search_query": "latest generative AI safety regulation copyright provenance evaluation 2025 2026 trends",
+      "information_needed": [
+        "Recent regulatory and policy developments relevant to generative AI",
+        "Emerging approaches to safety evaluation, transparency, and content provenance",
+        "Current concerns involving privacy, copyright, misinformation, and security"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "can_research": true,
+  "refusal_reason": "",
+  "objective": "Compare major cloud platforms for deploying AI applications, including their AI services, deployment infrastructure, and enterprise tradeoffs.",
+  "tasks": [
+    {
+      "title": "Managed AI services and model options",
+      "search_query": "AWS Azure Google Cloud AI application deployment managed models foundation models inference services official documentation comparison",
+      "information_needed": [
+        "Major managed AI and foundation-model services available on AWS, Azure, and Google Cloud",
+        "Model availability, customization or fine-tuning options, and deployment interfaces",
+        "Support for building applications with retrieval, agents, and common AI development tools"
+      ]
+    },
+    {
+      "title": "Application deployment and inference infrastructure",
+      "search_query": "AWS Azure Google Cloud deploy AI application containers serverless GPU inference managed endpoints autoscaling official docs",
+      "information_needed": [
+        "Ways to deploy AI APIs and applications, including containers, serverless options, and managed model endpoints",
+        "GPU and accelerator availability, scaling behavior, and inference performance features",
+        "Integration with data stores, networking, CI/CD, and application hosting"
+      ]
+    },
+    {
+      "title": "Enterprise security, governance, and cost",
+      "search_query": "AWS Azure Google Cloud AI enterprise security governance pricing monitoring official documentation AI workloads",
+      "information_needed": [
+        "Identity, network isolation, encryption, compliance, and AI-specific governance controls",
+        "Monitoring, evaluation, logging, and operational support for deployed AI applications",
+        "Pricing models and cost factors for model inference, compute, storage, and managed services"
+      ]
+    }
+  ]
+}

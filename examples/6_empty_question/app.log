@@ -1,0 +1,3 @@
+2026-12-31T03:00:35.712+00:00 INFO [20261231-030035-ebf1c1] run started kind=research session=df036cef6c12415db02eaf72f36e6771 trace=trace_37ca62eeee9a4670ac46e7767af2b43b
+2026-12-31T03:00:35.715+00:00 WARNING [20261231-030035-ebf1c1] question refused reason='Please type a research question first.'
+2026-12-31T03:00:35.716+00:00 INFO [20261231-030035-ebf1c1] run finished status=refused seconds=0.0 tokens=0

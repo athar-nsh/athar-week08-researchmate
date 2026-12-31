@@ -1,0 +1,198 @@
+[
+{
+  "task": {
+    "title": "Models and capabilities",
+    "search_query": "latest generative AI trends 2025 2026 reasoning multimodal models video audio open-weight foundation models",
+    "information_needed": [
+      "Recent advances in reasoning, multimodal generation, and model capabilities",
+      "Notable shifts in open-weight and proprietary model releases",
+      "Architectural or training approaches attracting significant research or industry interest"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Models and capabilities",
+      "claim": "OpenAI’s year-end 2025 roundup describes a shift from separate reasoning models toward flagship models combining reasoning, tool use, and conversational ability; it also identifies multimodal inputs and outputs and agent workflows as becoming practical defaults. This points to model selection increasingly turning on cost, latency, and quality tradeoffs.",
+      "source_url": "https://developers.openai.com/blog/openai-for-developers-2025",
+      "source_id": null
+    },
+    {
+      "task_title": "Models and capabilities",
+      "claim": "Open-weight releases became a more visible part of the frontier-model landscape: on August 5, 2025, OpenAI announced gpt-oss-120b and gpt-oss-20b as customizable, open-weight reasoning models. DeepSeek’s R1 release also published model weights and described a training pipeline using reinforcement-learning stages to develop reasoning and align outputs.",
+      "source_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "source_id": 11
+    },
+    {
+      "task_title": "Models and capabilities",
+      "claim": "Recent multimodal work brings reasoning into vision tasks, rather than treating images only as input for description: Microsoft’s March 2026 Phi-4-reasoning-vision report presents an open-weight model for visual and language tasks, including scientific and mathematical reasoning and understanding user interfaces. The report emphasizes careful architecture and data curation, and a hybrid of reasoning and non-reasoning data with mode tokens.",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/03/Phi-4-reasoning-vision-15B-Tech-Report.pdf",
+      "source_id": null
+    },
+    {
+      "task_title": "Models and capabilities",
+      "claim": "Video generation is moving toward coordinated multimodal input and output: MiniMax’s open-source H3 announcement describes a model that understands text, images, video, and audio, and generates video with native stereo audio at up to 2K resolution and 15 seconds in duration.",
+      "source_url": "https://www.minimax.io/news/minimax-h3-open-source",
+      "source_id": 12
+    },
+    {
+      "task_title": "Models and capabilities",
+      "claim": "A research architecture for synchronized audio-video generation uses separate pretrained video and newly trained audio streams, joined by a dual-stream CrossDiT design with bidirectional cross-attention for temporal and semantic alignment. The October 2026 Kandinsky 6.0 paper says it releases code and checkpoints under the MIT license.",
+      "source_url": "https://arxiv.org/abs/2610.05608",
+      "source_id": 13
+    }
+  ],
+  "not_found": [],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Agents and applications",
+    "search_query": "2025 2026 generative AI trends agents agentic workflows real world deployment software research enterprise",
+    "information_needed": [
+      "How AI agents and multi-step workflows are being used in practice",
+      "Application areas seeing substantial adoption, such as software development, research, and customer support",
+      "Evidence distinguishing deployed uses from pilots, demos, and product announcements"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Agents and applications",
+      "claim": "A study of 306 practitioners and 86 agent deployments across 26 domains found that production agents are usually bounded rather than fully autonomous: 68% run at most 10 steps before requiring human intervention, and 74% rely primarily on human evaluation. Reliability and evaluating correctness remain major challenges.",
+      "source_url": "https://arxiv.org/abs/2512.04123",
+      "source_id": 1
+    },
+    {
+      "task_title": "Agents and applications",
+      "claim": "In LangChain’s 2026 survey of more than 1,300 professionals, 57.3% of respondents said they had agents running in production, while 30.4% were developing agents with concrete deployment plans. Customer service was the most commonly reported use case (26.5%), followed by research and data analysis (24.4%).",
+      "source_url": "https://www.langchain.com/2026-state-of-agent-engineering",
+      "source_id": 2
+    },
+    {
+      "task_title": "Agents and applications",
+      "claim": "Anthropic analyzed about 400,000 Claude Code sessions from roughly 235,000 people between October 2025 and April 2026. Over that period, usage shifted toward more end-to-end agentic work, including deploying and running code and analyzing data; this is evidence of observed tool use, not a measure of enterprise-wide production deployment.",
+      "source_url": "https://www.anthropic.com/research/claude-code-expertise?medium=mob",
+      "source_id": 3
+    },
+    {
+      "task_title": "Agents and applications",
+      "claim": "Zendesk reported that its customer-built Custom Agents ran 1 million times in their first seven weeks of early access; for customers using them, the company reported automated resolutions rising by up to 10% and human handle times falling by up to 80%. This is a concrete early-access deployment example, rather than evidence that all customer-support agents are broadly scaled.",
+      "source_url": "https://claude.com/customers/zendesk",
+      "source_id": 4
+    },
+    {
+      "task_title": "Agents and applications",
+      "claim": "McKinsey’s 2025 survey distinguished scaling from experimentation: 23% of respondents said their organization was scaling an agentic AI system somewhere, while another 39% said they had begun experimenting; most organizations scaling agents did so in only one or two functions.",
+      "source_url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+      "source_id": null
+    }
+  ],
+  "not_found": [],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Adoption and infrastructure",
+    "search_query": "2025 2026 generative AI enterprise adoption inference efficiency small models on-device AI infrastructure trends",
+    "information_needed": [
+      "Recent patterns in organizational adoption and reported business outcomes",
+      "Developments in inference costs, efficient models, and on-device or edge deployment",
+      "Infrastructure trends in chips, data centers, and model serving"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "In the 2026 HKU enterprise survey, 64.4% of respondents reported AI in production in at least one team, but only 10.2% said adoption was scaled or materially transforming the organization. Nearly half reported lower-than-expected realized ROI (48.5%), while 44.4% could not state realized ROI.",
+      "source_url": "https://camo.hku.hk/ai-adoption-survey-2026/index.html",
+      "source_id": 5
+    },
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "Capgemini’s 2025 survey of large organizations reported that generative AI adoption had risen from 6% in 2023 to 30% in 2025, indicating movement from experimentation toward broader organizational use.",
+      "source_url": "https://www.capgemini.com/us-en/insights/research-library/generative-ai-in-organizations-2025/",
+      "source_id": 6
+    },
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "A 2025 study of local AI inference reported that, from 2023 to 2025, its “intelligence per watt” measure improved 5.3-fold and the share of queries its local models could handle rose from 23.2% to 71.3%.",
+      "source_url": "https://arxiv.org/abs/2511.07885",
+      "source_id": 7
+    },
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "Uptime Institute’s 2025 AI infrastructure survey found that inference workloads were commonly hosted in on-premises data centers (46%) and colocation facilities (34%); among operators hosting AI applications, about half reported upgrading power distribution (52%) or cooling systems (51%).",
+      "source_url": "https://nextdc.com/hubfs/Uptime%20Institute%20AI%20Infrastructure%20Survey%202025.pdf#page=1",
+      "source_id": 8
+    },
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "Menlo Ventures’ 2026 enterprise AI report estimated that enterprise AI deployment spending reached $177 billion by September 2026, up from $33 billion in 2025, while enterprise adoption rose from 55% to 65%.",
+      "source_url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+      "source_id": 9
+    },
+    {
+      "task_title": "Adoption and infrastructure",
+      "claim": "Cloudera’s 2026 survey report says 89% of surveyed enterprises had limited or redesigned AI use cases in response to rising costs; 45% had moved a workload to another cloud, private environment, or on-premises platform.",
+      "source_url": "https://www.cloudera.com/blog/business/the-state-of-enterprise-ai--what-it-really-takes-to-scale-enterprise-ai.html",
+      "source_id": 10
+    }
+  ],
+  "not_found": [],
+  "error": ""
+},
+{
+  "task": {
+    "title": "Governance and risks",
+    "search_query": "latest generative AI safety regulation copyright provenance evaluation 2025 2026 trends",
+    "information_needed": [
+      "Recent regulatory and policy developments relevant to generative AI",
+      "Emerging approaches to safety evaluation, transparency, and content provenance",
+      "Current concerns involving privacy, copyright, misinformation, and security"
+    ]
+  },
+  "status": "success",
+  "findings": [
+    {
+      "task_title": "Governance and risks",
+      "claim": "The EU AI Act’s Article 50 transparency rules began applying on 2 August 2026. They require certain AI providers to inform users when they are interacting with AI and to add machine-readable marks to AI-generated or manipulated content; deployers must disclose certain deepfakes and public-interest text produced without human review.",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations",
+      "source_id": 14
+    },
+    {
+      "task_title": "Governance and risks",
+      "claim": "The European Commission’s AI Act enforcement guidance identifies cybersecurity, cyber offence, loss of control, and harmful manipulation among the systemic risks that safety and security rules for the most advanced general-purpose AI models are intended to address.",
+      "source_url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+      "source_id": 15
+    },
+    {
+      "task_title": "Governance and risks",
+      "claim": "In its report published 18 March 2026, the UK government examined copyright in AI training, training-data transparency, licensing, technical controls, and enforcement. The report notes that UK law does not currently require AI developers or providers to publicly disclose which copyright works they used or how they obtained them.",
+      "source_url": "https://www.gov.uk/government/publications/report-and-impact-assessment-on-copyright-and-artificial-intelligence/report-on-copyright-and-artificial-intelligence",
+      "source_id": 16
+    },
+    {
+      "task_title": "Governance and risks",
+      "claim": "NIST’s 2026 TEVV-Athlon framework proposes customizable testing, evaluation, verification, and validation assessments focused on real-world impacts and outcomes; it is designed to cover large language, multimodal, and agentic systems as well as other AI applications.",
+      "source_url": "https://www.nist.gov/artificial-intelligence/ai-research/tevv-athlon-framework-evaluating-ai-systems",
+      "source_id": 17
+    },
+    {
+      "task_title": "Governance and risks",
+      "claim": "U.S. government guidance issued in January 2025 describes C2PA Content Credentials as cryptographically secured metadata that can record media origins and edits. It cautions that provenance metadata can provide context but, by itself, cannot establish whether content is true.",
+      "source_url": "https://media.defense.gov/2025/Jan/29/2003634788/-1/-1/0/CSI-CONTENT-CREDENTIALS.PDF",
+      "source_id": 18
+    },
+    {
+      "task_title": "Governance and risks",
+      "claim": "The OECD identifies privacy risks from personal data in AI training and user interactions with generative AI, including the possibility that personal data may be memorized in model weights. Its report points to clearer explanations of prompt processing and more granular user controls as areas for improvement.",
+      "source_url": "https://www.oecd.org/en/publications/enhancing-user-control-and-privacy-protections-in-the-context-of-ai_e0bd9a46-en/full-report.html",
+      "source_id": 19
+    }
+  ],
+  "not_found": [],
+  "error": ""
+}
+]

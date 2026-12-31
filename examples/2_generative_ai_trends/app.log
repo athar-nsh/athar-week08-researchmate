@@ -1,0 +1,34 @@
+2026-12-31T02:59:42.535+00:00 INFO [20261231-025942-b8ab8b] run started kind=research session=terminal trace=trace_fa34a52c34764136b204d8727f1c56f1
+2026-12-31T02:59:42.539+00:00 INFO [20261231-025942-b8ab8b] agent started step=1 agent='Research Planner Agent' task='Create the research plan'
+2026-12-31T02:59:45.648+00:00 INFO [20261231-025942-b8ab8b] agent finished step=1 agent='Research Planner Agent' status=success seconds=3.11 tokens=2954
+2026-12-31T02:59:45.649+00:00 INFO [20261231-025942-b8ab8b] parallel research started tasks=4
+2026-12-31T02:59:45.649+00:00 INFO [20261231-025942-b8ab8b] agent started step=2 agent='Web Research Agent' task='Models and capabilities'
+2026-12-31T02:59:45.650+00:00 INFO [20261231-025942-b8ab8b] agent started step=3 agent='Web Research Agent' task='Agents and applications'
+2026-12-31T02:59:45.652+00:00 INFO [20261231-025942-b8ab8b] agent started step=4 agent='Web Research Agent' task='Adoption and infrastructure'
+2026-12-31T02:59:45.652+00:00 INFO [20261231-025942-b8ab8b] agent started step=5 agent='Web Research Agent' task='Governance and risks'
+2026-12-31T02:59:55.383+00:00 INFO [20261231-025942-b8ab8b] tool called step=3 tool=web_search (search) arguments=[ "2025 enterprise AI agents deployment survey software development customer support research agentic workflows report", "2026 AI agents real world deployment enterprise survey adoption agents pro
+2026-12-31T02:59:55.384+00:00 INFO [20261231-025942-b8ab8b] tool called step=3 tool=web_search (search) arguments=[ "site:github.blog 2025 AI coding agents production developers survey 2025 software development agent", "site:anthropic.com 2025 agent deployments research coding customer support case study agen
+2026-12-31T02:59:55.384+00:00 INFO [20261231-025942-b8ab8b] agent finished step=3 agent='Web Research Agent' status=success seconds=9.73 tokens=22325
+2026-12-31T02:59:55.386+00:00 WARNING [20261231-025942-b8ab8b] findings without a confirmed source task='Agents and applications' count=1
+2026-12-31T02:59:57.717+00:00 INFO [20261231-025942-b8ab8b] tool called step=4 tool=web_search (search) arguments=[ "2025 generative AI enterprise adoption business outcomes survey 2025 report official", "2025 inference costs efficient models small models on-device AI official report", "2025 AI data center
+2026-12-31T02:59:57.717+00:00 INFO [20261231-025942-b8ab8b] tool called step=4 tool=web_search (search) arguments=[ "site:ai.google.dev Gemma 3n on-device 2025 efficient model", "2025 small language models inference cost efficiency report official research model serving", "2025 AI data center infrastructure
+2026-12-31T02:59:57.717+00:00 INFO [20261231-025942-b8ab8b] agent finished step=4 agent='Web Research Agent' status=success seconds=12.06 tokens=22568
+2026-12-31T02:59:59.865+00:00 INFO [20261231-025942-b8ab8b] tool called step=2 tool=web_search (search) arguments=[ "2026 reasoning multimodal generative AI model release official 2026 reasoning model", "2025 open weight foundation model release reasoning multimodal official DeepSeek R1 Qwen3", "2026 video
+2026-12-31T02:59:59.867+00:00 INFO [20261231-025942-b8ab8b] tool called step=2 tool=web_search (search) arguments=[ "site:openai.com/index 2026 reasoning multimodal model release video audio model 2025", "site:anthropic.com/news 2026 model reasoning release Claude 2026 multimodal", "site:deepmind.google/dis
+2026-12-31T02:59:59.867+00:00 INFO [20261231-025942-b8ab8b] agent finished step=2 agent='Web Research Agent' status=success seconds=14.22 tokens=22796
+2026-12-31T02:59:59.869+00:00 WARNING [20261231-025942-b8ab8b] findings without a confirmed source task='Models and capabilities' count=2
+2026-12-31T03:00:07.733+00:00 INFO [20261231-025942-b8ab8b] tool called step=5 tool=web_search (search) arguments=[ "2026 generative AI regulation policy developments AI Act GPAI code practice official 2025 2026", "2025 2026 generative AI safety evaluation transparency provenance C2PA official NIST", "2025
+2026-12-31T03:00:07.733+00:00 INFO [20261231-025942-b8ab8b] tool called step=5 tool=web_search (search) arguments=[ "site:whitehouse.gov 2026 artificial intelligence legislative framework copyright safety privacy", "site:nist.gov 2025 2026 generative AI evaluation red teaming safety evaluation framework", "
+2026-12-31T03:00:07.734+00:00 INFO [20261231-025942-b8ab8b] tool called step=5 tool=web_search (open_page) arguments=https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations
+2026-12-31T03:00:07.734+00:00 INFO [20261231-025942-b8ab8b] tool called step=5 tool=web_search (open_page) arguments=
+2026-12-31T03:00:07.734+00:00 INFO [20261231-025942-b8ab8b] agent finished step=5 agent='Web Research Agent' status=success seconds=22.08 tokens=32905
+2026-12-31T03:00:07.736+00:00 INFO [20261231-025942-b8ab8b] parallel research finished failed=0 sources=19
+2026-12-31T03:00:07.737+00:00 INFO [20261231-025942-b8ab8b] agent started step=6 agent='Research Analyst Agent' task='Analyse the findings'
+2026-12-31T03:00:14.756+00:00 INFO [20261231-025942-b8ab8b] agent finished step=6 agent='Research Analyst Agent' status=success seconds=7.02 tokens=3657
+2026-12-31T03:00:14.757+00:00 INFO [20261231-025942-b8ab8b] agent started step=7 agent='Report Writer Agent' task='Write the report'
+2026-12-31T03:00:22.568+00:00 INFO [20261231-025942-b8ab8b] agent finished step=7 agent='Report Writer Agent' status=success seconds=7.81 tokens=4743
+2026-12-31T03:00:22.569+00:00 INFO [20261231-025942-b8ab8b] agent started step=8 agent='Email Agent' task='Prepare the email'
+2026-12-31T03:00:24.623+00:00 INFO [20261231-025942-b8ab8b] tool called step=8 tool=preview_email arguments={"subject":"Latest Trends in Generative AI: Key Findings and Caveats","summary":"This report surveys recent developments in generative AI, including open-weight models, multimodal generation, and the
+2026-12-31T03:00:24.624+00:00 INFO [20261231-025942-b8ab8b] agent finished step=8 agent='Email Agent' status=success seconds=2.05 tokens=2932
+2026-12-31T03:00:24.624+00:00 INFO [20261231-025942-b8ab8b] email ready status=preview
+2026-12-31T03:00:24.627+00:00 INFO [20261231-025942-b8ab8b] run finished status=success seconds=42.09 tokens=114880
