@@ -29,4 +29,6 @@
 
 ## Deployment
 
-The assignment asks for Hugging Face Spaces, and the README header is ready for a Gradio Space. The author's Hugging Face account was new at the time of submission, so the public copy is prepared for Modal.
+The assignment asks for Hugging Face Spaces. Hugging Face now [requires a paid plan](https://huggingface.co/docs/hub/en/spaces-overview) to create a Gradio Space, with a limited exception for free accounts on ZeroGPU. The live app therefore runs on Modal: https://nsh-26--noha-researchmate.us-east.modal.run. The code is the same, and the README header is ready for a Space.
+
+The live app was checked on 31 December 2026. An empty question was refused, one full research run finished in 50.5 seconds, a result file could be downloaded, and requests for `.env` and the server files were refused.

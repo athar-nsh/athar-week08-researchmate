@@ -14,6 +14,8 @@ license: mit
 
 ResearchMate takes a research question, plans the work, searches the web with several agents at the same time, analyses the findings and writes a report with numbered sources. It is built with Python, the OpenAI Agents SDK, Pydantic and Gradio.
 
+**Live app:** https://nsh-26--noha-researchmate.us-east.modal.run (the first visit can take about 10 seconds)
+
 ## How it works
 
 ```mermaid
@@ -130,8 +132,8 @@ The tests use scripted models, so they need no key and cost nothing. They cover 
 
 ## Deployment
 
+- **Modal** (used for the live app): `modal deploy modal_app.py` sends the values of `.env` as a secret.
 - **Hugging Face Spaces**: the header of this file configures a Gradio Space. Add `OPENAI_API_KEY` as a Space secret.
-- **Modal**: `modal deploy modal_app.py` sends the values of `.env` as a secret.
 
 Saved sessions and runs stay on the disk of the host. On a free host they are lost when it restarts.
 
