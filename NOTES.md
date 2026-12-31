@@ -29,6 +29,6 @@
 
 ## Deployment
 
-The assignment asks for Hugging Face Spaces. Hugging Face now [requires a paid plan](https://huggingface.co/docs/hub/en/spaces-overview) to create a Gradio Space, with a limited exception for free accounts on ZeroGPU. The live app therefore runs on Modal: https://nsh-26--noha-researchmate.us-east.modal.run. The code is the same, and the README header is ready for a Space.
+The assignment asks for Hugging Face Spaces. Hugging Face now [requires a paid plan](https://huggingface.co/docs/hub/en/spaces-overview) to create a Gradio Space, with a limited exception for free accounts on ZeroGPU. The live app therefore runs on Modal: https://nsh-26--noha-researchmate.us-east.modal.run. The code is the same, and the README header is ready for a Space. A free [static Space](https://huggingface.co/spaces/neural-lab-26/researchmate) presents the project and opens the Modal app inside the page. It contains no Python code and no key, so if the Modal app stops, only the description and the screenshots remain there.
 
 The live app was checked on 31 December 2026. An empty question was refused, one full research run finished in 50.5 seconds, a result file could be downloaded, and requests for `.env` and the server files were refused.

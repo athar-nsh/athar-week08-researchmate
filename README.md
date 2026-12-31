@@ -16,6 +16,8 @@ ResearchMate takes a research question, plans the work, searches the web with se
 
 **Live app:** https://nsh-26--noha-researchmate.us-east.modal.run (the first visit can take about 10 seconds)
 
+**Hugging Face page:** https://huggingface.co/spaces/neural-lab-26/researchmate (a static Space that opens the same live app)
+
 ## How it works
 
 ```mermaid
